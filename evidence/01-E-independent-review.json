@@ -122,5 +122,163 @@
     "https://github.com/takumayellow/syncadence-v2/blob/main/docs/research/03-web-audio-timing.md",
     "https://hinata-ya.tech/games/games/rhythm/tutorial/"
   ],
-  "remaining": "固定依存実行、ホールド正解、音声実機時計、VRM/AI/モーション/曲/譜面/独立正解、3計画の完成と権利監査。次はホールド実装とテストの固定取得。"
+  "remaining": "固定依存実行、ホールド正解、音声実機時計、VRM/AI/モーション/曲/譜面/独立正解、3計画の完成と権利監査。次はホールド実装とテストの固定取得。",
+  "latest_review": {
+    "date": "2026-12-16",
+    "source": {
+      "repository": "stepmania/stepmania",
+      "commit": "7cbaff8ce2dcbede32dd3d6f3f2d8fafeafd674e",
+      "path": "src/Player.cpp",
+      "blob": "3bfecf3de568530ead5662f4e872bc555e157157",
+      "characters": 116149
+    },
+    "tests": [
+      {
+        "name": "hold success",
+        "pass": true
+      },
+      {
+        "name": "hold failure",
+        "pass": true
+      },
+      {
+        "name": "configurable immediate release",
+        "pass": true
+      },
+      {
+        "name": "pause guard",
+        "pass": true
+      }
+    ],
+    "test_type": "Static source presence only; no C++ runtime, no independent hold timing oracle",
+    "excerpts": [
+      {
+        "line": 182,
+        "source": "ThemeMetric<bool> IMMEDIATE_HOLD_LET_GO\t( \"Player\", \"ImmediateHoldLetGo\" );"
+      },
+      {
+        "line": 183,
+        "source": "ThemeMetric<bool> COMBO_BREAK_ON_IMMEDIATE_HOLD_LET_GO ( \"Player\", \"ComboBreakOnImmediateHoldLetGo\" );"
+      },
+      {
+        "line": 277,
+        "source": "m_bPaused = false;"
+      },
+      {
+        "line": 965,
+        "source": "if( m_bPaused )"
+      },
+      {
+        "line": 1123,
+        "source": "UpdateHoldNotes( iSongRow, fDeltaTime, v );"
+      },
+      {
+        "line": 1136,
+        "source": "//LOG->Trace( ssprintf(\"UpdateHoldNotes; %i != %i || !judge holds on same row together\",iRow,iRowOfLastHoldNote) );"
+      },
+      {
+        "line": 1137,
+        "source": "UpdateHoldNotes( iSongRow, fDeltaTime, vHoldNotesToGradeTogether );"
+      },
+      {
+        "line": 1147,
+        "source": "//LOG->Trace(\"UpdateHoldNotes since !vHoldNotesToGradeTogether.empty()\");"
+      },
+      {
+        "line": 1148,
+        "source": "UpdateHoldNotes( iSongRow, fDeltaTime, vHoldNotesToGradeTogether );"
+      },
+      {
+        "line": 1200,
+        "source": "void Player::UpdateHoldNotes( int iSongRow, float fDeltaTime, std::vector<TrackRowTapNote> &vTN )"
+      },
+      {
+        "line": 1206,
+        "source": "LOG->Trace(\"[Player::UpdateHoldNotes] begins\");"
+      },
+      {
+        "line": 1277,
+        "source": "//LOG->Trace(ssprintf(\"[Player::UpdateHoldNotes] fLife = %f\",fLife));"
+      },
+      {
+        "line": 1299,
+        "source": "LOG->Trace(\"[Player::UpdateHoldNotes] player stepped on head\");"
+      },
+      {
+        "line": 1301,
+        "source": "LOG->Trace(\"[Player::UpdateHoldNotes] player didn't step on the head\");"
+      },
+      {
+        "line": 1328,
+        "source": "// That interacts badly with !IMMEDIATE_HOLD_LET_GO,"
+      },
+      {
+        "line": 1329,
+        "source": "// causing ALL holds to be judged HNS_Held whether they were or not."
+      },
+      {
+        "line": 1330,
+        "source": "if( !IMMEDIATE_HOLD_LET_GO || (iStartRow + trtn.pTN->iDuration) > iSongRow )"
+      },
+      {
+        "line": 1359,
+        "source": "//LOG->Trace(\"[Player::UpdateHoldNotes] initiated note, fLife != 0\");"
+      },
+      {
+        "line": 1454,
+        "source": "if( IMMEDIATE_HOLD_LET_GO )"
+      },
+      {
+        "line": 1459,
+        "source": "hns = HNS_LetGo;"
+      },
+      {
+        "line": 1530,
+        "source": "hns = HNS_Held;"
+      },
+      {
+        "line": 1537,
+        "source": "m_pNoteField->DidHoldNote( iTrack, HNS_Held, bBright );\t// bright ghost flash"
+      },
+      {
+        "line": 1549,
+        "source": "hns = HNS_LetGo;"
+      },
+      {
+        "line": 1582,
+        "source": "if ( (hns == HNS_LetGo) && COMBO_BREAK_ON_IMMEDIATE_HOLD_LET_GO )"
+      },
+      {
+        "line": 1593,
+        "source": "//LOG->Trace(\"[Player::UpdateHoldNotes] ends\");"
+      },
+      {
+        "line": 2037,
+        "source": "tn.HoldResult.hns = HNS_LetGo;"
+      },
+      {
+        "line": 2162,
+        "source": "m_pNoteField->DidHoldNote( col, HNS_Held, bBright );"
+      },
+      {
+        "line": 3184,
+        "source": "m_pNoteField->DidHoldNote( i, HNS_Held, bBright );"
+      }
+    ],
+    "failed_operation": "Fixed raw LICENSE or Player.cpp fetch sequence returned 404; exact failing URL not exposed by previous script output. Alternate fetch_file at fixed commit succeeded.",
+    "license": "Not independently verified this run; no source redistribution or adoption",
+    "dependencies": "C++ engine; build dependencies and browser port not verified",
+    "external": [
+      "https://p.eagate.573.jp/game/ddr/ddrworld/howto/how_basic.html?id=mode",
+      "https://marveloustep.world/basic.html",
+      "https://github.com/stepmania/stepmania/releases",
+      "https://www.stepmania.com/forums/themes/show/5?start=0",
+      "https://w.atwiki.jp/iamkenzen/pages/302.html"
+    ],
+    "findings": [
+      "DDR hold requires sustained input through end; release at exact end not required. Grace period and scoring not fixed by STEP DRIVE.",
+      "03 plan now exists at 90383d2e84e161ee213f01e5fcfe2508718a7a82, provisional. 02 stale quality SHA remains; 04, rhythm and license reports returned 404."
+    ],
+    "remaining": "Verify license and actual hold state transition and independent test fixture; no product PASS."
+  }
 }
