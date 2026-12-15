@@ -1,0 +1,24 @@
+# 01-B｜three-vrm公開ソース実取得・適用条件調査（初回）
+
+## 実際に取得したもの
+- 上流: https://github.com/pixiv/three-vrm
+- 上流固定commit: `52e006029a3180f004a3fcbcdbfe2cb8ee193d89`（2026-12-11、GitHubのcommit APIで取得）。
+- 実コード: `research/source-examples/three-vrm/basic.html`。blob SHA: `af7f380de8beee8cef09a0bd90ef0b87d9402183`。上流の `packages/three-vrm/examples/basic.html` を取得して全文一致確認。
+- 権利原文: `research/source-examples/three-vrm/LICENSE`。blob SHA: `ed87d5f2705cf27f2bba838cfb7aebaba004ba49`。上流LICENSEを取得・照合。文言はMIT License。
+- アニメーションパッケージREADME: `research/source-examples/three-vrm-animation/README.md`（READMEのみで実行可能なモーション実装は未取得）。
+
+## 公開コードの実内容の確認
+- `basic.html` は `three@0.186.0` をCDN import mapで読み込み、`@pixiv/three-vrm` を相対パス `../lib/three-vrm.module.js` から読込する設計である。
+- `GLTFLoader` に `VRMLoaderPlugin` を登録し、`./models/VRM1_Constraint_Twist_Sample.vrm` を読み込んで `gltf.userData.vrm` を取得。
+- `VRMUtils.removeUnnecessaryVertices`、`combineSkeletons`、`combineMorphs`、`currentVrm.update(deltaTime)` の実呼び出しを確認。
+- このHTML単体には参照されるVRMファイルと `../lib/three-vrm.module.js` が同梱されていないため、取得済HTMLだけで表示・WebGL動作試験が成立したとは判定しない。
+
+## 実操作・合否
+- 上流commit・HTML・LICENSE・READMEをGitHub API経由で実取得: PASS。
+- 新GitHubへの保存・blob SHA・全文再取得の一致: PASS（3ファイル）。
+- VRMモデル実体、組込ライブラリ・依存の完全取得: UNVERIFIED。
+- ブラウザでのVRM表示・差替え・全身モーション/AI実行: NOT TESTED。
+- 02制作への採用確定: 保留。固定版依存/動作環境/モデル実体/ブラウザ検査を要する。
+
+## 次に同じ対象で行う仕事
+上流のVRM1テストモデルと `../lib/three-vrm.module.js` の固定版・配布条件を調査、取得できるなら実取得/読込、異なるVRM0/1の適合確認。取得したモデルは再配布権利と容量を確認して扱う。動作を確認できたときだけ局所PASSへ進める。
