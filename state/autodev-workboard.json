@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "project": "STEP DRIVE ダンス・リズムゲーム自動開発体制",
+  "source_repository": "wakazo1985/dance",
+  "execution_repository": "wakazo1985/step-drive-autodev",
+  "roadmap_path": "ROADMAP.md",
+  "roadmap_stages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05"
+  ],
+  "stage": "01",
+  "stage_state": "in_progress",
+  "gate": {
+    "independent_verdict": "NOT_TESTED",
+    "evidence": [],
+    "verified_at": null
+  },
+  "previous_completed_stages": [],
+  "max_calls_per_run": 17,
+  "no_added_cost": true,
+  "allow_modify_dance": false,
+  "stage_tasks": {
+    "01": {
+      "A": "既存実装・自動化設定・開発要件の現物検査とアーキテクチャ決定に必要な実証を実施する",
+      "B": "技術候補の公開コード・Issues・ライセンス・利用環境を取得して実装案と比較する",
+      "C": "Bと同じ実務能力でGitHub連携・競合・実行環境の実操作、代替案の比較をする",
+      "D": "Aと分担して既存定時実行の失敗原因・停止/復旧・正式引継ぎの実ログを検証する",
+      "E": "A～Dの新規成果の根拠・SHA・再現性と01の必要条件を独立検証し、未完了ならFAILにする"
+    },
+    "02": {
+      "A": "必要ソース・検査素材を全担当に非競合で割当し、実取得と採用条件を照合する",
+      "B": "採用した公開コード・依存物・素材を実取得し、版・SHA・ライセンスと動作を記録する",
+      "C": "Bと同格で別の必要ソース・依存物・失敗再現素材を実取得・検査する",
+      "D": "Aと分担して旧システムの失敗ログ、復旧素材、検証入力の実体を揃える",
+      "E": "採用素材を独立再取得し、必須の実体・版・SHA・権利・互換性を検証する"
+    },
+    "03": {
+      "A": "実装全体を統括し、作業選択・状態・競合・保存と継続実行の実装、担当不具合の修正を行う",
+      "B": "許可されたコードの実装・テスト・GitHub保存を実行する",
+      "C": "Bと同格で重ならない機能の実装・テスト・GitHub保存を実行する",
+      "D": "Aと分担して異常系の復旧、実行制御、保存・再開処理の実装を進める",
+      "E": "独立した再現試験、入力・出力SHA照合、未証明PASSの拒否を実装・検査する"
+    },
+    "04": {
+      "A": "実故障の原因別修正、全条件の回帰、比較による構成最適化を統括する",
+      "B": "正常系と異常系の対象機能を実行し実不具合を修正する",
+      "C": "Bと同格で別の正常・異常系を実行し実不具合を修正する",
+      "D": "負荷・競合・停止・再開・重複回避を実測し修正する",
+      "E": "元の条件に基づき独立に再検証して証拠付きPASS/FAILを判定する"
+    },
+    "05": {
+      "A": "合格済み構成を正式に接続し、本番相当の自動継続実証を統括する",
+      "B": "許可済みのゲーム未完了作業を実処理し保存する",
+      "C": "Bと同格で競合しないゲーム未完了作業を実処理し保存する",
+      "D": "Aと分担し障害復旧と運用実務を遂行する",
+      "E": "実仕事→独立検証→次作業への自動継続を確認する"
+    }
+  },
+  "role_ownership": {
+    "A": [
+      "research/01-A-architecture.md",
+      "research/requirements-matrix.md",
+      "docs/architecture.md",
+      "state/autodev-workboard.json",
+      "evidence/stage-01-A.json"
+    ],
+    "B": [
+      "research/01-B-technology.md",
+      "sources/01-B-manifest.json",
+      "src/B/",
+      "tests/B/",
+      "evidence/stage-B.json"
+    ],
+    "C": [
+      "research/01-C-capability.md",
+      "sources/01-C-manifest.json",
+      "src/C/",
+      "tests/C/",
+      "evidence/stage-C.json"
+    ],
+    "D": [
+      "research/01-D-failure-recovery.md",
+      "fixtures/",
+      "src/D/",
+      "tests/D/",
+      "evidence/stage-D.json"
+    ],
+    "E": [
+      "evidence/01-E-independent-review.json",
+      "evidence/stage-E.json"
+    ]
+  },
+  "stage_gate_requirements": {
+    "01": [
+      "実行環境と既存資産のSHA根拠",
+      "候補技術の権利/実動作/費用の比較",
+      "主要8機能の必要条件",
+      "独立EのPASS"
+    ],
+    "02": [
+      "必須コードと依存・素材の実体取得",
+      "固定SHA/ライセンス/互換性",
+      "独立EのPASS"
+    ],
+    "03": [
+      "実装一式とテスト",
+      "実コード修正/保存/引継ぎの実行証拠",
+      "独立EのPASS"
+    ],
+    "04": [
+      "正常/異常/復旧/独立検査の全必須試験",
+      "同条件比較結果",
+      "独立EのPASS"
+    ],
+    "05": [
+      "最終構成の設定再取得",
+      "本番相当の作業・保存・自動継続",
+      "独立EのPASS"
+    ]
+  },
+  "receipts": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+  },
+  "recovery": {
+    "last_failure": null,
+    "next_action": "01の既存証拠を再確認して未完成の研究と実証を進める"
+  },
+  "migration": {
+    "old_tasks_prompt_replacement": "pending",
+    "old_repo_mutations": 0
+  }
+}
