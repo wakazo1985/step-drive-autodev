@@ -1,7 +1,7 @@
 # STEP DRIVE｜VRoidが踊りながら遊べるダンスゲーム 制作ロードマップ
 
 制定：2026-12-16 / 詳細化改訂：2026-12-16  
-**唯一の制作先：\`wakazo1985/step-drive-autodev\`（新GitHub）**  
+**唯一の制作先：`wakazo1985/step-drive-autodev`（新GitHub）**  
 **工程順序：01 調べる → 02 集める → 03 制作 → 04 検証 → 05 完成**
 
 > **これはゲーム本体をゼロから完成させるロードマップです。** 自動開発システムの制作、旧GitHubの未完成コードの照合・移植・引継ぎは行いません。自動タスクA～Eの作成・再設定も、このロードマップの制定作業には含めません。
@@ -44,7 +44,7 @@ STEP DRIVEは**VRoidで作ったVRM 3Dキャラクターが、プレイヤーと
 
 ### 0-4. 制作・記録の絶対条件
 
-- 対象は**新GitHubのみ**。他の未完成ゲーム・旧ロードマップ・旧作業ID・旧修正履歴を正本や進行条件に使わない。このリポジトリに残った旧自動開発システム関連の\`research/\`・\`state/autodev-workboard.json\`・\`ops/automation-contract.md\`も新ゲームの進捗/指示ではない。
+- 対象は**新GitHubのみ**。他の未完成ゲーム・旧ロードマップ・旧作業ID・旧修正履歴を正本や進行条件に使わない。このリポジトリに残った旧自動開発システム関連の`research/`・`state/autodev-workboard.json`・`ops/automation-contract.md`も新ゲームの進捗/指示ではない。
 - 本書の工程は**01 調査 → 02 実体収集 → 03 ゲーム制作 → 04 統合・独立検証と修正 → 05 完成版公開**。01・02の完成条件にゲーム本体の制作、03の完成条件に04の独立総合試験を混在させない。必要な局所試験は各工程の取得物/コードの確かさを確認するため実施する。
 - 実装に使う既存公開コード、ライブラリ、モーション、AIモデルは採用候補として**実物・利用規約・依存・版・互換性・適合試験**を確認。URL一覧や名称だけでは成果にならない。根拠のない独自技術への全面置換、ライセンス違反、費用発生、品質条件の引下げは行わない。
 - 工程ごとに全必須項目の完了を実証し、FAILならその原因に必要な調査・取得・修正・再試験を行う。入力/保存/実試験のどこで止まったかを記録し、未完成のまま次工程へ進まない。**研究文書作成やGitHubコミット自体はゲーム機能の合格を意味しない。**
@@ -62,7 +62,7 @@ STEP DRIVEは**VRoidで作ったVRM 3Dキャラクターが、プレイヤーと
 |---|---|---|
 | 01-01 | 4レーン、矢印/D F J K/ゲームパッド/タッチの入力種別、押下・離上、同時押し、ホールド始点/維持/終点、二重入力、押しっぱなし、譜面欠損、MISS条件を整理 | **ゲーム入力契約**。入力デバイス→共通lane/時刻/phaseへの変換方式。境界入力と同時刻入力の扱いを定義 |
 | 01-02 | 判定ライン、音声時刻、譜面のbeatと秒の変換、BPM変更、offset、停止再開、ノーツの一意ID・消費済み管理、スコア/コンボ/精度を整理 | **判定仕様**。同一ノーツの二重処理防止と再現可能な期待値を定義。判定幅・配点の数値は根拠と試験入力を添えて確定 |
-| 01-03 | ブラウザのWeb Audio再生制約、\`AudioContext.currentTime\`、音声/描画時刻のずれ、出力遅延、クリック等での再生開始、タブ非表示とポーズ | **音声時計仕様**。音/譜面/ダンスで共通の\`songTime\`を使用、\`performance.now()\`や描画フレームで譜面時間を進めない |
+| 01-03 | ブラウザのWeb Audio再生制約、`AudioContext.currentTime`、音声/描画時刻のずれ、出力遅延、クリック等での再生開始、タブ非表示とポーズ | **音声時計仕様**。音/譜面/ダンスで共通の`songTime`を使用、`performance.now()`や描画フレームで譜面時間を進めない |
 | 01-04 | 3曲×5難易度の譜面形式、.sm/.ssc等の取込候補、長押し・同時押し表現、楽曲追加/解析/生成、曲数と難易度差の設計 | **曲・譜面仕様**。15譜面分の入力形式とパーサ検証、生成後の譜面修正・検証方法 |
 
 ### 01-B. VRoid・全身ダンスの実装方式
@@ -88,8 +88,8 @@ STEP DRIVEは**VRoidで作ったVRM 3Dキャラクターが、プレイヤーと
 
 | 候補・公開元 | 役割・再利用の候補 | 確認した事実 / 未検証事項 |
 |---|---|---|
-| [pixiv/three-vrm](https://github.com/pixiv/three-vrm) / [基本例](https://github.com/pixiv/three-vrm/blob/release/packages/three-vrm/examples/basic.html) | Three.jsのVRM表示、humanoid取得・VRM処理 | \`VRMLoaderPlugin\`を\`GLTFLoader\`へ登録してVRM読込する例が公開。**このゲームでのVRM0/1両対応・FPS・実モデル互換は未検証** |
-| [three-vrm-animation/loader-plugin例](https://github.com/pixiv/three-vrm/blob/dev/packages/three-vrm-animation/examples/loader-plugin.html) / [VRM Animation仕様](https://vrm.dev/en/vrma/) | VRMA読込、\`createVRMAnimationClip\`によるアニメーション適用 | VRMアニメーション読込例が公開。個別のモーション実体・利用条件、足IK、入力に応じた振付選択は別途必要 |
+| [pixiv/three-vrm](https://github.com/pixiv/three-vrm) / [基本例](https://github.com/pixiv/three-vrm/blob/release/packages/three-vrm/examples/basic.html) | Three.jsのVRM表示、humanoid取得・VRM処理 | `VRMLoaderPlugin`を`GLTFLoader`へ登録してVRM読込する例が公開。**このゲームでのVRM0/1両対応・FPS・実モデル互換は未検証** |
+| [three-vrm-animation/loader-plugin例](https://github.com/pixiv/three-vrm/blob/dev/packages/three-vrm-animation/examples/loader-plugin.html) / [VRM Animation仕様](https://vrm.dev/en/vrma/) | VRMA読込、`createVRMAnimationClip`によるアニメーション適用 | VRMアニメーション読込例が公開。個別のモーション実体・利用条件、足IK、入力に応じた振付選択は別途必要 |
 | [StepFever](https://github.com/religa/stepfever) / [StepMania](https://github.com/stepmania/stepmania) | ブラウザ4レーン、.sm/.ssc譜面、判定・同時押し・ホールドの設計参照 | StepFeverはWeb向けTypeScriptリズムゲームでMIT表記。**このゲームでどのソースを移植できるか、依存/実験環境は未判定**。StepManiaはC++主体のため直接のWeb移植ではない |
 | [Web Audio currentTime](https://developer.mozilla.org/en-US/docs/Web/API/BaseAudioContext/currentTime) / [自動再生制約](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Best_practices) | 基準時計・音声スケジュール | 音声時間軸は使用可能。ただし起動ユーザー操作・出力遅延・ブラウザ差、停止再開の一致を実環境で確認する必要 |
 | [MotionBricks](https://github.com/NVlabs/motionbricks) / [ONNX説明](https://github.com/NVlabs/motionbricks) | AI動作生成の技術候補 | 公式ランタイムはPython/TensorRT・NVIDIA GPU環境。**ブラウザでそのまま動くことは確認できていない**。モデル重みとサンプル動作データは別条件で、[サンプルデータは評価用途限定](https://github.com/NVlabs/motionbricks/blob/main/assets/motions/LICENSE.txt)のため、そのままゲーム同梱しない |
@@ -101,13 +101,13 @@ STEP DRIVEは**VRoidで作ったVRM 3Dキャラクターが、プレイヤーと
 
 ### 01の必須成果物・合格条件
 
-- \`docs/requirements.md\`：上記10機能群の要求と「満たす/満たさない」が判定できる条件、未確定項目。
-- \`docs/technology-selection.md\`：各候補の実ソースURL・関数・固定版・ライセンス・実行環境・費用・成功/失敗例・採否と反証。候補間の優先順位と理由。
-- \`docs/rhythm-timing.md\`：楽曲/判定/ダンス共通時計、chart beat→seconds、offset、停止/再開、入力イベント契約とテスト。
-- \`docs/vrm-dance-design.md\`：VRMボーン、12振付の用途表、ダンス状態図、VRM0/1、足接地・重心・hip位置・中断/復帰、AI実行候補。
-- \`docs/ui-flow.md\`：タイトル→選曲→ゲーム→結果→再プレイ、全身とノーツの視認条件。
-- \`docs/collection-plan.md\`：02で取得すべき**具体的なファイル・モデル・ライセンス・容量・取得先・利用条件・検証ケース**。未検証は未検証と明記。
-- \`docs/test-plan.md\`：15譜面・36ダンス・複数VRM・入力方式・ブラウザ・性能の試験設計。
+- `docs/requirements.md`：上記10機能群の要求と「満たす/満たさない」が判定できる条件、未確定項目。
+- `docs/technology-selection.md`：各候補の実ソースURL・関数・固定版・ライセンス・実行環境・費用・成功/失敗例・採否と反証。候補間の優先順位と理由。
+- `docs/rhythm-timing.md`：楽曲/判定/ダンス共通時計、chart beat→seconds、offset、停止/再開、入力イベント契約とテスト。
+- `docs/vrm-dance-design.md`：VRMボーン、12振付の用途表、ダンス状態図、VRM0/1、足接地・重心・hip位置・中断/復帰、AI実行候補。
+- `docs/ui-flow.md`：タイトル→選曲→ゲーム→結果→再プレイ、全身とノーツの視認条件。
+- `docs/collection-plan.md`：02で取得すべき**具体的なファイル・モデル・ライセンス・容量・取得先・利用条件・検証ケース**。未検証は未検証と明記。
+- `docs/test-plan.md`：15譜面・36ダンス・複数VRM・入力方式・ブラウザ・性能の試験設計。
 
 **01合格：** 必須機能から候補技術・取得予定実体・制作機能・検査方法まで対応が切れず、採用判断に必要な権利・互換性・実行環境・費用の重大な不明点を解消。重要候補について公式だけでなく実コードと不具合/運用の根拠を突合。**README見出し収集、URL一覧、機能の想像だけでは不合格。** 02で初めて実体収集をする。ゲーム実装の合格は03以降で確認する。
 
@@ -134,21 +134,21 @@ STEP DRIVEは**VRoidで作ったVRM 3Dキャラクターが、プレイヤーと
 
 | 項目 | 意味 |
 |---|---|
-| \`asset_id\`, \`purpose\`, \`requirement_ids\` | 何のために必要な実体か |
-| \`origin_url\`, \`repository\`, \`ref/tag\`, \`commit_sha\` | 出典と固定版、後日再取得の根拠 |
-| \`actual_path\`, \`file_sha256\`, \`size_bytes\` | 実ファイル、内容照合、配布サイズ |
-| \`license_url\`, \`redistribution\`, \`commercial_use\`, \`attribution\` | 実際の利用・再配布・クレジット条件 |
-| \`dependencies\`, \`execution_environment\` | 動かすための依存・VRM版・ブラウザ/GPU要件 |
-| \`retrieval_result\`, \`smoke_test_result\`, \`proof\` | **取得できたか、読み込めたか、確認証拠があるか** |
-| \`missing_reason\`, \`next_action\` | 未取得の原因と、次の代替入手・修正手段 |
+| `asset_id`, `purpose`, `requirement_ids` | 何のために必要な実体か |
+| `origin_url`, `repository`, `ref/tag`, `commit_sha` | 出典と固定版、後日再取得の根拠 |
+| `actual_path`, `file_sha256`, `size_bytes` | 実ファイル、内容照合、配布サイズ |
+| `license_url`, `redistribution`, `commercial_use`, `attribution` | 実際の利用・再配布・クレジット条件 |
+| `dependencies`, `execution_environment` | 動かすための依存・VRM版・ブラウザ/GPU要件 |
+| `retrieval_result`, `smoke_test_result`, `proof` | **取得できたか、読み込めたか、確認証拠があるか** |
+| `missing_reason`, `next_action` | 未取得の原因と、次の代替入手・修正手段 |
 
 ### 02の必須成果物・合格条件
 
-- \`assets/manifest.json\`：VRM・モーション・楽曲・SE・AIモデルの取得/使用権利・ハッシュ・サイズ。
-- \`docs/dependencies.md\`、\`docs/licenses.md\`：固定依存と権利。公開ゲームへ同梱可か、個人のローカル読込に限定するかを分類。
-- \`docs/source-manifest.md\`：採用した公開コードの実ファイル/具体的API/固定commitと導入方法。
-- \`tests/fixtures/\`：正常・異常入力、15譜面と36動作ケースの検査に必要な実データと期待結果。著作権上同梱できない素材は、権利を確認した取得方法・検査手順を記録。
-- \`evidence/02-collection.json\`：取得ごとの成功/失敗、実ファイルSHA、読込スモークテスト、実エラーと復旧処置。
+- `assets/manifest.json`：VRM・モーション・楽曲・SE・AIモデルの取得/使用権利・ハッシュ・サイズ。
+- `docs/dependencies.md`、`docs/licenses.md`：固定依存と権利。公開ゲームへ同梱可か、個人のローカル読込に限定するかを分類。
+- `docs/source-manifest.md`：採用した公開コードの実ファイル/具体的API/固定commitと導入方法。
+- `tests/fixtures/`：正常・異常入力、15譜面と36動作ケースの検査に必要な実データと期待結果。著作権上同梱できない素材は、権利を確認した取得方法・検査手順を記録。
+- `evidence/02-collection.json`：取得ごとの成功/失敗、実ファイルSHA、読込スモークテスト、実エラーと復旧処置。
 
 **02合格：** 03に必要な必須ソース/依存/VRM/モーション/音源/AI候補/試験素材について、**現物または権利・容量が認める検証済みの取得・実読込手段が存在**し、依存・版・再配布条件・互換性・独立正解の必要項目に重大な欠落がない。技術の採用だけ、空台帳、存在しない音源やモデルの仮名称は不合格。**ここでゲームを実装したと報告しない。**
 
@@ -162,11 +162,11 @@ STEP DRIVEは**VRoidで作ったVRM 3Dキャラクターが、プレイヤーと
 
 | ID | 実制作と入力・出力 | 局所実装の完了条件 |
 |---|---|---|
-| 03-01 | **起動・画面**：\`index.html\`、ビルド/依存、描画シーン、タイトル→選曲→難易度→プレイ→結果、エラー表示 | 新GitHubのソースから起動し、画面遷移が実動作。VRoidが主画面の視認可能な位置にいる |
-| 03-02 | **音声時計**：音源ロード、ユーザー操作による\`AudioContext.resume()\`、再生・一時停止・シーク、曲offset、単一\`songTime\` | 音楽/ノーツ/VRoidが同一時刻基準。ブラウザの再生制約・停止/再開・ロード失敗を扱える |
+| 03-01 | **起動・画面**：`index.html`、ビルド/依存、描画シーン、タイトル→選曲→難易度→プレイ→結果、エラー表示 | 新GitHubのソースから起動し、画面遷移が実動作。VRoidが主画面の視認可能な位置にいる |
+| 03-02 | **音声時計**：音源ロード、ユーザー操作による`AudioContext.resume()`、再生・一時停止・シーク、曲offset、単一`songTime` | 音楽/ノーツ/VRoidが同一時刻基準。ブラウザの再生制約・停止/再開・ロード失敗を扱える |
 | 03-03 | **譜面パーサ**：beat→秒、BPM変更、同時押し、タップ/ホールド始点・終点、難易度、ノーツの一意ID、曲追加 | 15譜面を読み込める。破損譜面を無言で受理せず原因表示。時刻逆転と無効長がない |
 | 03-04 | **ノーツ表示**：4レーン、判定ライン、スクロール位置、音楽時刻と描画時刻の分離、解像度対応 | BPM・再生速度変化/ポーズ後でもノーツが音声時計に対応する |
-| 03-05 | **入力の統合**：方向キー・D/F/J/K、ゲームパッド、タッチの押下・離上を\`lane/time/phase/source\`へ標準化 | 多重入力・同時押し・長押し・フォーカス喪失/接続切断を扱い、ブラウザ別に検査可能 |
+| 03-05 | **入力の統合**：方向キー・D/F/J/K、ゲームパッド、タッチの押下・離上を`lane/time/phase/source`へ標準化 | 多重入力・同時押し・長押し・フォーカス喪失/接続切断を扱い、ブラウザ別に検査可能 |
 | 03-06 | **判定・採点**：ノーツ探索、判定幅、MISS、ホールド維持/離上、二重消費禁止、スコア/コンボ/精度、オフセット | 入力シミュレーションに対する判定・得点が期待値と一致、同一ノーツの重複判定0 |
 | 03-07 | **楽曲3曲・15譜面**：音源・難易度別譜面、選曲、BPM、音量、楽曲追加・譜面読込、既存解析技術を利用した自動譜面生成 | 3曲×5難易度が実曲で遊べる。生成譜面を検査・保存/読込して実プレイできる |
 | 03-08 | **VRoid表示**：VRM0/1読込、実モデル差替え、humanoidの正規化ボーン制御、描画・カメラ・照明・髪/表情の更新 | 2種類以上のVRMで全身表示とボーン更新が機能。差替え後の古いモデル・リソースを解放 |
@@ -180,12 +180,12 @@ STEP DRIVEは**VRoidで作ったVRM 3Dキャラクターが、プレイヤーと
 
 ### 03-B. ゲーム内部の**データ契約**（部品同士の接続条件）
 
-- **音声時刻：** \`songTimeSec\`（再生開始・ポーズ・再開を反映した音声基準の秒）。描画フレーム数は判定の真値にしない。
-- **譜面ノーツ：** \`{ noteId, lane, beat, type, durationBeats?, targetTimeSec }\`。laneは4方向、typeはtap/hold等、同時押しは別IDの同一beat。判定後は消費済み状態を保持し二重採点を防ぐ。
-- **入力イベント：** \`{ source, lane, phase, eventTimeSec }\`。sourceはkeyboard/gamepad/touch、phaseはpress/release。端末のraw timestampと\`songTimeSec\`への換算・補正を明示。
-- **判定イベント：** \`{ noteId, lane, judgement, timingErrorMs, songTimeSec, combo, score }\`。正しい方向・判定・成功/MISSをキャラクター制御へ明示的に送る。
-- **ダンスイベント：** \`{ state, bpm, beatPhase, direction, combo, motionId, interrupt, anchorFoot }\`。MISS時はキューをclearして待機へ遷移。判定側のノーツIDと時刻を辿れるようにする。
-- **VRM姿勢ログ：** \`{ songTimeSec, modelId, hips, leftFoot, rightFoot, support, root, pose, activeMotionId }\`。床面・接地状態・位置単位・VRM版を記録し、数値と映像を照合する。
+- **音声時刻：** `songTimeSec`（再生開始・ポーズ・再開を反映した音声基準の秒）。描画フレーム数は判定の真値にしない。
+- **譜面ノーツ：** `{ noteId, lane, beat, type, durationBeats?, targetTimeSec }`。laneは4方向、typeはtap/hold等、同時押しは別IDの同一beat。判定後は消費済み状態を保持し二重採点を防ぐ。
+- **入力イベント：** `{ source, lane, phase, eventTimeSec }`。sourceはkeyboard/gamepad/touch、phaseはpress/release。端末のraw timestampと`songTimeSec`への換算・補正を明示。
+- **判定イベント：** `{ noteId, lane, judgement, timingErrorMs, songTimeSec, combo, score }`。正しい方向・判定・成功/MISSをキャラクター制御へ明示的に送る。
+- **ダンスイベント：** `{ state, bpm, beatPhase, direction, combo, motionId, interrupt, anchorFoot }`。MISS時はキューをclearして待機へ遷移。判定側のノーツIDと時刻を辿れるようにする。
+- **VRM姿勢ログ：** `{ songTimeSec, modelId, hips, leftFoot, rightFoot, support, root, pose, activeMotionId }`。床面・接地状態・位置単位・VRM版を記録し、数値と映像を照合する。
 
 **参照する処理順：** 入力取得→音声時刻への変換→ノーツ判定→ゲームイベント確定→ダンスの優先/中断/選択→姿勢ブレンド・接地IK→VRM全身更新→3D/ノーツ/HUD描画。音声時計が進まないPAUSEでは、判定・ノーツ・振付・IKの「ゲーム時間」も進めない。レンダリングの処理順とゲーム時刻を混同しない。
 
@@ -193,13 +193,13 @@ STEP DRIVEは**VRoidで作ったVRM 3Dキャラクターが、プレイヤーと
 
 | 領域 | 予定ソース（具体的に作るもの） |
 |---|---|
-| 起動・画面 | \`index.html\`、\`src/app/\`、\`src/ui/\`、\`styles/\` |
-| 時計・楽曲・譜面 | \`src/audio/\`、\`src/rhythm/chart-loader\`、\`src/rhythm/judge\`、\`songs/\`、\`charts/\` |
-| 入力 | \`src/input/keyboard\`、\`gamepad\`、\`touch\`、\`input-adapter\` |
-| VRoid・骨格 | \`src/avatar/vrm-loader\`、\`retarget\`、\`pose\`、\`foot-contact\`、\`ik\` |
-| ダンス・AI | \`src/dance/state-machine\`、\`motion-selector\`、\`motion-blender\`、\`inference\` |
-| UI・設定・検証 | \`src/game/\`、\`src/settings/\`、\`tests/unit/\`、\`tests/integration/\`、\`tests/browser/\`、\`tests/fixtures/\` |
-| 素材・権利 | \`assets/manifest.json\`、\`docs/licenses.md\`、依存のロックファイル |
+| 起動・画面 | `index.html`、`src/app/`、`src/ui/`、`styles/` |
+| 時計・楽曲・譜面 | `src/audio/`、`src/rhythm/chart-loader`、`src/rhythm/judge`、`songs/`、`charts/` |
+| 入力 | `src/input/keyboard`、`gamepad`、`touch`、`input-adapter` |
+| VRoid・骨格 | `src/avatar/vrm-loader`、`retarget`、`pose`、`foot-contact`、`ik` |
+| ダンス・AI | `src/dance/state-machine`、`motion-selector`、`motion-blender`、`inference` |
+| UI・設定・検証 | `src/game/`、`src/settings/`、`tests/unit/`、`tests/integration/`、`tests/browser/`、`tests/fixtures/` |
+| 素材・権利 | `assets/manifest.json`、`docs/licenses.md`、依存のロックファイル |
 
 **局所試験の最低内容：** 空曲/無効譜面、同時押し2～4レーン、ホールドの途中離し、連打、判定時刻±境界、BPM/offset変化、ポーズをまたぐノーツ、ゲームパッド切断、VRM破損、モデル差替え、MISS直後の残存振付、AIモデル未読込、接地足が切り替わるフレーム。
 
@@ -245,7 +245,7 @@ STEP DRIVEは**VRoidで作ったVRM 3Dキャラクターが、プレイヤーと
 
 ### 04-C. 独立検証の記録形式
 
-各試験に\`test_id\`、要求ID、入力（曲・譜面・ノーツ列・BPM・VRM・端末）、実ブラウザとバージョン、ソースcommit/SHA、正解データとその根拠、実ログ/映像、測定値・単位・許容条件、期待/実結果、PASS/FAIL/UNVERIFIED、欠陥の再現手順、原因、修正コミット、同条件再試験結果を残す。**テスト本数・実行本数・PASS本数・FAIL本数・未実行本数**を区別し、レポート上の「完了」と実試験成功を混同しない。
+各試験に`test_id`、要求ID、入力（曲・譜面・ノーツ列・BPM・VRM・端末）、実ブラウザとバージョン、ソースcommit/SHA、正解データとその根拠、実ログ/映像、測定値・単位・許容条件、期待/実結果、PASS/FAIL/UNVERIFIED、欠陥の再現手順、原因、修正コミット、同条件再試験結果を残す。**テスト本数・実行本数・PASS本数・FAIL本数・未実行本数**を区別し、レポート上の「完了」と実試験成功を混同しない。
 
 **04合格条件：** 必須要求と対応試験の実行漏れ0、未解決の品質・ライセンスFAIL 0、ゲーム機能と15譜面・36動作ケース・VRM0/1・全入力方式の必要試験を実施。二重判定0・譜面時刻逆転0・左右誤り0・NaN/Inf 0・無入力/全MISS時の成功振付0。上記の接地/床貫通/初動/着拍/FPSの設計値を実測評価し、未達なら原因別に修正して再検査する。**制作担当の自己PASSだけでは不可。** 独立合格がなければ05へ進まない。
 
@@ -272,7 +272,7 @@ STEP DRIVEは**VRoidで作ったVRM 3Dキャラクターが、プレイヤーと
 ## 進捗・実行証拠・工程移行の基準
 
 ### 必須の進捗記録
-- \`requirement_id\` / 工程 / 対象機能 / 取得元・固定SHA / 対象コード/素材/ライセンス。
+- `requirement_id` / 工程 / 対象機能 / 取得元・固定SHA / 対象コード/素材/ライセンス。
 - 実操作（コマンド/API/対象環境）・実際の成果物パス・コミット/ファイルSHA・入出力。
 - 検査ケース数/実施数/PASS数/FAIL数/未検証数、失敗の再現条件と**実修正**・再実行結果。
 - 次の未完了の具体的対象。未取得・未実行はその事実を記録し、架空の取得、数字や合格報告を行わない。
