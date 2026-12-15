@@ -1,38 +1,126 @@
 {
-  "stage": "01",
   "role": "E",
+  "stage": "01",
+  "date": "2026-12-16",
   "verdict": "FAIL",
-  "reason": "初回保存物だけでは技術ライセンス・費用・8機能実証・実行環境の独立評価が揃わないため。実作業と独立検査を続ける必要がある。",
-  "source_roadmap_sha": "acd4c95a07bf338312ba35ffbf0c04dc102321f2",
-  "source_board_sha": "157ca2dade47dc46ab709d52ae56c17bcd83768c",
-  "source_readme_sha": "acd4c95a07bf338312ba35ffbf0c04dc102321f2",
-  "checks": [
+  "previous_evidence_sha": "c12e23506c513cee8a6da44bcd7e751b582045ce",
+  "root": {
+    "ROADMAP.md": "9ed58df06c531c5ab382bed6e9f5977aca71c9bb",
+    "GAME_REQUIREMENTS.md": "c72bf6475fd8db5e23f8f386c0bb5fcab0822114"
+  },
+  "acquisition": {
+    "url": "https://raw.githubusercontent.com/religa/stepfever/bfc323222aae35bbc9a35c7ec2ab7ccf3d0a9268/packages/core/src/conductor/conductor.ts",
+    "upstream_commit": "bfc323222aae35bbc9a35c7ec2ab7ccf3d0a9268",
+    "tree_blob": "10a041bf3517c2efedb8b6d2f1bc694bc944e6f6",
+    "local_blob": "10a041bf3517c2efedb8b6d2f1bc694bc944e6f6",
+    "source_chars": 11877,
+    "license": "MIT; local license blob ad2e4e0dd70d0134fa2692be492f7edc16a476d8",
+    "package": {
+      "name": "@stepfever/core",
+      "version": "0.1.0",
+      "description": "Core game logic for StepFever rhythm game - timing, judgment, scoring, and chart parsing",
+      "author": "step.fever.team",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/religa/stepfever.git",
+        "directory": "packages/core"
+      },
+      "keywords": [
+        "rhythm-game",
+        "stepmania",
+        "game-engine",
+        "timing",
+        "scoring"
+      ],
+      "type": "module",
+      "main": "./dist/index.js",
+      "types": "./dist/index.d.ts",
+      "exports": {
+        ".": {
+          "import": "./dist/index.js",
+          "types": "./dist/index.d.ts"
+        }
+      },
+      "scripts": {
+        "build": "tsc",
+        "dev": "tsc --watch",
+        "test": "vitest",
+        "typecheck": "tsc --noEmit"
+      },
+      "dependencies": {
+        "valibot": "^1.0.0"
+      },
+      "devDependencies": {
+        "fast-check": "^3.0.0"
+      }
+    }
+  },
+  "tests": [
     {
-      "path": "research/01-A-architecture.md",
-      "exists": false,
-      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation"
+      "name": "release only lift",
+      "pass": true
     },
     {
-      "path": "research/01-B-technology.md",
-      "exists": false,
-      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation"
+      "name": "input excludes lift",
+      "pass": true
     },
     {
-      "path": "research/01-C-capability.md",
-      "exists": false,
-      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation"
+      "name": "completion only note state",
+      "pass": true
     },
     {
-      "path": "research/01-D-failure-recovery.md",
-      "exists": false,
-      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation"
+      "name": "clock callback uses handler time",
+      "pass": true
     }
   ],
-  "requirements": [
-    "実行環境と既存資産のSHA根拠",
-    "候補技術の権利/実動作/費用の比較",
-    "主要8機能の必要条件",
-    "独立EのPASS"
+  "test_type": "独立JS静的ソース検査。実ゲーム/TypeScript実行ではない。",
+  "findings": [
+    "ホールド終点・曲終了・入力イベント時刻の保証がこのConductor単体にはない。採用保留。",
+    "02計画のquality-methods参照SHA 2443810281817e37e8710d6cd369633944e799d1 は現行 e1929331faacbe78fc1b2f4c47198d76c98f813c と不一致。Aが差分反映する必要あり。"
   ],
-  "independent_test": "各ソースのSHA・有無を新規に独立取得。実装/試験が存在することまでは未検証。"
+  "missing": [
+    {
+      "path": "research/technical-evidence-rhythm.md",
+      "api": "fetch_file",
+      "error": "404 NOT_FOUND"
+    },
+    {
+      "path": "research/licenses-and-compatibility.md",
+      "api": "fetch_file",
+      "error": "404 NOT_FOUND"
+    },
+    {
+      "path": "plans/03-verification-roadmap.md",
+      "api": "fetch_file",
+      "error": "404 NOT_FOUND"
+    },
+    {
+      "path": "plans/04-completion-roadmap.md",
+      "api": "fetch_file",
+      "error": "404 NOT_FOUND"
+    }
+  ],
+  "present": [
+    {
+      "path": "research/technical-evidence-vrm-dance.md",
+      "sha": "38005039b981b2f9a9be36ca97e74a76e884b1f2"
+    },
+    {
+      "path": "research/quality-methods.md",
+      "sha": "e1929331faacbe78fc1b2f4c47198d76c98f813c"
+    },
+    {
+      "path": "plans/02-production-roadmap.md",
+      "sha": "6e6d3ebc13f601ed0651e21ed872cc0d8d02751b"
+    }
+  ],
+  "external": [
+    "https://github.com/WebAudio/web-audio-api/issues/2461",
+    "https://bugzilla.mozilla.org/show_bug.cgi?id=2085696",
+    "https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/getOutputTimestamp",
+    "https://github.com/takumayellow/syncadence-v2/blob/main/docs/research/03-web-audio-timing.md",
+    "https://hinata-ya.tech/games/games/rhythm/tutorial/"
+  ],
+  "remaining": "固定依存実行、ホールド正解、音声実機時計、VRM/AI/モーション/曲/譜面/独立正解、3計画の完成と権利監査。次はホールド実装とテストの固定取得。"
 }
