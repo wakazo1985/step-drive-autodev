@@ -31,3 +31,41 @@
 4. 最終設計に必要なソースと再現素材を02で実取得する。ライセンス・費用・実際の権限が未確認の候補を推奨・採用しない。
 
 **現在の判定：01調査中。実装方式の採用はまだ確定していない。**
+
+## 2026-12-16｜現行ゲーム正本への整合・01-04 ダンス同期技術
+
+最新 ROADMAP.md blob 5c45fd9ceb66dfc317b252d66cc6a5cacabd72d6 はゲーム制作そのものを対象とする。台帳 dcb85e96578490dfad96f03dfdd02fb5d8c61aab と契約 47fd5bd8f95b982a8e98a9eef45a64999ab47395 は旧自動開発体制を対象とした割当を残している。上記旧調査は履歴として維持するが、現行ゲームの技術選定の代用にはしない。Bの所有パス内で現行01-04を調査し、Aに台帳・契約・正式成果物 docs/technology-selection.md の所有権整合を依頼する。
+
+### 固定版の公開ソース実取得（5/5）
+
+| 実取得ファイル | ref | blob SHA | 確認事項 |
+|---|---|---|---|
+| [AnimationAction.js](https://github.com/mrdoob/three.js/blob/r180/src/animation/AnimationAction.js) | r180 | 3a1b6de872a0aaf17b2c06d817e74fef9036eee8 | reset, stopFading, stopWarping, crossFadeFrom/To。warpはクリップ長比で変速するため拍同期の保証ではない |
+| [three.js LICENSE](https://github.com/mrdoob/three.js/blob/r180/LICENSE) | r180 | cf781430404b0ae0ba7d8dea3457a3515dd7c9b9 | MIT、著作権・許諾文の維持 |
+| [createVRMAnimationClip.ts](https://github.com/pixiv/three-vrm/blob/v3.5.0/packages/three-vrm-animation/src/createVRMAnimationClip.ts) | v3.5.0 | dfa3a140e1abffb598d13b3d87c084abf40b6449 | normalized boneへのトラック割当、VRM0の軸補正、腰高さ比による移動量調整。欠損骨はスキップ、分母ゼロ防御は当該関数内に見当たらない |
+| [three-vrm LICENSE](https://github.com/pixiv/three-vrm/blob/v3.5.0/LICENSE) | v3.5.0 | ed87d5f2705cf27f2bba838cfb7aebaba004ba49 | MIT、モデル・モーション素材の権利とは別 |
+| [animation package.json](https://github.com/pixiv/three-vrm/blob/v3.5.0/packages/three-vrm-animation/package.json) | v3.5.0 | 5b697920892ad48acd0d48016b1ebd4878e8ad77 | core 3.5.0、three peer >=0.137、開発依存 ^0.180.0、ESM/CJS。r180との宣言上の整合あり、実行互換未検証 |
+
+取得はGitHub接続の読取操作で成功。公開コードに追加有料API不要。固定版は候補であり最新・安全性保証ではない。02で配布物と依存の固定、ライセンス同梱、ブラウザ実行を確認する。
+
+### 独立資料と反証
+
+- [pixiv migration guide](https://pixiv.github.io/three-vrm/docs/documents/migration-guide-1.0.html): normalized boneの変更はVRM.updateでraw骨に反映。IKの処理順を固定し、raw骨補正が次回更新で上書きされないか検査。
+- [MDN 日本語](https://developer.mozilla.org/ja/docs/Web/API/AudioContext/getOutputTimestamp): 音声出力時刻とperformance時刻の対応。描画フレーム累積を判定時計にしない。
+- [Kovarら SCA 2002](https://graphics.cs.wisc.edu/Papers/2002/KSG02/) / [実験動画](https://research.cs.wisc.edu/graphics/Gallery/kovar.vol/Cleanup/): 接地制約の切替で不連続、膝伸展付近で膝跳ね、root調整が必要。単純IK・クロスフェードだけでは滑り防止にならない。論文の脚長変更はVRoidの体型維持条件と衝突し得るためそのまま採用しない。
+- [three.ws 実装例](https://github.com/nirholas/three.ws/blob/main/docs/3d-asset-pipeline.md): animation-manager.js、animation-retarget.jsでリターゲット・一回再生・復帰を扱うとの公開記述。実運用成功の自己報告であり独立実測ではない。固定版・ライセンス未確認なのでコード採用保留。
+- [three.js migration guide](https://github.com/mrdoob/three.js/wiki/Migration-Guide/bbd71846b57912569e0eb62f2973e284ef9241f5): 版更新による描画挙動変化がある。個別のダンス関連Issue/PRの原典取得は残件。無関係なIssueを合格根拠にしない。
+
+### 01-04 設計候補（03の実装ではない）
+
+音声出力の推定時刻を唯一の基準にし、入力イベントのperformance時刻を同じ時計へ変換する。拍位置は楽曲時刻とBPMマップから求め、待機・振付の位相を合わせる。READY/GROOVE/COUNTDOWNは成功振付なし。HIT/COMBOは判定済みイベントだけから方向・同時押し・連打に対応するクリップを選ぶ。MISSは成功キューを破棄し、現姿勢からRECOVER→GROOVEへ移行、次の成功で再開。古いfinishedイベントは状態世代番号で無効化する。PAUSEで時計・姿勢を固定し、再開時に音声位置を再取得。RESULTで成功キューを停止。
+
+接地は左右独立の支持区間と踵/爪先接触点を素材側で明示し、意図的滑走を固定支点と区別。正規化骨の合成後に支持点・骨盤位置・到達可能範囲を考慮したIKを評価する。AI推論は別候補として扱い、通常補間をAIと呼ばない。具体的なIKライブラリの版・権利・ブラウザ動作は未確認。
+
+02取得条件：左右支持・滑走・空中区間の正解付き待機/12振付、VRM0/1複数体型、3 BPM、欠損骨・腰高さゼロの異常入力、音声時刻と判定イベントのログ。04では36ケース、無入力/全MISS成功振付0、成功→MISS→再成功、左右誤り0、NaN 0、支持脚滑り5cm以下、床貫通1cm以下、反応100ms以内、着拍50ms以内、60fps目標/30fps以上を元条件のまま測る。
+
+### 局所数値検査
+
+JSの拍位相式のみ実計算: [{"bpm":90,"beatSeconds":0.6666666666666666,"phaseAtTwoBeats":2},{"bpm":120,"beatSeconds":0.5,"phaseAtTwoBeats":2},{"bpm":150,"beatSeconds":0.4,"phaseAtTwoBeats":2}]。2拍一致 3/3。音声・VRM・IK実行試験ではない。
+
+残件：固定IK実装、個別Issue/PR、実ブラウザ・音声遅延・素材権利、正式docsへの統合。01未合格、E独立検証・A承認待ち。
