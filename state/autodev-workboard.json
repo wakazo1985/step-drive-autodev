@@ -133,7 +133,11 @@
     "next_action": "01の既存証拠を再確認して未完成の研究と実証を進める"
   },
   "migration": {
-    "old_tasks_prompt_replacement": "pending",
-    "old_repo_mutations": 0
+    "old_tasks_prompt_replacement": "verified_5_of_5",
+    "old_repo_mutations": 0,
+    "new_repo_target": "wakazo1985/step-drive-autodev",
+    "task_settings_check": "5/5 enabled, same IDs, model gpt-6-sol, ultra, original hourly minute, prompt under 8000 UTF-16 units",
+    "automatic_run_verified": false,
+    "details": "Only task settings readback was verified. New scheduled executions are not yet independently proven to produce real artifacts."
   }
 }
