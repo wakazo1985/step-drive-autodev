@@ -1,0 +1,90 @@
+{
+  "purpose": "Track actual STEP DRIVE phase-01 acquisitions with grounded file SHAs, without claiming runtime success",
+  "phase": "01",
+  "status": "PARTIAL",
+  "scope": "manual acquisitions during automation remediation, not a scheduled A–E run",
+  "entries": [
+    {
+      "role": "B",
+      "upstream_repository": "pixiv/three-vrm",
+      "upstream_fixed_commit": "52e006029a3180f004a3fcbcdbfe2cb8ee193d89",
+      "classification": "MIT-licensed source example and documentation; not VRM model or proven browser runtime",
+      "files": [
+        {
+          "path": "research/source-examples/three-vrm/basic.html",
+          "blob_sha": "af7f380de8beee8cef09a0bd90ef0b87d9402183",
+          "text_chars": 3301,
+          "verified_from_github": true
+        },
+        {
+          "path": "research/source-examples/three-vrm/LICENSE",
+          "blob_sha": "ed87d5f2705cf27f2bba838cfb7aebaba004ba49",
+          "text_chars": 1072,
+          "verified_from_github": true
+        },
+        {
+          "path": "research/source-examples/three-vrm-animation/README.md",
+          "blob_sha": "5d6a5c7821722a4aac56dbca4932149a69e51813",
+          "text_chars": 331,
+          "verified_from_github": true
+        }
+      ],
+      "source_acquisition": "partial",
+      "runtime_or_dataset_validation": "not_tested"
+    },
+    {
+      "role": "C",
+      "upstream_repository": "religa/stepfever",
+      "upstream_fixed_commit": "bfc323222aae35bbc9a35c7ec2ab7ccf3d0a9268",
+      "classification": "rhythm game README/license; actual engine code and chart fixtures not yet acquired",
+      "files": [
+        {
+          "path": "research/source-examples/stepfever/README.md",
+          "blob_sha": "389f0d2bb3054bda341b7a9fd2c58d957d63e91e",
+          "text_chars": 5557,
+          "verified_from_github": true
+        },
+        {
+          "path": "research/source-examples/stepfever/LICENSE",
+          "blob_sha": "ad2e4e0dd70d0134fa2692be492f7edc16a476d8",
+          "text_chars": 1079,
+          "verified_from_github": true
+        }
+      ],
+      "source_acquisition": "partial",
+      "runtime_or_dataset_validation": "not_tested"
+    },
+    {
+      "role": "D",
+      "upstream_repository": "shimingyi/awesome-animation-datasets",
+      "upstream_fixed_commit": "d0a250fb1dbbf701fd9345d6bd98052a2d66a869",
+      "classification": "dataset index and license text; motion/ground truth dataset content not yet acquired",
+      "files": [
+        {
+          "path": "research/source-examples/awesome-animation-datasets/README.md",
+          "blob_sha": "55593e1f313000df54316226f3df22c913654823",
+          "text_chars": 58998,
+          "verified_from_github": true
+        },
+        {
+          "path": "research/source-examples/awesome-animation-datasets/LICENSE",
+          "blob_sha": "4d76803314646ad8b3bc74e95690d7c5752ddd17",
+          "text_chars": 1095,
+          "verified_from_github": true
+        }
+      ],
+      "source_acquisition": "partial",
+      "runtime_or_dataset_validation": "not_tested"
+    }
+  ],
+  "missing": {
+    "VRM_models": "not_acquired",
+    "AI_models_or_weights": "not_acquired",
+    "motion_clips": "not_acquired",
+    "licensed_music_3_songs": "not_acquired",
+    "rhythm_engine_source": "not_acquired",
+    "independent_ground_truth": "not_acquired",
+    "detailed_02_03_04_roadmaps": "not_created"
+  },
+  "independent_review": "not_performed_on_these_entries"
+}
