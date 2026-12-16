@@ -122,3 +122,10 @@
 - https://www.cs.cmu.edu/~rbd/papers/web-soundcool-wac2021.pdf (WAC 2021): マイクで物理マウスクリックと音声出力を同時録音しブラウザ音声遅延を推定する実験方法をWeb確認。ネットワーク遅延とは別計測。ゲームパッド・画面発光・VRM負荷の真値ではない。
 - https://github.com/takumayellow/syncadence-v2/blob/main/docs/research/03-web-audio-timing.md 日本語のリズムゲーム開発資料をWeb確認。event.timeStampと音声時計の写像を用いる設計案、ハンドラ実行時刻による判定ずれ、フレーム差分累積の問題を説明。第三者の設計記録であり実機検証済みとはしない。固定commit・ライセンス・依存・実装取得は未確認。
 - STEP DRIVE適用: 音声イベント通知・入力時刻・画面描画・実音声出力を区別し、外部録音/撮影で独立測定する。今回の比較資料はWeb本文確認のみ、資料の再配布権利・固定版未確認、転載なし。web-vitalsの原典2ファイルも取得したが既収集技術のため新規記録に数えない。実行試験0、独立滑走データ0。次は音声出力の物理測定用公開コードと校正素材。品質閾値・ゲーム実装なし。
+
+
+## 2026-12-17｜ブラウザ音声往復遅延の実コードと測定限界
+- https://github.com/teasoup90/audio-latency-test の原典4ファイルをAPI取得: src/audio-latency-test.js blob 0f3362ecc879d46f913abccb671df1acc583910d、README.md 602058f2d66d55393d21d6339a428ee52664b515、LICENSE 74359db725520c50cb201d077eaf434bfee2d490、package.json 764137e51d25d8973be9566862a6b46b94ea6f69。版0.1.0、2026 MIT原文確認、商用・改変・再配布は著作権/許諾表示保持条件付き。外部npm依存なし、ES module、Web Audio/AudioWorklet/getUserMedia、HTTPSまたはlocalhost、利用者操作とマイク許可が必要。commit日・固定commit未取得、blobで識別。
+- makeSequence は20msの1–8kHz掃引を0.3秒間隔で5回生成、crossCorrelate はFFT相関、detectDelay はピーク間隔と背景比を検査、measureRoundTrip はcurrentFrame付き録音と同じ音声時計で再生予約。stitch は欠落区間をゼロのまま残し、waitFor のタイムアウト結果を直接検査しないため、欠測/タイムアウトを明示する検査が必要。マイク取得前後の初期化がtry/finally外にあるため初期化失敗時の資源解放も検査候補。既定5成功を要求するが失敗上限到達時に3成功でも結果を返す場合がある。静的確認であり実行再現なし。
+- 独立比較: https://github.com/gilpanal/weblatencytest (WAC 2025報告) はMLS相関で100回比較、Ubuntu Chrome平均64.50ms/標準偏差7.94msと報告。https://source.android.com/docs/core/audio/latency/measure は物理ループバックと正規化相関を説明。https://android.git.googlesource.com/platform/external/oboe/%2Bshow/adfd7de17d4d509985a9bf95c7dbbd97ddb1f6e1/apps/OboeTester/docs/Usage.md は固定版のAndroid測定手順、https://developer.android.com/games/sdk/oboe/low-latency-audio は設定差による20ms対205msの往復遅延例。Android値をブラウザ閾値に転用しない。比較先はWeb閲覧のみ、個別権利・Issue/PR未確認、日本語検索実施したが独立日本語原典未取得。
+- STEP DRIVE適用: 外部音声経路の往復遅延と再現性を検査する候補。出力単独の遅延ではなく入力＋出力＋音響伝搬を含むため、2で割って出力遅延と断定しない。Bluetoothマイク使用時のプロファイル変更、AEC等の無効化要求が無視される場合、VRM描画負荷を別検査。原典4ファイル、実行試験0、実測0。次は上流合成テストの取得・実行と物理出力単独の独立測定方法。ゲーム制作・閾値設定なし。
