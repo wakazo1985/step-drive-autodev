@@ -87,3 +87,9 @@
 - 固定版f_measureは一対一のイベント対応をutil.match_eventsで求め、既定窓0.07秒。cemgil既定sigma 0.04秒。trim_beatsは5秒未満を除くためゲーム開始区間を別評価する。前節のmain版と区別。外部期待値 tests/test_beat.py: 0..9秒をtrimすると5..9秒、同一拍列は全6指標1、空列は警告と0、逆順/2次元/過大時刻はValueError、continuity([6,6],[6,7])とcontinuity([6,6],[6.5,7])は0。製品判定窓ではない。
 - 局所JSで原典trim期待値のみ照合: [5,6,7,8,9]、期待[5,6,7,8,9]と一致1/1。Python原典実行ではない。tests/data/beatディレクトリ取得はUNKNOWN Action failed、data/beatは404。個別fixture未取得。
 - 外部検索3語、リリース・仕様・原典照合。独立論文本文、日本語資料、個別Issue/PR・利用者事例は今回未取得。次はfixtureの個別パス取得、Python実行、独立拍注釈と3曲15譜面。採用確定なし、ゲーム制作なし。
+
+
+## 2026-12-17｜Beat This! 独立拍注釈
+- 固定タグv1.1の原典2件取得: https://github.com/CPJKU/beat_this_annotations/blob/v1.1/README.md blob 802fdbfd104eed651c05ad84fba840797d111b23、同タグ LICENSE blob 50eee312368a2fad9fa1ebd46f882172999d8694。2024 Institute of Computational Perception MIT原文（ソフトウェア・文書の商用/再配布可、表示保持）。第三者由来の個別注釈と楽曲の権利は別途確認、音源再配布不可否未確定。固定commit未取得。READMEは原典論文の引用を要求し、RWCの一部変換誤りを警告。main READMEの修正説明と固定タグREADMEの警告が異なるためRWCを正解として無条件使用しない。
+- 論文 https://arxiv.org/abs/2407.21658 (2024-07-31) の概要確認: DBNなしの拍/小節頭検出はF1改善を報告する一方、難しいジャンルと連続性評価の弱点を認める。独立評価 https://music-ir.org/mirex/wiki/2026%3AAudio_Beat_Tracking_Results と https://www.music-ir.org/mirex/wiki/2026%3AAudio_Beat_Tracking はGTZAN 999曲等の評価と開発用利用禁止を記載。評価用データを調整用に流用しない。別研究 https://github.com/fosfrancesco/md_beat_this/blob/main/README.md はv1.1注釈に対応する予測列とmir_evalによる再評価手順を公開。第三者実装例 https://github.com/Inc-G/music_beat_tracking はGTZAN/Ballroom利用と定速制約を記載、実行未確認。
+- 個別注釈取得はgtzan/gtzan_blues_00000.beats.txt、gtzan/blues.00000.beats.txt、gtzan/gtzan_blues_00000/track.beats.txt、track.beats、track.txt、gtzan/gtzan_blues_00000.beats が404、gtzanディレクトリはUNKNOWN Action failed。実注釈0件、音源0件、実行0件。代替候補 https://huggingface.co/datasets/m-a-p/GTZAN/blob/main/GTZANBeatTracking.train.jsonl の公開本文で秒単位beat/downbeat・tempo・meterを確認したがファイル全体未取得、学習分割であり独立評価用には採用しない。Python/numpy/mir_evalは別研究の評価依存、注釈自体はテキスト。次は正確なファイル一覧から個別注釈取得、原権利照合、独立評価実行。3曲15譜面は未確保。検索3語、個別Issue/PR・論文全文未確認。ゲーム制作なし。
