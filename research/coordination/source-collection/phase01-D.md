@@ -106,3 +106,12 @@
 - FootSkateFromHeight はY上向き、開始フレームの高さだけで接地候補を選び3次元速度を平均するため離地時の垂直速度も含む。FootSkateRatio は連続2フレームの高さと3次元速度で判定。FootSkateFromContacts は予測接地を使用し、接地数ゼロなら分母epsilonにより平均0となるため、良好な固定支持と評価対象なしを区別する必要がある。FootContactConsistency は高さ/速度のヒューリスティックと予測の一致であり独立真値ではない。lengths=1の分母ゼロも入力条件として検査候補。意図ラベルはこれらの式にない。既定閾値はゲーム合格値にしない。
 - 公式指標 https://research.nvidia.com/labs/sil/projects/kimodo/docs/benchmark/metrics.html と固定コードを照合。独立比較 https://github.com/vt-vl-lab/footskate_reducer/blob/master/DATASET.md は左右踵/つま先の人手接地注釈と未注釈-1を区別、Human3.6M映像は権利上配布しない。データ実取得・個別権利未確認。https://github.com/nv-tlabs/kimodo/issues/52 （2026-09-28作成、10-15閉鎖）の第三者再現報告をAPI本文取得: RTX4080、torch 2.11.0+cu128、固定58e781898b3dでFP32とTF32の生成条件を比較し、6区分で厳密FP32のSkateが公表値より9–12%低く、TF32設定時は公表値との差0.005cm/s以内と報告。これは第三者の報告で今回再現していない。コメント・修正PR未取得。STEP DRIVEではGPU/数値精度/FPS/骨格スケールを記録し、異なる環境の指標を直接比較しない。
 - 原典4ファイル、Issue本文1件取得。実行試験0、独立滑走意図データ0。日本語検索を含む3検索を実施したが独立日本語論文未取得。次は人手接地注釈の正規取得と権利確認、固定支持/意図滑走の対データ、評価対象なしの明示。ゲーム実装・品質閾値設定なし。
+
+
+## 2026-12-17｜UnderPressureのコード・素材権利の分離と接地評価の限界
+- https://github.com/InterDigitalInc/UnderPressure/blob/main/LICENCE.txt をAPI全文取得（blob ab6da96edb6c97a679fa69795dcd9bacd68440b4）。2022年の研究実装。独自の限定評価ライセンス第1～3条は基礎研究限定、第三者に提供する製品は無料でも対象外、改変禁止、原文コピー配布はライセンス添付条件。したがって公開ゲームへの組込候補から除外。データは別条件 https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi%3A10.57745%2FFYXKXY （2025-04-08、CC BY-NC-SA 4.0）。重み個別権利未確認。論文 https://arxiv.org/abs/2208.04598 （2022-08-09）は足圧同期と推定法の比較を報告。README指定 Python 3.9.7、PyTorch 1.10.2、可視化Panda3D 1.10。commit未固定、ブラウザ未検証。
+- data.py blob 775f8cfc313b5222ab0aef4783d1ca66bb33a341、metrics.py blob 0abfd700820985e105dac913f5ff975e322dc6fe をAPI取得。静的確認のみ。Contacts.from_forces は100Hz系列に平滑化と荷重条件を適用し前足部/後足部を区別するため、生センサー値そのものと接地ラベルは別。Fscoreは予測・真値とも陽性ゼロの場合に分母ゼロとなる式であり評価対象なしを別記録すべき。コードの転載・改変・実行なし。代替の評価実装候補は既収集のMIT ezc3dによる実測力解析。独立滑走意図は未確保。
+
+## 2026-12-17｜日本語ダンス研究の足状態分類と独立真値の区別
+- https://www.jstage.jst.go.jp/article/jsmermd/2013/0/2013__2P1-B04_1/_pdf （日本機械学会ロボティクス・メカトロニクス講演会、2013-05-22～25）図3、表1、図8～10をWeb確認。Ground/Touch/Point/Slide/Draw/Fan/Airの7状態を足首高さ、yaw角速度、足首速度、pitch角、支持脚により識別する研究。滑走や旋回を一律異常扱いしない分類の参考。ただし推定分類であり独立した振付意図の真値ではない。実コード・注釈データ・個別権利・依存版未取得、採用保留。
+- 独立比較 https://www.tnt.uni-hannover.de/tnt/dataset-moof は30fpsの複雑な足動作映像と半自動2D足点注釈を提供するが非商用研究限定、署名契約必要、支持荷重・意図ラベルとは異なる。https://geometry.stanford.edu/projects/human-dynamics-eccv-2020/content/contact-and-dynamics-2020.pdf （ECCV 2020）は合成接地ラベルが位置と移動量による推定であることを明示。実測独立真値として扱わない。比較資料はWeb閲覧のみ。日本語・英語3検索、原典コード/権利3ファイル取得、実行0、実データ0、個別Issue/PR未取得。次は商用条件明示の独立支持データと滑走意図の対データ。ゲーム制作・閾値設定なし。
