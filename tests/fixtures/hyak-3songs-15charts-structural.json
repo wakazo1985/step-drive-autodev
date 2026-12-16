@@ -1,0 +1,189 @@
+{
+  "schema": "phase01-provisional-simfile-structure-v1",
+  "songs": [
+    {
+      "id": "ep1",
+      "title": "hyak ep1",
+      "bpm": 180,
+      "bars": 120,
+      "seconds": 160
+    },
+    {
+      "id": "ep4",
+      "title": "hyak ep4",
+      "bpm": 200,
+      "bars": 132,
+      "seconds": 158.4
+    },
+    {
+      "id": "ep5",
+      "title": "hyak ep5",
+      "bpm": 210,
+      "bars": 140,
+      "seconds": 160
+    }
+  ],
+  "checks": [
+    {
+      "song": "ep1",
+      "difficulty": "Beginner",
+      "measures": 120,
+      "notes_rows": 60,
+      "hold_heads": 0,
+      "hold_tails": 0,
+      "pass": true
+    },
+    {
+      "song": "ep1",
+      "difficulty": "Easy",
+      "measures": 120,
+      "notes_rows": 120,
+      "hold_heads": 0,
+      "hold_tails": 0,
+      "pass": true
+    },
+    {
+      "song": "ep1",
+      "difficulty": "Medium",
+      "measures": 120,
+      "notes_rows": 240,
+      "hold_heads": 15,
+      "hold_tails": 15,
+      "pass": true
+    },
+    {
+      "song": "ep1",
+      "difficulty": "Hard",
+      "measures": 120,
+      "notes_rows": 480,
+      "hold_heads": 10,
+      "hold_tails": 10,
+      "pass": true
+    },
+    {
+      "song": "ep1",
+      "difficulty": "Challenge",
+      "measures": 120,
+      "notes_rows": 960,
+      "hold_heads": 8,
+      "hold_tails": 8,
+      "pass": true
+    },
+    {
+      "song": "ep4",
+      "difficulty": "Beginner",
+      "measures": 132,
+      "notes_rows": 66,
+      "hold_heads": 0,
+      "hold_tails": 0,
+      "pass": true
+    },
+    {
+      "song": "ep4",
+      "difficulty": "Easy",
+      "measures": 132,
+      "notes_rows": 132,
+      "hold_heads": 0,
+      "hold_tails": 0,
+      "pass": true
+    },
+    {
+      "song": "ep4",
+      "difficulty": "Medium",
+      "measures": 132,
+      "notes_rows": 264,
+      "hold_heads": 17,
+      "hold_tails": 17,
+      "pass": true
+    },
+    {
+      "song": "ep4",
+      "difficulty": "Hard",
+      "measures": 132,
+      "notes_rows": 528,
+      "hold_heads": 11,
+      "hold_tails": 11,
+      "pass": true
+    },
+    {
+      "song": "ep4",
+      "difficulty": "Challenge",
+      "measures": 132,
+      "notes_rows": 1056,
+      "hold_heads": 9,
+      "hold_tails": 9,
+      "pass": true
+    },
+    {
+      "song": "ep5",
+      "difficulty": "Beginner",
+      "measures": 140,
+      "notes_rows": 70,
+      "hold_heads": 0,
+      "hold_tails": 0,
+      "pass": true
+    },
+    {
+      "song": "ep5",
+      "difficulty": "Easy",
+      "measures": 140,
+      "notes_rows": 140,
+      "hold_heads": 0,
+      "hold_tails": 0,
+      "pass": true
+    },
+    {
+      "song": "ep5",
+      "difficulty": "Medium",
+      "measures": 140,
+      "notes_rows": 280,
+      "hold_heads": 18,
+      "hold_tails": 18,
+      "pass": true
+    },
+    {
+      "song": "ep5",
+      "difficulty": "Hard",
+      "measures": 140,
+      "notes_rows": 560,
+      "hold_heads": 12,
+      "hold_tails": 12,
+      "pass": true
+    },
+    {
+      "song": "ep5",
+      "difficulty": "Challenge",
+      "measures": 140,
+      "notes_rows": 1120,
+      "hold_heads": 9,
+      "hold_tails": 9,
+      "pass": true
+    }
+  ],
+  "chart_count": 15,
+  "passed": 15,
+  "failed": 0,
+  "format": "StepMania .sm, dance-single, 4 lanes, 5 difficulties per music file",
+  "source_parser": {
+    "path": "research/source-examples/stepfever/sm-parser.ts",
+    "sha": "7ff44b752751a685f9530d7313d42eacb342169f"
+  },
+  "method": "JS grammar/measure/column/hold-head-tail structural checks in functions.exec only; actual upstream parseSM was not invoked",
+  "notes": "Fixtures are provisional and unaudited against rendered audio. Not a declaration that licensed audio or game-ready 15 charts are complete. Custom placeholder note patterns are NOT automatic chart generation from actual audio.",
+  "audio_rendered": false,
+  "asset_promotion_allowed": false,
+  "files": [
+    {
+      "path": "tests/fixtures/hyak-ep1-preliminary.sm",
+      "sha": "3450d0593eccc85129703e4c89128f8d2811e0e3"
+    },
+    {
+      "path": "tests/fixtures/hyak-ep4-preliminary.sm",
+      "sha": "c7b65b0f8a3c2536ca5913d00289516d3288ad7a"
+    },
+    {
+      "path": "tests/fixtures/hyak-ep5-preliminary.sm",
+      "sha": "53668b36d649c837864f8c3eadea765778ab79df"
+    }
+  ]
+}
