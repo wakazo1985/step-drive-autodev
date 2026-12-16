@@ -1,7 +1,7 @@
 {
   "role": "E",
   "stage": "01",
-  "roots": [
+  "root": [
     {
       "path": "ROADMAP.md",
       "sha": "9ed58df06c531c5ab382bed6e9f5977aca71c9bb"
@@ -11,115 +11,124 @@
       "sha": "c72bf6475fd8db5e23f8f386c0bb5fcab0822114"
     }
   ],
-  "inspected": [
+  "examined": [
     {
       "path": "research/game-requirements-and-source-map.md",
       "sha": "99cbec335ad7760ce13b5b3b80a775da68ad81fe",
-      "length": 3127,
-      "present": true,
-      "syntax": "NOT_APPLICABLE"
+      "bytes": 4583,
+      "present": true
     },
     {
       "path": "research/technical-evidence.md",
       "sha": "e0236308a2893b607f9083731999b4e26ca2dd7c",
-      "length": 1544,
-      "present": true,
-      "syntax": "NOT_APPLICABLE"
+      "bytes": 1560,
+      "present": true
     },
     {
       "path": "research/technical-evidence-vrm-dance.md",
       "sha": "1c552327f6bb35daa36b29c7827ecfe0f101f379",
-      "length": 3959,
-      "present": true,
-      "syntax": "NOT_APPLICABLE"
+      "bytes": 5481,
+      "present": true
     },
     {
       "path": "research/technical-evidence-rhythm.md",
       "sha": "d4edf4ac736c308731b75dee598e0b96d0416a6b",
-      "length": 3059,
-      "present": true,
-      "syntax": "NOT_APPLICABLE"
+      "bytes": 3091,
+      "present": true
     },
     {
       "path": "research/quality-methods.md",
       "sha": "b3abff43fad6837e1050cb876dbd25d15408ac1a",
-      "length": 16150,
-      "present": true,
-      "syntax": "NOT_APPLICABLE"
+      "bytes": 19808,
+      "present": true
     },
     {
       "path": "research/licenses-and-compatibility.md",
       "sha": "be4758f3f0e88b3041bdf232de64f647b82bca6c",
-      "length": 1798,
-      "present": true,
-      "syntax": "NOT_APPLICABLE"
+      "bytes": 3066,
+      "present": true
     },
     {
       "path": "assets/manifest.json",
       "sha": "79065a81b2423994188e2dca7707c524bd38c763",
-      "length": 1310,
-      "present": true,
-      "syntax": "JSON_VALID"
+      "bytes": 1310,
+      "present": true
     },
     {
       "path": "evidence/01-source-acquisition.json",
       "sha": "9cf6a4940193e50826bd079e2775967d062c73b7",
-      "length": 3413,
-      "present": true,
-      "syntax": "JSON_VALID"
+      "bytes": 3415,
+      "present": true
     },
     {
       "path": "plans/02-production-roadmap.md",
       "sha": "6e6d3ebc13f601ed0651e21ed872cc0d8d02751b",
-      "length": 2031,
-      "present": true,
-      "syntax": "NOT_APPLICABLE"
+      "bytes": 3477,
+      "present": true
     },
     {
       "path": "plans/03-verification-roadmap.md",
       "sha": "90383d2e84e161ee213f01e5fcfe2508718a7a82",
-      "length": 1763,
-      "present": true,
-      "syntax": "NOT_APPLICABLE"
+      "bytes": 3510,
+      "present": true
     },
     {
       "path": "plans/04-completion-roadmap.md",
       "sha": "d6814191abb30bec3a489643abd4e29c83b2b78b",
-      "length": 2570,
-      "present": true,
-      "syntax": "NOT_APPLICABLE"
+      "bytes": 4304,
+      "present": true
     }
   ],
-  "fixtures": [],
-  "fixturesError": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
-  "assetSummary": {
-    "total": 0,
-    "music": 0,
-    "charts": 0,
-    "vrm": 0,
+  "plans": [
+    {
+      "path": "plans/02-production-roadmap.md",
+      "sha": "6e6d3ebc13f601ed0651e21ed872cc0d8d02751b",
+      "chars": 2031
+    },
+    {
+      "path": "plans/03-verification-roadmap.md",
+      "sha": "90383d2e84e161ee213f01e5fcfe2508718a7a82",
+      "chars": 1763
+    },
+    {
+      "path": "plans/04-completion-roadmap.md",
+      "sha": "d6814191abb30bec3a489643abd4e29c83b2b78b",
+      "chars": 2570
+    }
+  ],
+  "fixture_sha": "4c51c8a2dc130cceda43dede159d5d2471f039f4",
+  "independent_functional_results": {
+    "path": "evidence/01-E-functional-results.json",
+    "sha": "629b8b292bcfbf6fd175ac54066e4e8a58f5bcb7",
+    "commit": "a3305355c03a7499c49511ecb8d7e09fb090b096",
+    "verified": true,
+    "pass": 13,
+    "fail": 0
+  },
+  "kindCounts": {
+    "song": 0,
+    "chart": 0,
+    "vrm0": 0,
+    "vrm1": 0,
     "motion": 0,
-    "aiWeight": 0
+    "ai_weight": 0,
+    "ground_truth": 0
   },
-  "tests": {
-    "file_json_parse_pass": 2,
-    "file_json_parse_fail": 0,
-    "real_vrm_test": 0,
-    "real_music_test": 0,
-    "independent_source_execution": 0
-  },
-  "checks": {
+  "gates": {
     "required_files": true,
-    "manifest_parses": true,
-    "licensed_usable_music3": false,
-    "licensed_usable_charts15": false,
-    "verified_vrm": false,
-    "verified_motion": false,
-    "verified_ai_weight": false,
-    "fixtures_present": false,
-    "all_plans": true,
-    "independent_runtime_evidence": false
+    "plans": true,
+    "independent_arithmetic": true,
+    "licensed_3_songs": false,
+    "validated_15_charts": false,
+    "vrm0": false,
+    "vrm1": false,
+    "motion": false,
+    "ai_weight": false,
+    "independent_ground_truth": false,
+    "documented_acquisitions": true,
+    "browser_and_model_runtime": false
   },
   "independent_status": "FAIL",
-  "reason": "Missing verified source/data/test evidence; independent runtime is not executed. No PASS from filenames or declared labels alone.",
-  "next": "Obtain actual licensed VRM, music, motions, weights, fixtures and run independent model/audio/ground-truth tests. Verify E work is not duplicated A-D."
+  "note": "Independent calculation is not browser/model/audio/hold validation; never treat mere manifest labels as proofs. Manual runtime evidence has separate provenance.",
+  "next": "Acquire actual CC0 audio files, two VRM version model files and rights, motion, weights, 15 song charts and independent contact data, then run real runtime/e2e tests."
 }
