@@ -21,3 +21,9 @@
 |8|上記全成果と実入力|02局所試験ログ・版固定|実曲・VRM・入力で開始から結果まで、成功/MISS/再成功、失敗修正と回帰。03へ独立試験入力を渡す|
 
 未取得: VRM実体、AI重み、実モーション、3曲/SE、15譜面、独立正解、全依存、03/04計画。現段階では詳細計画の部分成果であり01合格ではない。次回は判定/ホールド実装と固定テストを取得して実行可能性を補う。
+
+
+## 2026-12-16 A実取得に基づく追記（01中・02着手禁止）
+- 4レーン判定候補の上流 StepFever JudgmentEngine: research/source-examples/stepfever/judgment-engine.ts (blob 99c2830eb34a2bf10b7f3613c155074f9e408846), MIT。Node.js 22.16.0 / TypeScript変換後に実関数13件を実行し13件PASS。tests/fixtures/stepfever-judgment-engine-node.json (4c51c8a2dc130cceda43dede159d5d2471f039f4)。Eの別方式再計算 evidence/01-E-functional-results.json。hold終点・同時押し・曲終了・ブラウザ時計・製品独自品質閾値は未検証、開発採用は未確定。
+- 音楽3曲の候補：research/source-examples/hyak-bgm/{hyak_synth.py,build_track_ep1_fullver.py,build_track_ep4_fullver.py,build_track_ep5_fullver.py}（固定上流commit 0ec68c92558fe2cb3007d74b932ca0947bde3cb1, CC0 LICENSE同ディレクトリ）。宣言BPM 180/200/210、生成実行にPython/NumPy/SciPyが必要。**WAV/MP3実体は0件**。コード収集を楽曲3曲取得合格に数えない。
+- 02の具体的音楽受入手順（01の残件）：固定ソースを権利に従い取得→依存版・生成実行ログ・WAVファイルハッシュ・実曲長と拍を記録→合法配布先を確定→各曲5譜面・独立時刻入力と判定結果を確保してから02実装を開始。03/04計画は存在するが独立試験と権利条件の補完が必要。
