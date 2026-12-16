@@ -72,3 +72,12 @@
   "missing": "Physical VRM, motion, AI weights, licensed 3 songs/15 charts, independent ground truth and browser tests remain unverified until actual evidence.",
   "next": "Recheck GAME_REQUIREMENTS missing capability, discover different license-compatible source/model/data; use separate direct retrieval and tests."
 }
+
+
+## 2026-12-16 01:00Z 実モデル取得経路の追加調査（B補足・未取得）
+- 上流: madjin/vrm-samples, 固定コミット e16eb187100149a315ad92c3c9968f1d5baa6c7d、README blob e3526e07eb071418cbc1649dcc92cd59d0f1dc9f。
+- GitHub contents API を実呼出し、Avatar_Orion.vrm 6,148,340 bytes / blob f9116aaf596cf3ce0ae433951a96155171fef633、cryptovoxels.vrm 238,284 bytes / blob 985c917c1823c4235c4b617b64e7ead27236948d を確認。
+- 固定モデルの取得URL候補: https://raw.githubusercontent.com/madjin/vrm-samples/e16eb187100149a315ad92c3c9968f1d5baa6c7d/Avatar_Orion.vrm
+- README は AvatarSample_A/B/C を独自条件モデル、別の一群を CC0 モデルと分ける。Avatar_Orion 個体の埋込VRMメタデータと具体的許諾が未読のため、当該ファイルをCC0と断定しない。各モデルごとの権利を要照合。
+- 実取得試行: curl -L (15s制限) は DNS エラー curl:(6) Could not resolve host: raw.githubusercontent.com、HTTPレスポンス0・ダウンロード量0。web.run のraw .vrm開封も非テキストで失敗。GitHubテキストAPIはバイナリ内容を返さない。**モデル本体未取得、読み込み/骨格/ブラウザ試験0件、PASS禁止**。
+- 再開点: バイナリ取得可能な正規HTTP環境で固定URLからダウンロードし、SHA-256/GLBヘッダ/VRM 0.xまたは1.0/埋込許諾/左右脚骨格を実検査。モデル別許諾に抵触する場合は商用使用可能な別モデルを探索。追加課金・Actionsは不要。
