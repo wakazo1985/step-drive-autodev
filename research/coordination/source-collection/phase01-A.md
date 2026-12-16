@@ -166,3 +166,10 @@
 - https://ffmpeg.org/ffprobe-all.html のshow_frames/show_entries、https://www.ffmpeg.org/ffmpeg.html のfps_mode仕様を照合。CFR変換はフレーム複製・欠落を生じ得るため、可変FPSの録画を連番÷平均FPSで測定しない。PTSと復号画素の対応を保持する候補。best_effort_timestampは推定値であり物理出力時刻ではない。
 - 独立資料 https://www.swgde.org/wp-content/uploads/2023/11/2018-11-20-SWGDE-Technical-Notes-on-FFmpeg_v2.pdf#page=25 （2018-11-20）の該当抜粋はPTSとDTS・推定時刻の差を指摘。録画メタデータと実際の表示時刻を区別する。論文全文・日本語独立資料・利用者事例未取得。日英検索実施。
 - 新規公開ソース全文1件、実行試験0件。次回は可変FPSの合成素材でPTSと画素対応を実測、長時間ドリフト・PEAVS評価CSVを探索。ゲームの品質閾値は決定しない。担当A台帳のみ変更。
+
+
+## 2026-12-17 05時｜可変FPSの画素とPTSの実測照合
+- 正本2件と既存台帳取得。新規原典 https://github.com/FFmpeg/FFmpeg/blob/n6.1.1/libavfilter/f_select.c blob 47e36f001465c2ab72e5b284083f8ad641599169 全文取得。select_frameは入力フレーム番号VAR_Nを設定し、filter_frameは選択されたフレームを後段へ渡す。LGPL2.1以降、商用利用・再配布は既取得ライセンスとビルド条件に従う。libavfilter内部依存、外部CLI利用候補。タグ日時未取得。
+- 独立資料 https://pyav.org/docs/stable/api/stream.html と https://pyav.org/docs/stable/api/time.html は平均FPSより生の時刻を推奨し、PTS×time_baseで秒を求める。https://github.com/Breakthrough/PySceneDetect/blob/main/website/pages/faq.md はPyAV/OpenCVのVFR対応とMoviePyの非対応を説明（Web抜粋確認、実ソース・ライセンス未取得、採用保留）。https://ffmpeg.org/pipermail/ffmpeg-devel/2025-January/338890.html (2025-01-27) はsetptsのFPSメタデータ変更による互換性問題と修正提案。日英検索3件、独立日本語資料・論文新規取得なし。
+- Linux FFmpeg 7.1.5-0+deb13u1で実行。ffmpeg -v error -f lavfi -i nullsrc=s=16x16:r=10:d=0.6 -vf "geq=lum='20+30*N':cb=128:cr=128,select='not(eq(n,1)+eq(n,4))'" -fps_mode passthrough -c:v ffv1 v.nut 。ffprobe -v error -select_streams v -show_frames -show_entries frame=pts_time -of json v.nut と ffmpeg -v error -i v.nut -fps_mode passthrough -pix_fmt yuv420p -f rawvideo - を実行。Pythonで384バイト単位の先頭画素を検査。期待PTS秒 [0,0.2,0.3,0.5]、実測同一。期待輝度 [20,80,110,170]、実測同一。1動画・2アサーション一致。連番÷10なら[0,0.1,0.2,0.3]となり最大200ms誤る。合成動画のみ、音声・物理出力・実VRM・Windows・固定タグ実行は未試験。生成物は一時領域のみ。
+- 新規公開ソース1件、局所実行1条件。次回は音声PTSと長時間ドリフト、PEAVS評価CSVの実体を探索。ゲーム品質閾値は決定しない。担当A台帳のみ変更。
