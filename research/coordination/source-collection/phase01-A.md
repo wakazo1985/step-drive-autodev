@@ -97,3 +97,14 @@
 - 独立研究 Reimers & Stewart, 2016-07-15, https://doi.org/10.3758/s13428-016-0758-5 （https://pmc.ncbi.nlm.nih.gov/articles/PMC5003904/）はBlack Box Toolkitで音・画面の実際の開始差を計測、当時のJavaScript環境で35–61msの音声遅れを報告。現行ブラウザや本ゲームの閾値ではない。Newell, 2024-06-05, https://www.tdcommons.org/dpubs_series/7076/ は画面センサーと音声信号の相関による連続計測を記述、CC BY 4.0の技術開示であり実装コード取得ではない。日本語 https://developer.mozilla.org/ja/docs/Web/API/AudioContext/getOutputTimestamp と仕様 https://www.w3.org/TR/webaudio-1.0/ を照合。時計推定と物理出力測定を区別する。研究本文の該当箇所をWeb確認、PDF・付属データ未取得。
 - 合成試験: a/b=切替前の処理/出力時計、c/d=切替直後、e/f=後続。上流の比較条件を転記し正常・ゼロ逆行・過大ジャンプ・停止を比較。[{"a":10,"b":9.8,"c":10.2,"d":10,"e":10.5,"f":10.3,"expected":true,"actual":true},{"a":10,"b":9.8,"c":10.2,"d":0,"e":10.5,"f":0.3,"expected":false,"actual":false},{"a":10,"b":9.8,"c":11.2,"d":11,"e":11.5,"f":11.3,"expected":false,"actual":false},{"a":10,"b":9.8,"c":10.2,"d":10,"e":10.2,"f":10,"expected":false,"actual":false}]。一致 4/4。実ブラウザ試験ではない。
 - 新規公開ファイル全文取得1件、ライセンス再取得1件、合成試験4件、実ブラウザ/VRM試験0件。次回は音画同期の公開測定実装・独立データ、出力先変更のブラウザ互換性を探索。今回の変更は担当A台帳のみ。
+
+
+## 2026-12-16 20時｜外部録画による音画同期測定 Metiq
+- 正本ROADMAP.md、GAME_REQUIREMENTS.md、既存台帳を取得。音声時計の内部検査とは別に、外部録画から音画差とフレーム欠落を測定する候補を収集。
+- https://github.com/chemag/metiq のmasterから6ファイル全文取得。main指定は404（No commit found for the ref main）、masterで解消。固定commit/更新日は未取得、以下のblob SHAで取得内容を識別する。
+- README.md e4f7ed0d8ce99403c440bb1fbcec4712891623fb: 基準映像の連番と周期的chirpを対応させ、録画後の音声マークと映像番号の差を測る。Gray codeとArUcoで隣接フレーム混合に対応。著者の実測例は端末・録画条件依存であり本ゲームの合格値にしない。
+- src/metiq.py 28c2765b3f53cf069d339c6cb3fb0349c147f8e9: CLI入口main、get_options。src/vft.py 516311d69a324ac3cfdc7933935d35d7b8f8c7cb: generate_graycode、graycode_parse、detect_tags、gray_bitstream_to_num。src/media_analyze.py d8855d6b6fe71a9bb9113f0f2d67decd0315aef5: calculate_avsync、match_video_to_audio_timestamp、calculate_video_playouts、avsync_stats_function。音画差の平均・分散・分位点を扱う。ブラウザ内ライブラリではなく外部検証用Python CLI候補。
+- requirements.txt cb409c406ea17e5a335b5db0e84b521819326251: numpy、scipy、graycode、opencv-contrib-python-headless、pandas、Shapely、matplotlib。READMEにはFFmpegも記載。依存版固定・Windows動作は未確認。LICENSE df793b15abe57763d8d6f7df44e0c36b14857f3e: BSD-3-Clause、Meta Platforms 2023、著作権・条件・免責保持、無断推薦禁止で商用・改変・再配布可能。動画素材と依存の権利は別確認。
+- 独立比較 https://psychopy.org/general/timing/ は外部光センサー・マイクによる実測とジッタ評価を推奨。https://psychtoolbox.org/docs/PsychPortAudioTimingTest は光センサーとマイクによる同時出力検証。日本語 https://h-path.co.jp/service_product/latencymeasurementunit_multi_sound_latency/ は同様の物理計測方式の製品例（購入しない）。https://github.com/jmkao/ltc-sync はLTC音声と映像OCRによる別方式、権利未確認で採用保留。https://github.com/distribtech/lipsync-monitor は発話顔の動きを必要とするため音楽のみの全身ダンス測定には不適合。各比較はWeb本文確認、実ソース取得なし。
+- STEP DRIVEへの適用候補: 検証用の拍マーカーと画面フレーム識別子を同時に出し、既存カメラ・マイクで録画して音画差・欠落を測る。録画系自体の遅延校正が必要。マーカー同期は自然な振付や接地の正解ではないため別途評価する。追加購入なし。
+- 新規公開ファイル取得6件、実行試験0件、実VRM試験0件。論文追加取得なし。次回は固定commit、上流の既知遅延テスト、基準動画の権利と取得方法を確認。今回の変更は担当A台帳のみ。
