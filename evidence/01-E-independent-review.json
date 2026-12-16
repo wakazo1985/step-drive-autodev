@@ -15,133 +15,111 @@
     {
       "path": "research/game-requirements-and-source-map.md",
       "sha": null,
+      "length": 0,
       "present": false,
-      "chars": 0,
-      "syntax": null
+      "syntax": "MISSING"
     },
     {
       "path": "research/technical-evidence.md",
-      "sha": null,
-      "present": false,
-      "chars": 0,
-      "syntax": null
+      "sha": "e0236308a2893b607f9083731999b4e26ca2dd7c",
+      "length": 1544,
+      "present": true,
+      "syntax": "NOT_APPLICABLE"
     },
     {
       "path": "research/technical-evidence-vrm-dance.md",
-      "sha": "38005039b981b2f9a9be36ca97e74a76e884b1f2",
+      "sha": "0cfdd54426e60eed1480026832ce6dbb2db116c3",
+      "length": 2999,
       "present": true,
-      "chars": 1459,
-      "syntax": null
+      "syntax": "NOT_APPLICABLE"
     },
     {
       "path": "research/technical-evidence-rhythm.md",
-      "sha": null,
-      "present": false,
-      "chars": 0,
-      "syntax": null
+      "sha": "4687c94508a8e83092e0636b7930fab949457c63",
+      "length": 1545,
+      "present": true,
+      "syntax": "NOT_APPLICABLE"
     },
     {
       "path": "research/quality-methods.md",
-      "sha": "1c5156fd483765b08fb2b92dad4f3e6373abb6df",
+      "sha": "b3abff43fad6837e1050cb876dbd25d15408ac1a",
+      "length": 16150,
       "present": true,
-      "chars": 14643,
-      "syntax": null
+      "syntax": "NOT_APPLICABLE"
     },
     {
       "path": "research/licenses-and-compatibility.md",
       "sha": "be4758f3f0e88b3041bdf232de64f647b82bca6c",
+      "length": 1798,
       "present": true,
-      "chars": 1798,
-      "syntax": null
+      "syntax": "NOT_APPLICABLE"
     },
     {
       "path": "assets/manifest.json",
       "sha": null,
+      "length": 0,
       "present": false,
-      "chars": 0,
-      "syntax": null
+      "syntax": "MISSING"
     },
     {
       "path": "evidence/01-source-acquisition.json",
       "sha": "9cf6a4940193e50826bd079e2775967d062c73b7",
+      "length": 3413,
       "present": true,
-      "chars": 3413,
-      "syntax": "JSON_OK"
+      "syntax": "JSON_VALID"
     },
     {
       "path": "plans/02-production-roadmap.md",
       "sha": "6e6d3ebc13f601ed0651e21ed872cc0d8d02751b",
+      "length": 2031,
       "present": true,
-      "chars": 2031,
-      "syntax": null
+      "syntax": "NOT_APPLICABLE"
     },
     {
       "path": "plans/03-verification-roadmap.md",
       "sha": "90383d2e84e161ee213f01e5fcfe2508718a7a82",
+      "length": 1763,
       "present": true,
-      "chars": 1763,
-      "syntax": null
+      "syntax": "NOT_APPLICABLE"
     },
     {
       "path": "plans/04-completion-roadmap.md",
       "sha": "d6814191abb30bec3a489643abd4e29c83b2b78b",
+      "length": 2570,
       "present": true,
-      "chars": 2570,
-      "syntax": null
+      "syntax": "NOT_APPLICABLE"
     }
   ],
-  "missing": [
-    {
-      "path": "research/game-requirements-and-source-map.md",
-      "sha": null,
-      "present": false,
-      "chars": 0,
-      "syntax": null
-    },
-    {
-      "path": "research/technical-evidence.md",
-      "sha": null,
-      "present": false,
-      "chars": 0,
-      "syntax": null
-    },
-    {
-      "path": "research/technical-evidence-rhythm.md",
-      "sha": null,
-      "present": false,
-      "chars": 0,
-      "syntax": null
-    },
-    {
-      "path": "assets/manifest.json",
-      "sha": null,
-      "present": false,
-      "chars": 0,
-      "syntax": null
-    }
-  ],
-  "sourceStatic": {
-    "path": "research/source-examples/stepfever/judgment-engine.ts",
-    "sha": "99c2830eb34a2bf10b7f3613c155074f9e408846",
-    "checks": [
-      {
-        "name": "judgeHit-symbol",
-        "pass": true
-      },
-      {
-        "name": "checkMiss-symbol",
-        "pass": true
-      }
-    ],
-    "runtime_executed": false
+  "fixtures": [],
+  "fixturesError": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+  "assetSummary": {
+    "total": 0,
+    "music": 0,
+    "charts": 0,
+    "vrm": 0,
+    "motion": 0,
+    "aiWeight": 0
+  },
+  "tests": {
+    "file_json_parse_pass": 1,
+    "file_json_parse_fail": 0,
+    "real_vrm_test": 0,
+    "real_music_test": 0,
+    "independent_source_execution": 0
+  },
+  "checks": {
+    "required_files": false,
+    "manifest_parses": false,
+    "licensed_usable_music3": false,
+    "licensed_usable_charts15": false,
+    "verified_vrm": false,
+    "verified_motion": false,
+    "verified_ai_weight": false,
+    "fixtures_present": false,
+    "all_plans": true,
+    "independent_runtime_evidence": false
   },
   "independent_status": "FAIL",
-  "reason": "Presence and JSON syntax do not prove assets, correct licenses, independent expected results, browser or real-model tests. No independent full PASS in this run.",
-  "tests": {
-    "presence": 11,
-    "syntactic": 1,
-    "real_browser": 0,
-    "real_model": 0
-  },
-  "next": "Recheck actual assets/manifest, independent fixtures, 3 plan requirements and license-to-asset map; perform independent input/output tests before PASS."
+  "reason": "Missing verified source/data/test evidence; independent runtime is not executed. No PASS from filenames or declared labels alone.",
+  "next": "Obtain actual licensed VRM, music, motions, weights, fixtures and run independent model/audio/ground-truth tests. Verify E work is not duplicated A-D."
 }
