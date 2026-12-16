@@ -14,10 +14,10 @@
   "inspected": [
     {
       "path": "research/game-requirements-and-source-map.md",
-      "sha": null,
-      "length": 0,
-      "present": false,
-      "syntax": "MISSING"
+      "sha": "99cbec335ad7760ce13b5b3b80a775da68ad81fe",
+      "length": 3127,
+      "present": true,
+      "syntax": "NOT_APPLICABLE"
     },
     {
       "path": "research/technical-evidence.md",
@@ -28,15 +28,15 @@
     },
     {
       "path": "research/technical-evidence-vrm-dance.md",
-      "sha": "0cfdd54426e60eed1480026832ce6dbb2db116c3",
-      "length": 2999,
+      "sha": "1c552327f6bb35daa36b29c7827ecfe0f101f379",
+      "length": 3959,
       "present": true,
       "syntax": "NOT_APPLICABLE"
     },
     {
       "path": "research/technical-evidence-rhythm.md",
-      "sha": "4687c94508a8e83092e0636b7930fab949457c63",
-      "length": 1545,
+      "sha": "d4edf4ac736c308731b75dee598e0b96d0416a6b",
+      "length": 3059,
       "present": true,
       "syntax": "NOT_APPLICABLE"
     },
@@ -56,10 +56,10 @@
     },
     {
       "path": "assets/manifest.json",
-      "sha": null,
-      "length": 0,
-      "present": false,
-      "syntax": "MISSING"
+      "sha": "79065a81b2423994188e2dca7707c524bd38c763",
+      "length": 1310,
+      "present": true,
+      "syntax": "JSON_VALID"
     },
     {
       "path": "evidence/01-source-acquisition.json",
@@ -101,15 +101,15 @@
     "aiWeight": 0
   },
   "tests": {
-    "file_json_parse_pass": 1,
+    "file_json_parse_pass": 2,
     "file_json_parse_fail": 0,
     "real_vrm_test": 0,
     "real_music_test": 0,
     "independent_source_execution": 0
   },
   "checks": {
-    "required_files": false,
-    "manifest_parses": false,
+    "required_files": true,
+    "manifest_parses": true,
     "licensed_usable_music3": false,
     "licensed_usable_charts15": false,
     "verified_vrm": false,
