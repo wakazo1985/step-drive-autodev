@@ -1,0 +1,20 @@
+[
+  [
+    "nv-tlabs/kimodo",
+    "e1c219c99b4b94ba48be1fb6a1cbc64ecee4c954",
+    "kimodo/metrics/retrieval.py",
+    "research/source-examples/kimodo/retrieval.py",
+    "LICENSE",
+    "research/source-examples/kimodo/LICENSE",
+    "get_score_matrix_unit"
+  ],
+  [
+    "nv-tlabs/kimodo",
+    "e1c219c99b4b94ba48be1fb6a1cbc64ecee4c954",
+    "kimodo/metrics/base.py",
+    "research/source-examples/kimodo/base.py",
+    "LICENSE",
+    "research/source-examples/kimodo/LICENSE",
+    "class "
+  ]
+]
