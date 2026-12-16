@@ -108,3 +108,11 @@
 - 独立比較 https://psychopy.org/general/timing/ は外部光センサー・マイクによる実測とジッタ評価を推奨。https://psychtoolbox.org/docs/PsychPortAudioTimingTest は光センサーとマイクによる同時出力検証。日本語 https://h-path.co.jp/service_product/latencymeasurementunit_multi_sound_latency/ は同様の物理計測方式の製品例（購入しない）。https://github.com/jmkao/ltc-sync はLTC音声と映像OCRによる別方式、権利未確認で採用保留。https://github.com/distribtech/lipsync-monitor は発話顔の動きを必要とするため音楽のみの全身ダンス測定には不適合。各比較はWeb本文確認、実ソース取得なし。
 - STEP DRIVEへの適用候補: 検証用の拍マーカーと画面フレーム識別子を同時に出し、既存カメラ・マイクで録画して音画差・欠落を測る。録画系自体の遅延校正が必要。マーカー同期は自然な振付や接地の正解ではないため別途評価する。追加購入なし。
 - 新規公開ファイル取得6件、実行試験0件、実VRM試験0件。論文追加取得なし。次回は固定commit、上流の既知遅延テスト、基準動画の権利と取得方法を確認。今回の変更は担当A台帳のみ。
+
+
+## 2026-12-16 21時｜Metiq固定版とOpenCV互換性の上流回帰試験
+- 正本2件と既存台帳を取得。前回未確定だった固定版を取得: https://github.com/chemag/metiq/commit/10b15cbf091b2aae756df95b577581df9cc07a9b (2026-08-22 18:07:13 UTC)。コミット説明はOpenCV 4の列ベクトルと5の一次元ID配列の差によるスカラー添字エラーの修正。
+- https://github.com/chemag/metiq/blob/10b15cbf091b2aae756df95b577581df9cc07a9b/src/aruco_common.py blob 716708948d5450def1d5fc1840d74474a9c379a0 全文取得。normalize_aruco_ids はNoneを保持し、それ以外をint32一次元配列に変換。detect_aruco_tagsは旧APIと4.7以降のAPIを分岐。generate_aruco_tagも旧・新APIを切替。
+- https://github.com/chemag/metiq/blob/10b15cbf091b2aae756df95b577581df9cc07a9b/test/test_aruco_compat.py blob 9149f064489930950aaf70b8432c2219118d87f0 全文取得。unittestで列ベクトル[[2],[7],[0],[1]]、一次元[2,7,0,1]の双方に同じshape (4,)と値を期待し、未検出Noneも保持する3試験。実行は未実施。録画マーカーの誤検出や測定欠落をゲームの同期不良と誤認しないための検証候補。
+- 固定版LICENSEとrequirements.txtを再取得し前回blobと一致。BSD-3-Clause（通知・条件・免責保持、無断推薦禁止）、商用利用・改変・再配布可。Python、numpy、opencv-contrib-python-headless等が必要だが依存版未固定。Windows実行未確認。READMEの校正手順をWebで再確認し、測定系の偏りをaudio-offsetで補正することを確認。公開基準動画の個別権利・既知遅延データは未取得。代替は既取得の光センサー方式だが追加購入なし。
+- 新規公開ファイル全文取得2件、再取得2件、コミット取得1件、実行試験0件。独立資料・論文の新規取得なし。次回は既知遅延の上流テスト、基準動画の権利とWindows依存固定を探索。今回の変更は担当A台帳のみ。
