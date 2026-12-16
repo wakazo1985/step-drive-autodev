@@ -116,3 +116,54 @@ Issue API実取得結果（番号・題名・状態）: [{"number":12,"title":"w
 比較資料: https://www.interaction-ipsj.org/proceedings/2025/data/pdf/INT25004.pdf (24関節SMPLと60曲の研究); https://link.springer.com/article/10.1007/s44267-026-00123-3 (音楽拍から動作拍); https://www.nature.com/articles/s41598-026-69191-1 (動作拍から音楽拍へのGaussian距離); https://diglib.eg.org/items/521560db-8719-4c08-99cf-ecee2981cf90 (映像と音声による独立計測); https://webbigdata.jp/post-11581/ (FACTの知覚評価と指標の差); https://github.com/ZeyuLing/Motius/blob/main/docs/tasks/music_to_dance.md (60fps特徴と秒単位同期の区別)。
 Issue API取得: [{"number":43,"title":"Exception in run_estimate_smpl.py","url":"https://github.com/google/aistplusplus_api/issues/43","body":"I tried to repeat Step 4 to get neutral SMPL annotations. But I got such an exception:\r\n```\r\nFile \"/home/anna/code/aistplusplus_api/processing/run_estimate_smpl.py\", line 172, in main\r\n    smpl, loss = smpl_regressor.fit(keypoints3d, dtype='openpose25', verbose=True)\r\n  File \"/home/anna/code/aistplusplus_api/processing/run_estimate_smpl.py\", line 1"},{"number":42,"title":"How to construct 3d skeleton?","url":"https://github.com/google/aistplusplus_api/issues/42","body":"Hi, I have used the model to create the SMPL but is there any way to reconstruct 3d skeletons given in the github page?"},{"number":41,"title":" 2d keypoint JSON file ","url":"https://github.com/google/aistplusplus_api/issues/41","body":"How to convert the 2d keypoint JSON file detected by openpose to the same 2d keypoint format as the AIST++ dataset."},{"number":39,"title":"3d keypoint 投影到image 的2d keypoint 不对应","url":"https://github.com/google/aistplusplus_api/issues/39","body":"您好，我在使用过程中将keypoints2d 绘制在图像的时候是对的，将keypoint3d 经过投影绘制在图像上，差的很多。\r\n1、 根据video name 从mapping 里面获取 cames的参数，\r\n2、 世界坐标系下的kpt 转换到 2d图像上的kpt\r\n您能帮我分析一下是哪里不对吗？头都大了"},{"number":37,"title":"Trouble about the 3D joint rot data","url":"https://github.com/google/aistplusplus_api/issues/37","body":"We noticed that your paper stated that the dataset contained 3D joint rot data, but we cannot find it on the web page. So I was wondering if there are any accesses to download the 3D joint rot data. We hope to do some research with this data.  \r\nI look forward to hearing from you. "},{"number":36,"title":"delete incomplete file and retry after downloading failed; check exists file downloaded.","url":"https://github.com/google/aistplusplus_api/pull/36","body":"1. delete incomplete file and retry after downloading failed\r\n2. check exists file downloaded."},{"number":35,"title":"delete error file and retry after download failed; check exists file …","url":"https://github.com/google/aistplusplus_api/pull/35","body":"Add function:\r\n1. delete error file and retry after downloading failed.\r\n2. check exists file downloaded.\r\n"},{"number":34,"title":"smpl model link is 404 not found","url":"https://github.com/google/aistplusplus_api/issues/34","body":""},{"number":33,"title":"update calc_average_acceleration in utils.py","url":"https://github.com/google/aistplusplus_api/pull/33","body":"mistakes in calculating the v1"},{"number":32,"title":"What's the difference between 3D points generated from 2D keypoints and  generated from SMPL models?","url":"https://github.com/google/aistplusplus_api/issues/32","body":"hi, ruilong,\r\n     Thanks for you great work, what's difference between keypoints3d_true and keypoints3d?  I use keypoints3d to generate smpl, but it didn't work. \r\n\r\n`\r\nsmpl_poses, smpl_scaling, smpl_trans = AISTDataset.load_motion(\r\n                'motions', 'gBR_sBM_cAll_d04_mBR0_ch01')\r\n  smpl = None\r\n  smpl = SMPL(model_path='/home/public_dat"},{"number":31,"title":"How to conver 'keypoints3d' to 'smpl_poses' and 'smpl_trans' ?","url":"https://github.com/google/aistplusplus_api/issues/31","body":"Hi @liruilong940607 ,\r\nThank you for your wonderful work! \r\n\r\nWith the help of  smpl.forward().joints ,   'smpl_poses' and 'smpl_trans' conver to 'keypoints3d' .\r\nBut How to conver 'keypoints3d' to 'smpl_poses' and 'smpl_trans' ?"},{"number":30,"title":"Incorrect Visualization Results (using SMPL)","url":"https://github.com/google/aistplusplus_api/issues/30","body":"I'm very interested in this dataset so I did some experiments with SMPL backbone. But the result turns out quite surprising, so I further analyzed the dataset. My approach is to use run_vis.py to re-run unreasonable videos on my model. And here are my results:\r\n\r\n- gBR_sFM_c09_d04_mBR4_ch07\r\n\r\nwith the setting\r\n```\r\nflags.DEFINE_string(\r\n    'video"},{"number":29,"title":"How to visualize the generated dance motion with the API?","url":"https://github.com/google/aistplusplus_api/issues/29","body":"\r\nHi ruilong, I'm trying the visualize the test result from the trained MINT model, I try to run the following demo code and the output is a freezing image like below. \r\n![image](https://user-images.githubusercontent.com/51203739/136740392-9e6c7304-c242-41ce-8bf3-cd26532517db.png)\r\n\r\n![image](https://user-images.githubusercontent.com/51203739/13674"},{"number":28,"title":"Skip already downloaded files","url":"https://github.com/google/aistplusplus_api/pull/28","body":"**Description:**\r\nSkip already downloaded files (helpful to resume interrupted downloads)\r\n\r\n**Additional Known Issues:**\r\nWith this method, it will not resume partially downloaded files.\r\nWorkout suggestions for this issue in the future.\r\n-- If there is away to know expected file size then we could check for it. \r\n-- Each thread can save a last do"},{"number":27,"title":"Can not run the code of `Visualize the SMPL Mesh`","url":"https://github.com/google/aistplusplus_api/issues/27","body":"I'm trying to run the code of `visualize the smpl mesh` but it failed and here is the error. \r\nWould you please tell me why it doesn't work? Thanks.\r\n\r\n![image](https://user-images.githubusercontent.com/51203739/135030196-bfd42751-4828-4aed-88ae-da4602105ecb.png)\r\n"},{"number":26,"title":"can't find SMPL download link","url":"https://github.com/google/aistplusplus_api/issues/26","body":"I can't find the download button of SMPL model on the download page of https://smpl.is.tue.mpg.de/downloads.\r\n\r\nIs the download button of SMPL model has been cancelled？\r\n\r\nThanks!"},{"number":25,"title":"extract images","url":"https://github.com/google/aistplusplus_api/issues/25","body":"Hi,\r\nwhen i use ffmpeg_video_read to extract the image,i specified a frame rate of 60,but i found the number of frames and the number of corresponding motions are unequal.\r\nwhile if i don't specify fps,the number are equal.\r\ni use gHO_sBM_c01/02...09_d19_mHO2_ch02 .mp4 and get 481 images,but smpl poses only have 480.so do i need to specify the fram"},{"number":24,"title":"packages needed to do visualization","url":"https://github.com/google/aistplusplus_api/pull/24","body":""},{"number":23,"title":"FPS","url":"https://github.com/google/aistplusplus_api/issues/23","body":"I Downloaded the Keypoints 3D only and it says \"all annotations are 60 fps\", however when i open them they seems to be 30fps for example a motion of duration : 1 minute and 35 seconds  is around 2800 frames not 5600 is it right ? should i treat the keypoints3d as 30fps.\r\n\r\nPlus: if it is so and i want to extract audio_features with the same fps fro"},{"number":22,"title":"Problem of rendering SMPL mesh","url":"https://github.com/google/aistplusplus_api/issues/22","body":"Thanks for your great job.\r\nI have trouble when rendering the SMPL mesh. could you share the renderer code?\r\nThanks."}]
 局所JS算術: Gaussian最近傍スコアの方向性を合成秒入力で検査。sigma=.1は試験入力のみ、製品閾値ではない。[{"a":[0,1],"b":[0,1],"s":0.1,"e":1,"v":1,"pass":true},{"a":[0],"b":[0,1],"s":0.1,"e":1,"v":1,"pass":true},{"a":[0,1],"b":[0],"s":0.1,"e":0.5,"v":0.5,"pass":true},{"a":[],"b":[0],"s":0.1,"e":null,"v":null,"pass":true},{"a":[0],"b":[0.1],"s":0.1,"e":0.6065306597126334,"v":0.6065306597126334,"pass":true}]。PASS 5/5。片方向だけでは拍の欠落を見逃すため両方向と拍数、符号付き時間差、独立振付意図を記録。空集合は未定義。上流Python、実音源/モーション、ブラウザ未検証。03計画では02の音声時計と骨格時刻を共通秒軸に変換し、ポーズ/再開・BPM変化・意図的裏拍を別試験にする。04公開ではコードとデータ権利を分離。02計画 blob 6e6d3ebc13f601ed0651e21ed872cc0d8d02751b、03計画 blob 90383d2e84e161ee213f01e5fcfe2508718a7a82 を閲覧、時計・独立ラベルの方針に矛盾なし。計画本体は今回未更新。
+
+## 実取得と局所検査 2026-12-16T01:01:01.585Z
+{
+  "role": "D",
+  "roots": [
+    {
+      "path": "ROADMAP.md",
+      "sha": "9ed58df06c531c5ab382bed6e9f5977aca71c9bb"
+    },
+    {
+      "path": "GAME_REQUIREMENTS.md",
+      "sha": "c72bf6475fd8db5e23f8f386c0bb5fcab0822114"
+    }
+  ],
+  "acquisition": {
+    "repo": "nv-tlabs/kimodo",
+    "commit": "e1c219c99b4b94ba48be1fb6a1cbc64ecee4c954",
+    "source": "kimodo/metrics/__init__.py",
+    "dst": "research/source-examples/kimodo/e1c219c9-__init__.py",
+    "sha": "eac03266819b115c07658984f398e472b83eec24",
+    "license": "research/source-examples/licenses/nv-tlabs--kimodo-e1c219c99b4b.txt",
+    "license_sha": null,
+    "tests": [
+      {
+        "kind": "static",
+        "name": "file nonempty",
+        "pass": true
+      },
+      {
+        "kind": "static",
+        "name": "named symbol",
+        "pass": true
+      },
+      {
+        "kind": "static",
+        "name": "license notice",
+        "pass": true
+      }
+    ],
+    "real_runtime": false,
+    "permission": "Apache-2.0",
+    "verified": true,
+    "discoveryQuery": "FootContact"
+  },
+  "operations": 12,
+  "static_pass": 3,
+  "runtime_executed": false,
+  "stage_pass": false,
+  "missing": "Physical VRM, motion, AI weights, licensed 3 songs/15 charts, independent ground truth and browser tests remain unverified until actual evidence.",
+  "next": "Recheck GAME_REQUIREMENTS missing capability, discover different license-compatible source/model/data; use separate direct retrieval and tests."
+}
