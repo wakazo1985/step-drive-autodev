@@ -75,6 +75,45 @@
       ],
       "source_acquisition": "partial",
       "runtime_or_dataset_validation": "not_tested"
+    },
+    {
+      "role": "C",
+      "upstream_repository": "uncle-sheepsky/hyak-cc0-bgm",
+      "upstream_fixed_commit": "0ec68c92558fe2cb3007d74b932ca0947bde3cb1",
+      "classification": "CC0 generator source for three original compositions: 180, 200, 210 BPM; no rendered audio",
+      "license": {
+        "path": "research/source-examples/hyak-bgm/LICENSE.txt",
+        "sha": "6b10969f92dea3c7cb2c6303c36fdb90920affb3"
+      },
+      "files": [
+        {
+          "path": "research/source-examples/hyak-bgm/hyak_synth.py",
+          "sha": "ac8c2045eb17250b60910143c0f4ec3db1c56c1f",
+          "source_verified": true,
+          "python_executed": false
+        },
+        {
+          "path": "research/source-examples/hyak-bgm/build_track_ep1_fullver.py",
+          "sha": "08189ae1bcb7c2169401253b84ac900debaa398d",
+          "source_verified": true,
+          "python_executed": false
+        },
+        {
+          "path": "research/source-examples/hyak-bgm/build_track_ep4_fullver.py",
+          "sha": "5860e87f5c1244f1814831c4437a31e98148c22f",
+          "source_verified": true,
+          "python_executed": false
+        },
+        {
+          "path": "research/source-examples/hyak-bgm/build_track_ep5_fullver.py",
+          "sha": "2861a279249a3bb125eba06510a46f7d2362882c",
+          "source_verified": true,
+          "python_executed": false
+        }
+      ],
+      "source_acquisition": "complete for generator sources, incomplete for finished 3 audio files",
+      "runtime_or_dataset_validation": "not_tested",
+      "next": "Execute Python NumPy SciPy builders, verify wave file hashes/duration and BPM and three chart mappings; binary not stored."
     }
   ],
   "missing": {
@@ -86,5 +125,37 @@
     "independent_ground_truth": "not_acquired",
     "detailed_02_03_04_roadmaps": "not_created"
   },
-  "independent_review": "not_performed_on_these_entries"
+  "independent_review": "not_performed_on_these_entries",
+  "executed_tests": [
+    {
+      "test_id": "stepfever-judgment-node-20261216",
+      "role": "C",
+      "upstream": "religa/stepfever",
+      "commit": "bfc323222aae35bbc9a35c7ec2ab7ccf3d0a9268",
+      "source_sha": "99c2830eb34a2bf10b7f3613c155074f9e408846",
+      "language": "TypeScript",
+      "runtime": "Node.js v22.16.0 + globally installed TypeScript transpile",
+      "fixture": "tests/fixtures/stepfever-judgment-engine-node.json",
+      "fixture_sha": "4c51c8a2dc130cceda43dede159d5d2471f039f4",
+      "executed": true,
+      "total": 13,
+      "passed": 13,
+      "failed": 0,
+      "scope": "upstream JudgmentEngine only; hold and browser untested"
+    }
+  ],
+  "independent_tests": [
+    {
+      "role": "E",
+      "result_path": "evidence/01-E-functional-results.json",
+      "sha": "629b8b292bcfbf6fd175ac54066e4e8a58f5bcb7",
+      "executed": true,
+      "total": 13,
+      "passed": 13,
+      "failed": 0,
+      "method": "independent arithmetic; not upstream binary execution",
+      "stage_pass": false
+    }
+  ],
+  "next": "Actual 3 WAV+SE, 15 charts, VRM0/1, motion, AI model weights, independent contact labels, runtime browser tests not verified"
 }
