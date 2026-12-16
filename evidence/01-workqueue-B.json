@@ -1,0 +1,29 @@
+[
+  [
+    "pixiv/three-vrm",
+    "52e006029a3180f004a3fcbcdbfe2cb8ee193d89",
+    "packages/three-vrm-animation/src/VRMAnimationLoaderPlugin.ts",
+    "research/source-examples/three-vrm-animation/VRMAnimationLoaderPlugin.ts",
+    "LICENSE",
+    "research/source-examples/three-vrm-animation/LICENSE",
+    "VRMAnimationLoaderPlugin"
+  ],
+  [
+    "pixiv/three-vrm",
+    "52e006029a3180f004a3fcbcdbfe2cb8ee193d89",
+    "packages/three-vrm-core/src/humanoid/VRMHumanoidRig.ts",
+    "research/source-examples/three-vrm-core/VRMHumanoidRig.ts",
+    "LICENSE",
+    "research/source-examples/three-vrm-core/LICENSE",
+    "VRMHumanoidRig"
+  ],
+  [
+    "pixiv/three-vrm",
+    "52e006029a3180f004a3fcbcdbfe2cb8ee193d89",
+    "packages/three-vrm-core/src/humanoid/VRMHumanoidLoaderPlugin.ts",
+    "research/source-examples/three-vrm-core/VRMHumanoidLoaderPlugin.ts",
+    "LICENSE",
+    "research/source-examples/three-vrm-core/LICENSE",
+    "VRMHumanoidLoaderPlugin"
+  ]
+]
