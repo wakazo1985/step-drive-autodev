@@ -159,3 +159,10 @@
 - 独立比較 https://www.forasoft.com/learn/audio-for-video/articles-audio/lip-sync-test-methodology-clappers-time-of-flight （2026-06-07）はフラッシュと音の検出、録画系・音の伝搬補正を説明。https://www.tdcommons.org/dpubs_series/5624/ （2023-01-09、CC BY 4.0）は原動画と録画の特徴時刻差を比較する別方式。https://liu.diva-portal.org/smash/get/diva2%3A744013/FULLTEXT01.pdf の該当抜粋は120fps録画の光信号と音声波形を照合する方法。論文全文・付属データ未取得。日本語検索も実施したが新規日本語資料未取得。
 - Linux FFmpeg 7.1.5-0+deb13u1で実動画生成3条件。コマンド ffmpeg -v error -y -f lavfi -i 'avsynctest=s=320x240:fr=30:sr=48000:p=1:dl=D:d=4[out0][out1]' -map 0:v -map 0:a -c:v ffv1 -c:a pcm_s16le a.nut 。復号は -map 0:v -pix_fmt gray -f rawvideo と -map 0:a -f s16le。NumPyで中央画素[y=100,x=150]>200のフレーム、絶対PCM値>100の立上りを検出（0.5秒以上離れた開始のみ）。D=-3: flash [33,63,93]、D=0: [30,60,90]、D=3: [57,87,117]。全条件の音声開始サンプル [1,48001,96001,144001]。定常部分の最寄り音声との差はそれぞれ約+99.979,-0.021,-100.021ms（映像−音声）。正のdelay指定は映像先行となるため名称から符号を推測しない。初回フラッシュ欠落も確認、先頭イベントを無条件に対応させない。3条件の定常差は期待する -D/30 秒に1サンプル以内で一致。復号順序からの相対計測でありPTS独立検査・物理出力・VRM試験ではない。生成ファイルは一時領域のみ、転載なし。
 - 新規公開ソース1件、実動画生成・復号3条件、実VRM/Windows試験0件。次回はPTS照合、可変FPS・長時間ドリフト、PEAVS評価CSV実体を探索。担当A台帳のみ変更。
+
+
+## 2026-12-17 04時｜可変FPSの同期測定に必要なフレーム時刻
+- 正本2件・既存台帳取得。新規原典 https://github.com/FFmpeg/FFmpeg/blob/n6.1.1/fftools/ffprobe.c blob 71f6cc3a74e956887c1ceed7b97984ed406dd185 全文取得。固定タグn6.1.1、タグ日時未取得。show_frameでフレームPTSとDTS、best_effort_timestampをストリームtime_baseに基づき出力する。FFmpeg内部ライブラリ依存、外部CLI候補。既取得ライセンス参照（LGPL/GPL等ビルド条件に従う商用利用・再配布、今回は同梱なし）。
+- https://ffmpeg.org/ffprobe-all.html のshow_frames/show_entries、https://www.ffmpeg.org/ffmpeg.html のfps_mode仕様を照合。CFR変換はフレーム複製・欠落を生じ得るため、可変FPSの録画を連番÷平均FPSで測定しない。PTSと復号画素の対応を保持する候補。best_effort_timestampは推定値であり物理出力時刻ではない。
+- 独立資料 https://www.swgde.org/wp-content/uploads/2023/11/2018-11-20-SWGDE-Technical-Notes-on-FFmpeg_v2.pdf#page=25 （2018-11-20）の該当抜粋はPTSとDTS・推定時刻の差を指摘。録画メタデータと実際の表示時刻を区別する。論文全文・日本語独立資料・利用者事例未取得。日英検索実施。
+- 新規公開ソース全文1件、実行試験0件。次回は可変FPSの合成素材でPTSと画素対応を実測、長時間ドリフト・PEAVS評価CSVを探索。ゲームの品質閾値は決定しない。担当A台帳のみ変更。
