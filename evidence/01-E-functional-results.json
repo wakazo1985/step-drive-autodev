@@ -1,0 +1,124 @@
+{
+  "role": "E",
+  "phase": "01",
+  "date": "2026-12-16",
+  "fixture": {
+    "path": "tests/fixtures/stepfever-judgment-engine-node.json",
+    "sha": "4c51c8a2dc130cceda43dede159d5d2471f039f4"
+  },
+  "source": {
+    "path": "research/source-examples/stepfever/judgment-engine.ts",
+    "sha": "99c2830eb34a2bf10b7f3613c155074f9e408846"
+  },
+  "license": {
+    "path": "research/source-examples/stepfever/LICENSE",
+    "sha": "ad2e4e0dd70d0134fa2692be492f7edc16a476d8"
+  },
+  "execution_type": "Independent deterministic JS calculation in functions.exec; not a second execution of upstream TypeScript; original upstream Node test evidence is referenced in fixture",
+  "executed": true,
+  "case_count": 13,
+  "pass": 13,
+  "fail": 0,
+  "cases": [
+    {
+      "name": "exact",
+      "method": "judgeHit",
+      "expected": "marvelous",
+      "independent_actual": "marvelous",
+      "pass": true
+    },
+    {
+      "name": "early",
+      "method": "judgeHit",
+      "expected": "marvelous",
+      "independent_actual": "marvelous",
+      "pass": true
+    },
+    {
+      "name": "perfect",
+      "method": "judgeHit",
+      "expected": "perfect",
+      "independent_actual": "perfect",
+      "pass": true
+    },
+    {
+      "name": "great",
+      "method": "judgeHit",
+      "expected": "great",
+      "independent_actual": "great",
+      "pass": true
+    },
+    {
+      "name": "good",
+      "method": "judgeHit",
+      "expected": "good",
+      "independent_actual": "good",
+      "pass": true
+    },
+    {
+      "name": "boo",
+      "method": "judgeHit",
+      "expected": "boo",
+      "independent_actual": "boo",
+      "pass": true
+    },
+    {
+      "name": "miss",
+      "method": "judgeHit",
+      "expected": "miss",
+      "independent_actual": "miss",
+      "pass": true
+    },
+    {
+      "name": "offset",
+      "method": "judgeHit",
+      "expected": "marvelous",
+      "independent_actual": "marvelous",
+      "pass": true
+    },
+    {
+      "name": "miss_exact",
+      "method": "checkMiss",
+      "expected": false,
+      "independent_actual": false,
+      "pass": true
+    },
+    {
+      "name": "miss_181",
+      "method": "checkMiss",
+      "expected": true,
+      "independent_actual": true,
+      "pass": true
+    },
+    {
+      "name": "early_window",
+      "method": "isInHitWindow",
+      "expected": true,
+      "independent_actual": true,
+      "pass": true
+    },
+    {
+      "name": "outside_window",
+      "method": "isInHitWindow",
+      "expected": false,
+      "independent_actual": false,
+      "pass": true
+    },
+    {
+      "name": "signed_early",
+      "method": "getTimingError",
+      "expected": -20,
+      "independent_actual": -20.000000000000018,
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "hold",
+    "4 input modes",
+    "real songs and audio sync",
+    "VRM 0.x/1.0 runtime",
+    "motion/AI inference",
+    "independent contacts"
+  ],
+  "stage_pass": false
+}
