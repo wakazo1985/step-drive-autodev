@@ -69,3 +69,11 @@
 - https://github.com/mrdoob/three.js/blob/r186/test/unit/README.md blob edf4bb7b574469f3dbc37ba2cb9a65e037026640 全文取得。npm install後、npm run test-unit または test-unit-headful。依存はQUnit、Three.jsソース、ブラウザ試験環境。r186のMITライセンスは既取得（著作権・許諾文保持で商用利用・改変・再配布可）。今回タグとblobで固定、commit日時は未確認。
 - 独立資料: https://developer.mozilla.org/ja/docs/Web/API/Window/requestAnimationFrame は描画頻度がリフレッシュレートに依存し背景タブでは停止する場合を説明。https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API. はfocus/blurと実際の可視状態の区別を説明。日本語利用者事例 https://zenn.dev/tamatamatama/articles/138ac01b4413b9 （検索時約3か月前公開）はヘッドレスChromiumで2秒間のrAFが2回、起動条件変更後107～121回と報告するが、ゲーム時間の問題はそれだけでは解消しなかった。実機とヘッドレスの結果を混同しない。事例の再現・ライセンス未確認、コード転載なし。
 - 新規公開ファイル全文取得3件、ツリー取得1件、実行試験0件。上流の期待値を取得したが実行済みではない。次回は固定版の実行環境・テスト依存と、音声時計を含む独立ブラウザ試験候補を調査。論文追加取得なし。今回の変更は担当A台帳のみ。
+
+
+## 2026-12-16 17時｜仮想時計と実音声時計の独立検証
+- 正本取得: ROADMAP.md 9ed58df06c531c5ab382bed6e9f5977aca71c9bb、GAME_REQUIREMENTS.md c72bf6475fd8db5e23f8f386c0bb5fcab0822114。既存台帳を取得し前回のアニメーション試験に追加。
+- Playwright v1.64.0 の固定タグから4ファイル全文取得。https://github.com/microsoft/playwright/blob/v1.64.0/packages/playwright-core/src/server/clock.ts blob cc918367134fb3c52f03934ce94512a571043ab3 はfastForward/runForの操作をフレームへ伝達する。https://github.com/microsoft/playwright/blob/v1.64.0/packages/injected/src/clock.ts blob b4cda8de57678021a87a207dc2c5cda7bcdcf5f5 はrAF、performance等の仮想化を実装。AudioContextは今回確認した仮想化対象に含まれない。https://github.com/microsoft/playwright/blob/v1.64.0/package.json blob 0136810aa8b728041783ba653b8c9a757f744673 は内部開発環境Node>=20、version 1.64.0。https://github.com/microsoft/playwright/blob/v1.64.0/LICENSE blob df112373eb2e23e459bf93ec412be1764dc5a38b はApache-2.0、注入時計ソースにはBSD系の別著作権・再配布条件も存在。商用利用候補だが再配布時は該当通知・条件を維持する。タグのcommit日時未取得。
+- 仕様 https://playwright.dev/docs/clock および https://playwright.dev/docs/api/class-clock : runForは期間中のコールバックを進め、fastForwardは期限到来タイマーを最大1回発火させる。前者は連続更新、後者は長時間中断の模擬候補。AudioContextの実出力時計や実FPSを仮想時計の進行と同一視しない。
+- 反証 https://github.com/microsoft/playwright/issues/43214 はv1.63/1.64の初期化スクリプトと時計再生の順序で新ページが実時間に戻る報告。2026-10-08に#43224で閉鎖と検索結果に表示。修正済み配布版は未確認。独立比較 https://spotify.github.io/web-audio-bench/ はOfflineAudioContextで音声処理速度を測定するが実音声出力遅延とは異なる。
+- 適用候補: 仮想時計による入力/状態遷移試験、実時計による音声/描画/VRM同期試験、オフライン音声処理試験を分離。仮想時計で1秒進めても音声出力が1秒進んだと判定しない。選曲画面からゲーム画面への遷移時の時計状態も検査対象とする。新規公開ファイル取得4件、実行試験0件。日本語検索も実施したが独立日本語資料・論文の取得なし。次回は修正PRの固定版とWeb Audioの上流試験を探索する。今回の変更は担当A台帳のみ。
