@@ -142,3 +142,36 @@
   "dependencies": "Python NumPy SciPy",
   "next": "実コード実行でWAV生成・SHA・実BPM/拍検査、形式/容量/楽曲再配布可否と実ゲーム適合検証。15譜面とSEも未取得。"
 }
+
+
+## C: independently pinned additional upstream test fixture
+{
+  "roots": [
+    {
+      "path": "ROADMAP.md",
+      "sha": "9ed58df06c531c5ab382bed6e9f5977aca71c9bb"
+    },
+    {
+      "path": "GAME_REQUIREMENTS.md",
+      "sha": "c72bf6475fd8db5e23f8f386c0bb5fcab0822114"
+    }
+  ],
+  "commit": "bfc323222aae35bbc9a35c7ec2ab7ccf3d0a9268",
+  "upstream_src": "packages/core/tests/lift-notes.test.ts",
+  "sha": "1df597abbee807114f6b18eab92f4e533542318b",
+  "license": "MIT",
+  "license_sha": "ad2e4e0dd70d0134fa2692be492f7edc16a476d8",
+  "repo_path": "research/source-examples/stepfever/lift-notes.test.ts",
+  "saved": {
+    "sha": "1df597abbee807114f6b18eab92f4e533542318b",
+    "commit": "61fa407c7b0d436a899baa28aff5fbe55a7cc636",
+    "verified": true
+  },
+  "static_check": {
+    "tree_matches_source": true,
+    "functions": "describe/it",
+    "license_verified": true
+  },
+  "runtime_test": "NOT_EXECUTED",
+  "not_production_threshold": true
+}
