@@ -1,0 +1,136 @@
+{
+  "schema": "step-drive-phase01-upstream-engine-fixture-v1",
+  "tested_at": "2026-12-16",
+  "source": "religa/stepfever",
+  "commit": "bfc323222aae35bbc9a35c7ec2ab7ccf3d0a9268",
+  "upstream_source": "packages/core/src/judgment/engine.ts",
+  "sha": "99c2830eb34a2bf10b7f3613c155074f9e408846",
+  "license": "MIT",
+  "runtime": "Node.js v22.16.0; installed TypeScript transpileModule to CommonJS; upstream unmodified before transpilation",
+  "verification": "git hash-object local source agrees with retrieved blob SHA; exact compiled upstream JudgmentEngine invoked, not a reimplementation",
+  "checks": [
+    {
+      "name": "exact",
+      "method": "judgeHit",
+      "expectedTime": 1,
+      "actualTime": 1,
+      "globalOffset": 0,
+      "expected": "marvelous",
+      "actual": "marvelous"
+    },
+    {
+      "name": "early",
+      "method": "judgeHit",
+      "expectedTime": 1,
+      "actualTime": 0.98,
+      "globalOffset": 0,
+      "expected": "marvelous",
+      "actual": "marvelous"
+    },
+    {
+      "name": "perfect",
+      "method": "judgeHit",
+      "expectedTime": 1,
+      "actualTime": 1.044,
+      "globalOffset": 0,
+      "expected": "perfect",
+      "actual": "perfect"
+    },
+    {
+      "name": "great",
+      "method": "judgeHit",
+      "expectedTime": 1,
+      "actualTime": 1.089,
+      "globalOffset": 0,
+      "expected": "great",
+      "actual": "great"
+    },
+    {
+      "name": "good",
+      "method": "judgeHit",
+      "expectedTime": 1,
+      "actualTime": 1.134,
+      "globalOffset": 0,
+      "expected": "good",
+      "actual": "good"
+    },
+    {
+      "name": "boo",
+      "method": "judgeHit",
+      "expectedTime": 1,
+      "actualTime": 1.179,
+      "globalOffset": 0,
+      "expected": "boo",
+      "actual": "boo"
+    },
+    {
+      "name": "miss",
+      "method": "judgeHit",
+      "expectedTime": 1,
+      "actualTime": 1.181,
+      "globalOffset": 0,
+      "expected": "miss",
+      "actual": "miss"
+    },
+    {
+      "name": "offset",
+      "method": "judgeHit",
+      "expectedTime": 1,
+      "actualTime": 1.05,
+      "globalOffset": 0.05,
+      "expected": "marvelous",
+      "actual": "marvelous"
+    },
+    {
+      "name": "miss_exact",
+      "method": "checkMiss",
+      "expectedTime": 1,
+      "currentTime": 1.18,
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "miss_181",
+      "method": "checkMiss",
+      "expectedTime": 1,
+      "currentTime": 1.181,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "early_window",
+      "method": "isInHitWindow",
+      "expectedTime": 1,
+      "currentTime": 0.9,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "outside_window",
+      "method": "isInHitWindow",
+      "expectedTime": 1,
+      "currentTime": 0.8,
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "signed_early",
+      "method": "getTimingError",
+      "expectedTime": 1,
+      "actualTime": 0.98,
+      "expected": -20,
+      "actual": -20.000000000000018,
+      "tolerance": 1e-7
+    }
+  ],
+  "pass": 13,
+  "fail": 0,
+  "not_tested": [
+    "hold ending/early release",
+    "song timing/render synchronization",
+    "browser Web Audio",
+    "input bindings",
+    "real game"
+  ],
+  "note": "Upstream timing windows were only test inputs and are NOT adopted as STEP DRIVE quality thresholds."
+}
