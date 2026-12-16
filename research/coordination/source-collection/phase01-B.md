@@ -115,3 +115,9 @@
 - 実コードはWASM内蔵、ready初期化後decodeGltfBuffer(target,count,size,source,mode,filter)を呼ぶ。decodeGltfBufferAsyncも存在。今回のJS実行環境でtypeof WebAssembly=undefined。この環境では復号実行不可、4素材の実復号0件。ブラウザまたはNodeのWASM環境が必要。独自デコーダは制作しない。
 - 新規比較仕様 https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_meshopt_compression/README.md は量子化による精度差と回転の16bit正規化、時間精度を説明。既存素材のEXT形式をKHRへ変更する根拠にはしない。https://github.com/zeux/meshoptimizer/blob/master/gltf/stream.cpp のwriteKeyframeStreamは回転をsigned normalized 16bit、平行移動をfloat32として格納する実装。現行masterと0.22の同一性は未確認。Web本文確認のみ。
 - STEP DRIVE適用: 既取得4本の圧縮viewを固定デコーダで展開し、accessorの正規化・stride・時刻を尊重して左右脚の回転量を測定する候補。正本2件・台帳取得、Web検索3語、外部原典実取得2種類、実復号・VRM試験0件。独立日本語事例・論文・PR本文未取得。次はWASM実行可能な環境で実復号、固定素材権利照合。採用保留、ゲーム制作なし。
+
+## 2026-12-17｜固定素材版の権利照合と別実行環境の確認
+- Mesh2Motion/mesh2motion-app の既記録commit 342da14956893dab0d2a4687588c2ce09f423e01 から LICENSE-CC0.MD、LICENSE-MIT.MD、package.json を実取得。blobは順に94ad1fbd6db91a77e2890ebf92c868a1201308a6、1edc9340f9ccfba33e466dac3eddc06269b96d35、15007920471f4cdc616fa8a0a0234ecc7aa20cb6。既記録default branch取得値と3/3一致。固定版の全3Dモデル・rig・animationにCC0、コードにMIT（許諾文保持）が適用される記載を確認。個別素材の第三者権利・由来は未確認。three ^0.187.0、vite ^8.3.6、typescript ~6.0.3。固定版の権利照合という前回残件を解消。
+- 別のローカル環境で node -p により v22.16.0 / typeof WebAssembly=object を実測。固定デコーダをGitHub APIで再取得（既記録blob一致、24848文字）したが、ローカルへの直接取得 curl は (6) Could not resolve host: raw.githubusercontent.com。実復号0件。環境にWASMが存在することと素材復号成功は区別。
+- 新規比較資料 https://gltf-transform.dev/modules/extensions/classes/EXTMeshoptCompression はアニメーション圧縮・GPU転送前復号を説明。https://api.playcanvas.com/engine/functions/meshoptInitialize.html はPlayCanvas 2.24.0 APIでデコーダ指定・worker数0のメインスレッド復号、KHR形式はmeshoptimizer 1.0以降が必要と記載。既取得EXT素材の代替ローダ候補であり採用未決定、実ソース・ライセンス未取得。https://gltf-transform.dev/modules/functions/functions/meshopt はencoder初期化とIO出力時圧縮を説明。Web本文確認のみ。次は既存ローカル同梱デコーダまたは正規のファイル転送経路で復号し回転量を測定する。
+- 正本2件・台帳取得、検索3語、固定版原典3件＋デコーダ再取得1件、blob照合3/3、環境検査1件、実復号・VRM試験0件。日本語独立事例・論文・PR本文未取得。ゲーム制作なし。
