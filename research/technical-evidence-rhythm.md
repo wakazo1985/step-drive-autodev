@@ -175,3 +175,21 @@
   "runtime_test": "NOT_EXECUTED",
   "not_production_threshold": true
 }
+\n\n## C: externally pinned additional source\n{
+  "upstream": "https://github.com/religa/stepfever/blob/bfc323222aae35bbc9a35c7ec2ab7ccf3d0a9268/packages/core/tests/conductor.test.ts",
+  "repo": "religa/stepfever",
+  "commit": "bfc323222aae35bbc9a35c7ec2ab7ccf3d0a9268",
+  "license": "MIT",
+  "license_sha": "ad2e4e0dd70d0134fa2692be492f7edc16a476d8",
+  "source_sha": "f9262f0f6f3f52bdabdebdf7a3b563edca1ba68a",
+  "path": "research/source-examples/stepfever/conductor.test.ts",
+  "blob_sha": "f9262f0f6f3f52bdabdebdf7a3b563edca1ba68a",
+  "static_checks": {
+    "tree_sha": true,
+    "test_declaration": true,
+    "license": true
+  },
+  "runtime_test": "NOT_EXECUTED",
+  "verified_saved": true,
+  "missing": "Independently execute tests and collect 3 playable licensed audio tracks, 15 charts and hold expected outputs."
+}\n
