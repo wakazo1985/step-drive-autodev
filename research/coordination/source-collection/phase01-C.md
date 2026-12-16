@@ -9,3 +9,13 @@
 - 外部参考：StepManiaのSSC形式は譜面個別のタイミング等を扱う。https://github-wiki-see.page/m/stepmania/stepmania/wiki/ssc （非公式ミラーのため原典コード検証を優先）。
 - 次の調査：同時押し・ホールド始終点・liftと停止/曲終了の期待値、Web Audio時刻整合、3曲15譜面/SEの合法な実素材。
 
+
+## 2026-12-16｜独立譜面検査 simfile 2.1.1（C）
+- 固定版 v2.1.1（PyPI公開2023-01-08）、Git tree SHA e8f4b050280e68c8f46eff830e8f4f7a06f66842。https://github.com/garcia/simfile/tree/v2.1.1 。今回GitHub APIで原典4ファイルを取得した。
+- 実装 https://github.com/garcia/simfile/blob/v2.1.1/simfile/notes/group.py blob b8b88c66d77bbdd22f0d5ba69cdba4ae17bde2bd。group_notes は join_heads_to_tails=True で列ごとに始終点を結合し、既定の RAISE_EXCEPTION で孤立始点・終点を拒否する。JOIN_ALL で同拍の異種ノーツもまとめる。ungroup_notes は逆変換。既定では結合しないので明示設定が必要。
+- 外部期待値 https://github.com/garcia/simfile/blob/v2.1.1/simfile/notes/tests/test_group.py blob f0d5da54f648ca6aa2250af2c42791398f50839b。正常結合、同拍結合、異常譜面の例外、孤立ノーツの保持/除去、逆変換のテスト宣言13件を確認（実行0件）。
+- 権利 https://github.com/garcia/simfile/blob/v2.1.1/LICENSE.md blob 0ad58fe28bfcc4da71e50f7c950a3494e51786c1。MIT、商用・再配布可、著作権・許諾表示保持。楽曲や外部譜面の権利は別途確認。
+- 依存 https://github.com/garcia/simfile/blob/v2.1.1/setup.py blob 2d9932eef77672fa999a8b6e35cd1e17d4e76b04。Python >=3.6、msdparser~=2.0.0、fs~=2.4.15、テスト依存pyfakefs。配布パッケージはテストを除外するため原典タグから試験する。ブラウザ直接実行ではなくオフライン独立検査候補。
+- 交差資料 https://docs.simfile.dev/en/main/about-simfiles.html はStepManiaが孤立始点をタップ化し終点を捨てる互換挙動を説明。https://docs.simfile.dev/en/main/reading-writing.html は付属Springtimeにも孤立終点があると報告（今回譜面自体は未取得）。https://w.atwiki.jp/iamkenzen/pages/291.html （2023-01-17）も2/3の対とLの離上を説明。別実装 https://github.com/jhaco/SMFile_Parser は変更BPMを除外する履歴があり、汎用独立検査候補としては制約あり。Issue/PR・論文の直接確認は未実施。
+- 再現候補（自作の期待入力、実行未実施）：4行1小節で 2000/0101/3000/0000 は列0のbeat0→2ホールドとbeat1の列1,3同時押し。3000/0000/0000/0000 は孤立終点、2000/0000/0000/0000 は孤立始点で例外を期待。Python環境で固定版を導入し group_notes を list 化して比較する。3曲15譜面やゲームの判定実測を取得したわけではない。
+- 次：固定版の依存導入と上記3入力の実行、BPM/offset独立期待値、入力切断時の離上処理。正本 ROADMAP blob 9ed58df06c531c5ab382bed6e9f5977aca71c9bb、GAME_REQUIREMENTS blob c72bf6475fd8db5e23f8f386c0bb5fcab0822114。
