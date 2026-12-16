@@ -22,3 +22,12 @@ quality-methods.md blob e1929331faacbe78fc1b2f4c47198d76c98f813c のUnderPressur
 ## 試験記録
 URL解決試験を functions.exec の new URL(input,base) で試みたが ReferenceError: URL is not defined。試験0件完了。ブラウザ標準URL APIを使う実環境で再試験する。今回の保存は試験処理から分離して実施する。実HTTP・ブラウザ試験なし。
 未取得のモデル・重み・音源・独立正解、実ビルド、公開権限、E合格は残件。04計画は部分制作であり01合格ではない。
+
+## A再試験：URL API実行環境の修正
+前回の ReferenceError は URL API が実行環境に存在しなかったため。Node.js の標準 URL API に変更し、実コマンド node -e で以下の3入力を検査。base=https://wakazo1985.github.io/step-drive-autodev/。
+|入力|実出力|期待値一致|
+|---|---|---|
+|assets/a.vrm|https://wakazo1985.github.io/step-drive-autodev/assets/a.vrm|PASS|
+|/assets/a.vrm|https://wakazo1985.github.io/assets/a.vrm|PASS|
+|../a.vrm|https://wakazo1985.github.io/a.vrm|PASS|
+3/3 PASS、終了コード0。後者2件はプロジェクト外へ解決される負例であり配信成功ではない。実HTTP/ブラウザ/ビルド未検証。Vite採用時は https://vite.dev/guide/build と https://ja.vite.dev/guide/static-deploy のbase設定、https://github.com/orgs/community/discussions/145772 の白画面事例を踏まえ、動的VRM・音源URLもビルド後に検査する。公開方式は未確定。
