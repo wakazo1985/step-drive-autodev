@@ -22,3 +22,53 @@
 
 ## 次に同じ対象で行う仕事
 上流のVRM1テストモデルと `../lib/three-vrm.module.js` の固定版・配布条件を調査、取得できるなら実取得/読込、異なるVRM0/1の適合確認。取得したモデルは再配布権利と容量を確認して扱う。動作を確認できたときだけ局所PASSへ進める。
+
+## 実取得と局所検査 2026-12-16T01:00:13.373Z
+{
+  "role": "B",
+  "roots": [
+    {
+      "path": "ROADMAP.md",
+      "sha": "9ed58df06c531c5ab382bed6e9f5977aca71c9bb"
+    },
+    {
+      "path": "GAME_REQUIREMENTS.md",
+      "sha": "c72bf6475fd8db5e23f8f386c0bb5fcab0822114"
+    }
+  ],
+  "acquisition": {
+    "repo": "pixiv/three-vrm",
+    "commit": "52e006029a3180f004a3fcbcdbfe2cb8ee193d89",
+    "source": "packages/three-vrm-animation/src/createVRMAnimationClip.ts",
+    "dst": "research/source-examples/three-vrm/createVRMAnimationClip.ts",
+    "sha": "caee0b26c40768f8011773b0346df19ceb824d3c",
+    "license": "research/source-examples/licenses/pixiv--three-vrm-52e006029a31.txt",
+    "license_sha": "ed87d5f2705cf27f2bba838cfb7aebaba004ba49",
+    "tests": [
+      {
+        "kind": "static",
+        "name": "file nonempty",
+        "pass": true
+      },
+      {
+        "kind": "static",
+        "name": "named symbol",
+        "pass": true
+      },
+      {
+        "kind": "static",
+        "name": "license notice",
+        "pass": true
+      }
+    ],
+    "real_runtime": false,
+    "permission": "MIT",
+    "verified": true
+  },
+  "operations": 9,
+  "static_pass": 3,
+  "runtime_executed": false,
+  "stage_pass": false,
+  "missing": "Physical VRM, motion, AI weights, licensed 3 songs/15 charts, independent ground truth and browser tests remain unverified until actual evidence.",
+  "next": "Recheck GAME_REQUIREMENTS missing capability, discover different license-compatible source/model/data; use separate direct retrieval and tests."
+}
