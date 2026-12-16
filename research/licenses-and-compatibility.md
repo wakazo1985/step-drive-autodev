@@ -16,3 +16,8 @@
 
 ## 01判定
 静的ソース存在確認・LICENSE原文確認: 各3件。依存コードの実ビルド0件、実ブラウザ0件、権利確認済みの楽曲/VRMモデル/AI重み0件。工程01 FAIL。次に `assets/manifest.json` に各実取得物と不足を事実に即して登録し、曲/モーション/VRM/重みの個別権利を収集する。
+
+
+## 2026-12-16 A追加：生成できるCC0音源3件のソースライセンス
+上流：uncle-sheepsky/hyak-cc0-bgm 固定コミット 0ec68c92558fe2cb3007d74b932ca0947bde3cb1。作者の LICENSE (Git blob 6b10969f92dea3c7cb2c6303c36fdb90920affb3) は CC0 1.0 Universal。READMEでエピソード1/4/5を第三者素材不使用のオリジナル曲と説明。GitHub保存した hyak_synth.py と各 builder 3個の原典 blob SHA は assets/manifest.json の source_generators に記録済み。180/200/210 BPM は上流宣言値であり、出力WAVで独立検査していない。必要実行依存は Python / NumPy / SciPy。音声ファイルはまだ生成・保存していないため「曲3件取得済み」「音声動作確認済み」としない。CC0は作者の表示に基づくもので、プラットフォームの保証ではない。
+上流公開原典: https://github.com/uncle-sheepsky/hyak-cc0-bgm/tree/0ec68c92558fe2cb3007d74b932ca0947bde3cb1 。生成/音声ハッシュ/譜面の拍照合/ブラウザ再生は01残件。07曲目は追加モジュール依存、02曲目は既存民謡編曲のため当面対象外。
