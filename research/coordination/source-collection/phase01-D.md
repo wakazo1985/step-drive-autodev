@@ -115,3 +115,10 @@
 ## 2026-12-17｜日本語ダンス研究の足状態分類と独立真値の区別
 - https://www.jstage.jst.go.jp/article/jsmermd/2013/0/2013__2P1-B04_1/_pdf （日本機械学会ロボティクス・メカトロニクス講演会、2013-05-22～25）図3、表1、図8～10をWeb確認。Ground/Touch/Point/Slide/Draw/Fan/Airの7状態を足首高さ、yaw角速度、足首速度、pitch角、支持脚により識別する研究。滑走や旋回を一律異常扱いしない分類の参考。ただし推定分類であり独立した振付意図の真値ではない。実コード・注釈データ・個別権利・依存版未取得、採用保留。
 - 独立比較 https://www.tnt.uni-hannover.de/tnt/dataset-moof は30fpsの複雑な足動作映像と半自動2D足点注釈を提供するが非商用研究限定、署名契約必要、支持荷重・意図ラベルとは異なる。https://geometry.stanford.edu/projects/human-dynamics-eccv-2020/content/contact-and-dynamics-2020.pdf （ECCV 2020）は合成接地ラベルが位置と移動量による推定であることを明示。実測独立真値として扱わない。比較資料はWeb閲覧のみ。日本語・英語3検索、原典コード/権利3ファイル取得、実行0、実データ0、個別Issue/PR未取得。次は商用条件明示の独立支持データと滑走意図の対データ。ゲーム制作・閾値設定なし。
+
+
+## 2026-12-17｜音声イベント通知と物理出力の同期反証
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC5003904/ (2016, Auditory presentation and synchronization in Adobe Flash and HTML5/JavaScript Web experiments): Study 2のDiscussionをWeb確認。音声イベント通知で視覚刺激を同期する方法は実出力の開始・終了を保証せず、システム/ブラウザ間の変動を改善できなかった。旧環境の実験であり現行ブラウザの遅延値として転用しない。
+- https://www.cs.cmu.edu/~rbd/papers/web-soundcool-wac2021.pdf (WAC 2021): マイクで物理マウスクリックと音声出力を同時録音しブラウザ音声遅延を推定する実験方法をWeb確認。ネットワーク遅延とは別計測。ゲームパッド・画面発光・VRM負荷の真値ではない。
+- https://github.com/takumayellow/syncadence-v2/blob/main/docs/research/03-web-audio-timing.md 日本語のリズムゲーム開発資料をWeb確認。event.timeStampと音声時計の写像を用いる設計案、ハンドラ実行時刻による判定ずれ、フレーム差分累積の問題を説明。第三者の設計記録であり実機検証済みとはしない。固定commit・ライセンス・依存・実装取得は未確認。
+- STEP DRIVE適用: 音声イベント通知・入力時刻・画面描画・実音声出力を区別し、外部録音/撮影で独立測定する。今回の比較資料はWeb本文確認のみ、資料の再配布権利・固定版未確認、転載なし。web-vitalsの原典2ファイルも取得したが既収集技術のため新規記録に数えない。実行試験0、独立滑走データ0。次は音声出力の物理測定用公開コードと校正素材。品質閾値・ゲーム実装なし。
