@@ -1,7 +1,7 @@
 {
   "role": "E",
   "stage": "01",
-  "root": [
+  "roots": [
     {
       "path": "ROADMAP.md",
       "sha": "9ed58df06c531c5ab382bed6e9f5977aca71c9bb"
@@ -11,101 +11,75 @@
       "sha": "c72bf6475fd8db5e23f8f386c0bb5fcab0822114"
     }
   ],
-  "examined": [
+  "required": [
     {
       "path": "research/game-requirements-and-source-map.md",
-      "sha": "99cbec335ad7760ce13b5b3b80a775da68ad81fe",
-      "bytes": 4583,
+      "sha": "9c08b08b3e1035c7af7b4d2ab44a8b5171ecca41",
       "present": true
     },
     {
       "path": "research/technical-evidence.md",
       "sha": "e0236308a2893b607f9083731999b4e26ca2dd7c",
-      "bytes": 1560,
       "present": true
     },
     {
       "path": "research/technical-evidence-vrm-dance.md",
       "sha": "1c552327f6bb35daa36b29c7827ecfe0f101f379",
-      "bytes": 5481,
       "present": true
     },
     {
       "path": "research/technical-evidence-rhythm.md",
-      "sha": "d4edf4ac736c308731b75dee598e0b96d0416a6b",
-      "bytes": 3091,
+      "sha": "47c5148df998fc8493d7d7e139bfecd39356adba",
       "present": true
     },
     {
       "path": "research/quality-methods.md",
       "sha": "b3abff43fad6837e1050cb876dbd25d15408ac1a",
-      "bytes": 19808,
       "present": true
     },
     {
       "path": "research/licenses-and-compatibility.md",
-      "sha": "be4758f3f0e88b3041bdf232de64f647b82bca6c",
-      "bytes": 3066,
+      "sha": "23c7a0eacb1284bb13011fa6830bf0fa7228a2d7",
       "present": true
     },
     {
       "path": "assets/manifest.json",
-      "sha": "79065a81b2423994188e2dca7707c524bd38c763",
-      "bytes": 1310,
+      "sha": "8982c310fc72585a769636215260b53f86fdc84f",
       "present": true
     },
     {
       "path": "evidence/01-source-acquisition.json",
-      "sha": "9cf6a4940193e50826bd079e2775967d062c73b7",
-      "bytes": 3415,
+      "sha": "65819d97b1cc38adc7057e42c999798ae1d0bd2f",
       "present": true
     },
     {
       "path": "plans/02-production-roadmap.md",
-      "sha": "6e6d3ebc13f601ed0651e21ed872cc0d8d02751b",
-      "bytes": 3477,
+      "sha": "dc64c596a492987a1cec45bf772b8ee5e9428d3d",
       "present": true
     },
     {
       "path": "plans/03-verification-roadmap.md",
-      "sha": "90383d2e84e161ee213f01e5fcfe2508718a7a82",
-      "bytes": 3510,
+      "sha": "e68f35cda08f5db56b86b861cd7cc99ab61ab695",
       "present": true
     },
     {
       "path": "plans/04-completion-roadmap.md",
-      "sha": "d6814191abb30bec3a489643abd4e29c83b2b78b",
-      "bytes": 4304,
+      "sha": "4bf5e5b5f328c061f03c49806b1a0cb4c9dec789",
       "present": true
     }
   ],
-  "plans": [
-    {
-      "path": "plans/02-production-roadmap.md",
-      "sha": "6e6d3ebc13f601ed0651e21ed872cc0d8d02751b",
-      "chars": 2031
-    },
-    {
-      "path": "plans/03-verification-roadmap.md",
-      "sha": "90383d2e84e161ee213f01e5fcfe2508718a7a82",
-      "chars": 1763
-    },
-    {
-      "path": "plans/04-completion-roadmap.md",
-      "sha": "d6814191abb30bec3a489643abd4e29c83b2b78b",
-      "chars": 2570
-    }
-  ],
-  "fixture_sha": "4c51c8a2dc130cceda43dede159d5d2471f039f4",
-  "independent_functional_results": {
+  "judgment_fixture": "4c51c8a2dc130cceda43dede159d5d2471f039f4",
+  "independent_results": {
     "path": "evidence/01-E-functional-results.json",
-    "sha": "629b8b292bcfbf6fd175ac54066e4e8a58f5bcb7",
-    "commit": "a3305355c03a7499c49511ecb8d7e09fb090b096",
-    "verified": true,
-    "pass": 13,
-    "fail": 0
+    "sha": "77b339b9e23c75a24ecd24505ef84e593b954051",
+    "commit": "a43da002094046620182191201c07a5619d7ff59",
+    "verified": true
   },
-  "kindCounts": {
+  "provisional_sm": {
+    "count": 15,
+    "passed": 15
+  },
+  "sourceAssets": {
     "song": 0,
     "chart": 0,
     "vrm0": 0,
@@ -115,20 +89,20 @@
     "ground_truth": 0
   },
   "gates": {
-    "required_files": true,
-    "plans": true,
-    "independent_arithmetic": true,
-    "licensed_3_songs": false,
-    "validated_15_charts": false,
-    "vrm0": false,
-    "vrm1": false,
+    "files": true,
+    "provisionalSM": true,
+    "upstreamJudgmentArithmetic": true,
+    "threeSongs": false,
+    "fifteenValidatedCharts": false,
+    "VRM0": false,
+    "VRM1": false,
     "motion": false,
-    "ai_weight": false,
-    "independent_ground_truth": false,
-    "documented_acquisitions": true,
-    "browser_and_model_runtime": false
+    "AIweights": false,
+    "groundTruth": false,
+    "ledger": true,
+    "realBrowserRuntime": false
   },
   "independent_status": "FAIL",
-  "note": "Independent calculation is not browser/model/audio/hold validation; never treat mere manifest labels as proofs. Manual runtime evidence has separate provenance.",
-  "next": "Acquire actual CC0 audio files, two VRM version model files and rights, motion, weights, 15 song charts and independent contact data, then run real runtime/e2e tests."
+  "explanation": "15/15 structural SM checks do not mean synchronized final charts; 13/13 independent arithmetic checks do not mean production rhythm code/browser works. WAV files, AI weights, VRMs, labeled motion, real browser remain unacquired.",
+  "next": "Render CC0 music from pinned source, obtain legally redistributable VRM 0 and VRM 1, full motion and independent contact datasets, validate real 15 charts against rendered audio"
 }
