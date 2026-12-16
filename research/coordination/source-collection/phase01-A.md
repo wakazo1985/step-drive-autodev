@@ -77,3 +77,14 @@
 - 仕様 https://playwright.dev/docs/clock および https://playwright.dev/docs/api/class-clock : runForは期間中のコールバックを進め、fastForwardは期限到来タイマーを最大1回発火させる。前者は連続更新、後者は長時間中断の模擬候補。AudioContextの実出力時計や実FPSを仮想時計の進行と同一視しない。
 - 反証 https://github.com/microsoft/playwright/issues/43214 はv1.63/1.64の初期化スクリプトと時計再生の順序で新ページが実時間に戻る報告。2026-10-08に#43224で閉鎖と検索結果に表示。修正済み配布版は未確認。独立比較 https://spotify.github.io/web-audio-bench/ はOfflineAudioContextで音声処理速度を測定するが実音声出力遅延とは異なる。
 - 適用候補: 仮想時計による入力/状態遷移試験、実時計による音声/描画/VRM同期試験、オフライン音声処理試験を分離。仮想時計で1秒進めても音声出力が1秒進んだと判定しない。選曲画面からゲーム画面への遷移時の時計状態も検査対象とする。新規公開ファイル取得4件、実行試験0件。日本語検索も実施したが独立日本語資料・論文の取得なし。次回は修正PRの固定版とWeb Audioの上流試験を探索する。今回の変更は担当A台帳のみ。
+
+
+## 2026-12-16 18時｜Web Audio再開時の独立上流試験と出力時計
+- 正本取得: ROADMAP.md 9ed58df06c531c5ab382bed6e9f5977aca71c9bb、GAME_REQUIREMENTS.md c72bf6475fd8db5e23f8f386c0bb5fcab0822114。既存台帳の仮想時計調査に追加。
+- WPT固定commit 577cf22b9f9d6737e84e3a32a27295099600dab4（2024-10-08） https://chromium.googlesource.com/external/w3c/web-platform-tests/+/refs/tags/merge_pr_48509 はAudioWorklet生成時刻とAudioContext取得時刻の競合による不安定試験を修正。初回suspend後に比較する方式。原典3ファイル全文取得。
+- https://github.com/web-platform-tests/wpt/blob/577cf22b9f9d6737e84e3a32a27295099600dab4/webaudio/the-audio-api/the-audiocontext-interface/processing-after-resume.https.html blob a456f88e186c20b58856fdec2beb1493b0657a0d。resume前後に生成した2ノードについてsuspend後の時刻一致、処理回数×128とフレーム差の一致、両ノードのcurrentFrame一致を期待。testharness.js、testharnessreport.js、HTTPS環境、AudioWorklet対応ブラウザに依存。128はこの試験の前提であり将来の可変quantumへ無条件適用しない。
+- https://github.com/web-platform-tests/wpt/blob/577cf22b9f9d6737e84e3a32a27295099600dab4/webaudio/the-audio-api/the-audioworklet-interface/processors/port-processor.js blob 8def5a61d7e4f130d6e2d41407c016e769ea9132。PortProcessorがcurrentTime/currentFrame/processCallCountをメッセージで返す。音声出力の物理測定ではない。
+- LICENSE取得404後、https://github.com/web-platform-tests/wpt/blob/577cf22b9f9d6737e84e3a32a27295099600dab4/LICENSE.md blob 39c46d03ac2988226f949ee7ab3c7347d5481bd8 を取得。BSD-3-Clause、著作権・条件・免責保持、無断推薦表示禁止。商用利用・改変・再配布候補。
+- 仕様 https://www.w3.org/TR/webaudio-1.1/ はgetOutputTimestampの2時刻から出力時刻を推定する方法と、currentTimeとの差を出力遅延とみなさない注意を記載。 https://github.com/WebAudio/web-audio-api/issues/2461 （2021–2022）で実装者がレンダリングブロック単位の時計と補間の違いを議論。日本語 https://developer.mozilla.org/ja/docs/Web/API/AudioContext/outputLatency と独立開発資料 https://github.com/takumayellow/syncadence-v2/blob/main/docs/research/03-web-audio-timing.md を照合。後者はWeb本文の確認のみ、固定版・権利・実動作未確認。音声出力時刻の推定にoutputLatencyを重複加算しない方式を比較候補とする。
+- 合成算術試験（上流のフレーム数一致式を転記、実ブラウザ実行ではない） [{"start":0,"end":1280,"count":10,"expected":true,"actual":true},{"start":128,"end":1280,"count":9,"expected":true,"actual":true},{"start":128,"end":1280,"count":8,"expected":false,"actual":false}]。期待値一致 3/3。処理欠落を検出する負例を含む。
+- 新規公開ファイル全文取得3件、合成試験3件、実ブラウザ/実VRM試験0件。学術論文追加取得なし。次回は出力時刻の上流テスト、実音声・画面同期の測定用公開コードを探索。今回の変更は担当A台帳のみ。
