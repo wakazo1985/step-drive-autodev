@@ -31,3 +31,8 @@ URL解決試験を functions.exec の new URL(input,base) で試みたが Refere
 |/assets/a.vrm|https://wakazo1985.github.io/assets/a.vrm|PASS|
 |../a.vrm|https://wakazo1985.github.io/a.vrm|PASS|
 3/3 PASS、終了コード0。後者2件はプロジェクト外へ解決される負例であり配信成功ではない。実HTTP/ブラウザ/ビルド未検証。Vite採用時は https://vite.dev/guide/build と https://ja.vite.dev/guide/static-deploy のbase設定、https://github.com/orgs/community/discussions/145772 の白画面事例を踏まえ、動的VRM・音源URLもビルド後に検査する。公開方式は未確定。
+
+
+## 2026-12-16 A追記：楽曲配布の権利・実体のゲート（04未着手）
+- 同梱候補3曲 ep1/ep4/ep5 の音源生成コードと CC0 ライセンス原文を固定版で取得。音声ファイルは未生成・未検査であり、公開アセットとして採用済みではない。上流固定commit 0ec68c92558fe2cb3007d74b932ca0947bde3cb1、証拠 assets/manifest.json と research/licenses-and-compatibility.md を参照。
+- 公開前は「生成実行・音声SHA256・長さ/BPM/拍・15譜面・帰属/派生素材・再配布権利・HTTP音声読込」のチェックと、03の独立検証証拠の一致が必須。公開方式はまだ未確定であり、未許可Actions/追加課金/02～04実行を行わない。
