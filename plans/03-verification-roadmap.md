@@ -17,3 +17,9 @@
 |7|失敗ログと修正版|同一入力の再実行、全既合格ケース回帰、長時間プレイ、独立E判定|未解消FAIL・未検証を合格にしない。04へ固定版と証拠を渡す|
 ## 未確定事項
 実ブラウザ、実機ゲームパッド、独立hold期待値、独立接地データ、VRM、AI、音源・譜面が未取得または未検証。テストランナー・出力パス・数値閾値は01実取得に従い確定する。今回の成果は03計画の部分制作であり03実行ではない。
+
+
+## 2026-12-16 A追記：実行済みの局所判定試験の引継ぎ（03未着手）
+- 入力 fixture: tests/fixtures/stepfever-judgment-engine-node.json SHA 4c51c8a2dc130cceda43dede159d5d2471f039f4。上流固定commit bfc323222aae35bbc9a35c7ec2ab7ccf3d0a9268、関数judgeHit/checkMiss/isInHitWindow/getTimingError。Node実行13件PASS、Eの独立算術再計算13件PASS（evidence/01-E-functional-results.json SHA 629b8b292bcfbf6fd175ac54066e4e8a58f5bcb7）。**これは03総合検証ではなく01の技術候補検査**。
+- 01で未確保の検証入力: 3実音源、15譜面、同時押しとhold始終点・早離上の独立期待値、複数VRMモデル、左右支持/接地/意図的滑走の独立ラベル、実モーション、AI実推論、ゲームパッド/タッチ実機、公開ブラウザ実行。すべてUNVERIFIEDとし、局所13件の成功だけでPASSにしない。
+- 音源候補の生成スクリプト3曲とCC0原文の取得は進行したが、生成WAVハッシュ・拍の実測と画面同期は未実施。03の数値閾値は独立根拠取得まで未確定。
