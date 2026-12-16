@@ -100,3 +100,45 @@
   "missing": "Physical VRM, motion, AI weights, licensed 3 songs/15 charts, independent ground truth and browser tests remain unverified until actual evidence.",
   "next": "Recheck GAME_REQUIREMENTS missing capability, discover different license-compatible source/model/data; use separate direct retrieval and tests."
 }
+
+
+## C追加：3曲分のCC0生成コード確保（固定版）
+{
+  "repository": "uncle-sheepsky/hyak-cc0-bgm",
+  "commit": "0ec68c92558fe2cb3007d74b932ca0947bde3cb1",
+  "license": "CC0 1.0",
+  "licensed_source_files": [
+    "research/source-examples/hyak-bgm/hyak_synth.py",
+    "research/source-examples/hyak-bgm/build_track_ep1_fullver.py",
+    "research/source-examples/hyak-bgm/build_track_ep4_fullver.py",
+    "research/source-examples/hyak-bgm/build_track_ep5_fullver.py"
+  ],
+  "bpm": {
+    "ep1": 180,
+    "ep4": 200,
+    "ep5": 210
+  },
+  "newly_saved": [
+    {
+      "path": "research/source-examples/hyak-bgm/build_track_ep4_fullver.py",
+      "sha": "5860e87f5c1244f1814831c4437a31e98148c22f",
+      "source_sha": "5860e87f5c1244f1814831c4437a31e98148c22f",
+      "commit": "12db1c90c60b0383f0231da7504149f0b1aaa3b9",
+      "verified": true,
+      "license": "CC0",
+      "executed_python": false
+    },
+    {
+      "path": "research/source-examples/hyak-bgm/build_track_ep5_fullver.py",
+      "sha": "2861a279249a3bb125eba06510a46f7d2362882c",
+      "source_sha": "2861a279249a3bb125eba06510a46f7d2362882c",
+      "commit": "e7d52c0b97901addeee0ebb35e33717530209184",
+      "verified": true,
+      "license": "CC0",
+      "executed_python": false
+    }
+  ],
+  "distinction": "3曲の合法な生成ソースの実取得。WAV/MP3自体は未取得、生成/拍解析のPython実行も未実施。3曲利用可能のPASSではない。",
+  "dependencies": "Python NumPy SciPy",
+  "next": "実コード実行でWAV生成・SHA・実BPM/拍検査、形式/容量/楽曲再配布可否と実ゲーム適合検証。15譜面とSEも未取得。"
+}
