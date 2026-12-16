@@ -1,284 +1,147 @@
 {
   "role": "E",
   "stage": "01",
-  "date": "2026-12-16",
-  "verdict": "FAIL",
-  "previous_evidence_sha": "c12e23506c513cee8a6da44bcd7e751b582045ce",
-  "root": {
-    "ROADMAP.md": "9ed58df06c531c5ab382bed6e9f5977aca71c9bb",
-    "GAME_REQUIREMENTS.md": "c72bf6475fd8db5e23f8f386c0bb5fcab0822114"
-  },
-  "acquisition": {
-    "url": "https://raw.githubusercontent.com/religa/stepfever/bfc323222aae35bbc9a35c7ec2ab7ccf3d0a9268/packages/core/src/conductor/conductor.ts",
-    "upstream_commit": "bfc323222aae35bbc9a35c7ec2ab7ccf3d0a9268",
-    "tree_blob": "10a041bf3517c2efedb8b6d2f1bc694bc944e6f6",
-    "local_blob": "10a041bf3517c2efedb8b6d2f1bc694bc944e6f6",
-    "source_chars": 11877,
-    "license": "MIT; local license blob ad2e4e0dd70d0134fa2692be492f7edc16a476d8",
-    "package": {
-      "name": "@stepfever/core",
-      "version": "0.1.0",
-      "description": "Core game logic for StepFever rhythm game - timing, judgment, scoring, and chart parsing",
-      "author": "step.fever.team",
-      "license": "MIT",
-      "repository": {
-        "type": "git",
-        "url": "https://github.com/religa/stepfever.git",
-        "directory": "packages/core"
-      },
-      "keywords": [
-        "rhythm-game",
-        "stepmania",
-        "game-engine",
-        "timing",
-        "scoring"
-      ],
-      "type": "module",
-      "main": "./dist/index.js",
-      "types": "./dist/index.d.ts",
-      "exports": {
-        ".": {
-          "import": "./dist/index.js",
-          "types": "./dist/index.d.ts"
-        }
-      },
-      "scripts": {
-        "build": "tsc",
-        "dev": "tsc --watch",
-        "test": "vitest",
-        "typecheck": "tsc --noEmit"
-      },
-      "dependencies": {
-        "valibot": "^1.0.0"
-      },
-      "devDependencies": {
-        "fast-check": "^3.0.0"
-      }
-    }
-  },
-  "tests": [
+  "roots": [
     {
-      "name": "release only lift",
-      "pass": true
+      "path": "ROADMAP.md",
+      "sha": "9ed58df06c531c5ab382bed6e9f5977aca71c9bb"
     },
     {
-      "name": "input excludes lift",
-      "pass": true
-    },
-    {
-      "name": "completion only note state",
-      "pass": true
-    },
-    {
-      "name": "clock callback uses handler time",
-      "pass": true
+      "path": "GAME_REQUIREMENTS.md",
+      "sha": "c72bf6475fd8db5e23f8f386c0bb5fcab0822114"
     }
   ],
-  "test_type": "独立JS静的ソース検査。実ゲーム/TypeScript実行ではない。",
-  "findings": [
-    "ホールド終点・曲終了・入力イベント時刻の保証がこのConductor単体にはない。採用保留。",
-    "02計画のquality-methods参照SHA 2443810281817e37e8710d6cd369633944e799d1 は現行 e1929331faacbe78fc1b2f4c47198d76c98f813c と不一致。Aが差分反映する必要あり。"
-  ],
-  "missing": [
+  "inspected": [
     {
-      "path": "research/technical-evidence-rhythm.md",
-      "api": "fetch_file",
-      "error": "404 NOT_FOUND"
+      "path": "research/game-requirements-and-source-map.md",
+      "sha": null,
+      "present": false,
+      "chars": 0,
+      "syntax": null
     },
     {
-      "path": "research/licenses-and-compatibility.md",
-      "api": "fetch_file",
-      "error": "404 NOT_FOUND"
+      "path": "research/technical-evidence.md",
+      "sha": null,
+      "present": false,
+      "chars": 0,
+      "syntax": null
     },
-    {
-      "path": "plans/03-verification-roadmap.md",
-      "api": "fetch_file",
-      "error": "404 NOT_FOUND"
-    },
-    {
-      "path": "plans/04-completion-roadmap.md",
-      "api": "fetch_file",
-      "error": "404 NOT_FOUND"
-    }
-  ],
-  "present": [
     {
       "path": "research/technical-evidence-vrm-dance.md",
-      "sha": "38005039b981b2f9a9be36ca97e74a76e884b1f2"
+      "sha": "38005039b981b2f9a9be36ca97e74a76e884b1f2",
+      "present": true,
+      "chars": 1459,
+      "syntax": null
+    },
+    {
+      "path": "research/technical-evidence-rhythm.md",
+      "sha": null,
+      "present": false,
+      "chars": 0,
+      "syntax": null
     },
     {
       "path": "research/quality-methods.md",
-      "sha": "e1929331faacbe78fc1b2f4c47198d76c98f813c"
+      "sha": "1c5156fd483765b08fb2b92dad4f3e6373abb6df",
+      "present": true,
+      "chars": 14643,
+      "syntax": null
+    },
+    {
+      "path": "research/licenses-and-compatibility.md",
+      "sha": "be4758f3f0e88b3041bdf232de64f647b82bca6c",
+      "present": true,
+      "chars": 1798,
+      "syntax": null
+    },
+    {
+      "path": "assets/manifest.json",
+      "sha": null,
+      "present": false,
+      "chars": 0,
+      "syntax": null
+    },
+    {
+      "path": "evidence/01-source-acquisition.json",
+      "sha": "9cf6a4940193e50826bd079e2775967d062c73b7",
+      "present": true,
+      "chars": 3413,
+      "syntax": "JSON_OK"
     },
     {
       "path": "plans/02-production-roadmap.md",
-      "sha": "6e6d3ebc13f601ed0651e21ed872cc0d8d02751b"
+      "sha": "6e6d3ebc13f601ed0651e21ed872cc0d8d02751b",
+      "present": true,
+      "chars": 2031,
+      "syntax": null
+    },
+    {
+      "path": "plans/03-verification-roadmap.md",
+      "sha": "90383d2e84e161ee213f01e5fcfe2508718a7a82",
+      "present": true,
+      "chars": 1763,
+      "syntax": null
+    },
+    {
+      "path": "plans/04-completion-roadmap.md",
+      "sha": "d6814191abb30bec3a489643abd4e29c83b2b78b",
+      "present": true,
+      "chars": 2570,
+      "syntax": null
     }
   ],
-  "external": [
-    "https://github.com/WebAudio/web-audio-api/issues/2461",
-    "https://bugzilla.mozilla.org/show_bug.cgi?id=2085696",
-    "https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/getOutputTimestamp",
-    "https://github.com/takumayellow/syncadence-v2/blob/main/docs/research/03-web-audio-timing.md",
-    "https://hinata-ya.tech/games/games/rhythm/tutorial/"
-  ],
-  "remaining": "固定依存実行、ホールド正解、音声実機時計、VRM/AI/モーション/曲/譜面/独立正解、3計画の完成と権利監査。次はホールド実装とテストの固定取得。",
-  "latest_review": {
-    "date": "2026-12-16",
-    "source": {
-      "repository": "stepmania/stepmania",
-      "commit": "7cbaff8ce2dcbede32dd3d6f3f2d8fafeafd674e",
-      "path": "src/Player.cpp",
-      "blob": "3bfecf3de568530ead5662f4e872bc555e157157",
-      "characters": 116149
+  "missing": [
+    {
+      "path": "research/game-requirements-and-source-map.md",
+      "sha": null,
+      "present": false,
+      "chars": 0,
+      "syntax": null
     },
-    "tests": [
+    {
+      "path": "research/technical-evidence.md",
+      "sha": null,
+      "present": false,
+      "chars": 0,
+      "syntax": null
+    },
+    {
+      "path": "research/technical-evidence-rhythm.md",
+      "sha": null,
+      "present": false,
+      "chars": 0,
+      "syntax": null
+    },
+    {
+      "path": "assets/manifest.json",
+      "sha": null,
+      "present": false,
+      "chars": 0,
+      "syntax": null
+    }
+  ],
+  "sourceStatic": {
+    "path": "research/source-examples/stepfever/judgment-engine.ts",
+    "sha": "99c2830eb34a2bf10b7f3613c155074f9e408846",
+    "checks": [
       {
-        "name": "hold success",
+        "name": "judgeHit-symbol",
         "pass": true
       },
       {
-        "name": "hold failure",
-        "pass": true
-      },
-      {
-        "name": "configurable immediate release",
-        "pass": true
-      },
-      {
-        "name": "pause guard",
+        "name": "checkMiss-symbol",
         "pass": true
       }
     ],
-    "test_type": "Static source presence only; no C++ runtime, no independent hold timing oracle",
-    "excerpts": [
-      {
-        "line": 182,
-        "source": "ThemeMetric<bool> IMMEDIATE_HOLD_LET_GO\t( \"Player\", \"ImmediateHoldLetGo\" );"
-      },
-      {
-        "line": 183,
-        "source": "ThemeMetric<bool> COMBO_BREAK_ON_IMMEDIATE_HOLD_LET_GO ( \"Player\", \"ComboBreakOnImmediateHoldLetGo\" );"
-      },
-      {
-        "line": 277,
-        "source": "m_bPaused = false;"
-      },
-      {
-        "line": 965,
-        "source": "if( m_bPaused )"
-      },
-      {
-        "line": 1123,
-        "source": "UpdateHoldNotes( iSongRow, fDeltaTime, v );"
-      },
-      {
-        "line": 1136,
-        "source": "//LOG->Trace( ssprintf(\"UpdateHoldNotes; %i != %i || !judge holds on same row together\",iRow,iRowOfLastHoldNote) );"
-      },
-      {
-        "line": 1137,
-        "source": "UpdateHoldNotes( iSongRow, fDeltaTime, vHoldNotesToGradeTogether );"
-      },
-      {
-        "line": 1147,
-        "source": "//LOG->Trace(\"UpdateHoldNotes since !vHoldNotesToGradeTogether.empty()\");"
-      },
-      {
-        "line": 1148,
-        "source": "UpdateHoldNotes( iSongRow, fDeltaTime, vHoldNotesToGradeTogether );"
-      },
-      {
-        "line": 1200,
-        "source": "void Player::UpdateHoldNotes( int iSongRow, float fDeltaTime, std::vector<TrackRowTapNote> &vTN )"
-      },
-      {
-        "line": 1206,
-        "source": "LOG->Trace(\"[Player::UpdateHoldNotes] begins\");"
-      },
-      {
-        "line": 1277,
-        "source": "//LOG->Trace(ssprintf(\"[Player::UpdateHoldNotes] fLife = %f\",fLife));"
-      },
-      {
-        "line": 1299,
-        "source": "LOG->Trace(\"[Player::UpdateHoldNotes] player stepped on head\");"
-      },
-      {
-        "line": 1301,
-        "source": "LOG->Trace(\"[Player::UpdateHoldNotes] player didn't step on the head\");"
-      },
-      {
-        "line": 1328,
-        "source": "// That interacts badly with !IMMEDIATE_HOLD_LET_GO,"
-      },
-      {
-        "line": 1329,
-        "source": "// causing ALL holds to be judged HNS_Held whether they were or not."
-      },
-      {
-        "line": 1330,
-        "source": "if( !IMMEDIATE_HOLD_LET_GO || (iStartRow + trtn.pTN->iDuration) > iSongRow )"
-      },
-      {
-        "line": 1359,
-        "source": "//LOG->Trace(\"[Player::UpdateHoldNotes] initiated note, fLife != 0\");"
-      },
-      {
-        "line": 1454,
-        "source": "if( IMMEDIATE_HOLD_LET_GO )"
-      },
-      {
-        "line": 1459,
-        "source": "hns = HNS_LetGo;"
-      },
-      {
-        "line": 1530,
-        "source": "hns = HNS_Held;"
-      },
-      {
-        "line": 1537,
-        "source": "m_pNoteField->DidHoldNote( iTrack, HNS_Held, bBright );\t// bright ghost flash"
-      },
-      {
-        "line": 1549,
-        "source": "hns = HNS_LetGo;"
-      },
-      {
-        "line": 1582,
-        "source": "if ( (hns == HNS_LetGo) && COMBO_BREAK_ON_IMMEDIATE_HOLD_LET_GO )"
-      },
-      {
-        "line": 1593,
-        "source": "//LOG->Trace(\"[Player::UpdateHoldNotes] ends\");"
-      },
-      {
-        "line": 2037,
-        "source": "tn.HoldResult.hns = HNS_LetGo;"
-      },
-      {
-        "line": 2162,
-        "source": "m_pNoteField->DidHoldNote( col, HNS_Held, bBright );"
-      },
-      {
-        "line": 3184,
-        "source": "m_pNoteField->DidHoldNote( i, HNS_Held, bBright );"
-      }
-    ],
-    "failed_operation": "Fixed raw LICENSE or Player.cpp fetch sequence returned 404; exact failing URL not exposed by previous script output. Alternate fetch_file at fixed commit succeeded.",
-    "license": "Not independently verified this run; no source redistribution or adoption",
-    "dependencies": "C++ engine; build dependencies and browser port not verified",
-    "external": [
-      "https://p.eagate.573.jp/game/ddr/ddrworld/howto/how_basic.html?id=mode",
-      "https://marveloustep.world/basic.html",
-      "https://github.com/stepmania/stepmania/releases",
-      "https://www.stepmania.com/forums/themes/show/5?start=0",
-      "https://w.atwiki.jp/iamkenzen/pages/302.html"
-    ],
-    "findings": [
-      "DDR hold requires sustained input through end; release at exact end not required. Grace period and scoring not fixed by STEP DRIVE.",
-      "03 plan now exists at 90383d2e84e161ee213f01e5fcfe2508718a7a82, provisional. 02 stale quality SHA remains; 04, rhythm and license reports returned 404."
-    ],
-    "remaining": "Verify license and actual hold state transition and independent test fixture; no product PASS."
-  }
+    "runtime_executed": false
+  },
+  "independent_status": "FAIL",
+  "reason": "Presence and JSON syntax do not prove assets, correct licenses, independent expected results, browser or real-model tests. No independent full PASS in this run.",
+  "tests": {
+    "presence": 11,
+    "syntactic": 1,
+    "real_browser": 0,
+    "real_model": 0
+  },
+  "next": "Recheck actual assets/manifest, independent fixtures, 3 plan requirements and license-to-asset map; perform independent input/output tests before PASS."
 }
