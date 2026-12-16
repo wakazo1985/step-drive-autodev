@@ -43,5 +43,78 @@
     "ground_truth": "independent labeled contact and beat data"
   },
   "status": "INCOMPLETE",
-  "explanation": "Repository code examples are not actual VRM, audio, motion, AI models or validated runtime. No binary assets are asserted as acquired."
+  "explanation": "Repository code examples are not actual VRM, audio, motion, AI models or validated runtime. No binary assets are asserted as acquired.",
+  "source_generators": [
+    {
+      "path": "research/source-examples/hyak-bgm/LICENSE.txt",
+      "sha": "6b10969f92dea3c7cb2c6303c36fdb90920affb3",
+      "kind": "license",
+      "verified": true
+    },
+    {
+      "path": "research/source-examples/hyak-bgm/hyak_synth.py",
+      "sha": "ac8c2045eb17250b60910143c0f4ec3db1c56c1f",
+      "kind": "dependency",
+      "verified": true
+    },
+    {
+      "path": "research/source-examples/hyak-bgm/build_track_ep1_fullver.py",
+      "sha": "08189ae1bcb7c2169401253b84ac900debaa398d",
+      "kind": "song_source",
+      "verified": true
+    },
+    {
+      "path": "research/source-examples/hyak-bgm/build_track_ep4_fullver.py",
+      "sha": "5860e87f5c1244f1814831c4437a31e98148c22f",
+      "kind": "song_source",
+      "verified": true
+    },
+    {
+      "path": "research/source-examples/hyak-bgm/build_track_ep5_fullver.py",
+      "sha": "2861a279249a3bb125eba06510a46f7d2362882c",
+      "kind": "song_source",
+      "verified": true
+    }
+  ],
+  "generator_upstream": {
+    "repository": "uncle-sheepsky/hyak-cc0-bgm",
+    "commit": "0ec68c92558fe2cb3007d74b932ca0947bde3cb1",
+    "license": "CC0-1.0",
+    "license_file": "research/source-examples/hyak-bgm/LICENSE.txt",
+    "license_sha": "6b10969f92dea3c7cb2c6303c36fdb90920affb3",
+    "dependencies": [
+      "Python",
+      "numpy",
+      "scipy"
+    ],
+    "tracks": [
+      {
+        "builder": "build_track_ep1_fullver.py",
+        "bpm_claimed_by_upstream": 180,
+        "output": "hyak_ep1_fullver.wav",
+        "audio_file_acquired": false,
+        "runtime_verified": false
+      },
+      {
+        "builder": "build_track_ep4_fullver.py",
+        "bpm_claimed_by_upstream": 200,
+        "output": "hyak_ep4_fullver.wav",
+        "audio_file_acquired": false,
+        "runtime_verified": false
+      },
+      {
+        "builder": "build_track_ep5_fullver.py",
+        "bpm_claimed_by_upstream": 210,
+        "output": "hyak_ep5_fullver.wav",
+        "audio_file_acquired": false,
+        "runtime_verified": false
+      }
+    ]
+  },
+  "test_evidence": {
+    "upstream_node_judgement": "tests/fixtures/stepfever-judgment-engine-node.json",
+    "independent_arithmetic": "evidence/01-E-functional-results.json",
+    "tested_upstream_original": true,
+    "runtime": "Node.js only; not browser"
+  }
 }
