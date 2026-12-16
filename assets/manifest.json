@@ -1,0 +1,47 @@
+{
+  "schema": "STEP-DRIVE-01-v1",
+  "roots": [
+    {
+      "path": "ROADMAP.md",
+      "sha": "9ed58df06c531c5ab382bed6e9f5977aca71c9bb"
+    },
+    {
+      "path": "GAME_REQUIREMENTS.md",
+      "sha": "c72bf6475fd8db5e23f8f386c0bb5fcab0822114"
+    }
+  ],
+  "source_examples": [
+    {
+      "path": "research/source-examples/three-vrm/VRMHumanoid.ts",
+      "sha": "8d6e4c1ac64442dee26f77494050c6487e84d3f1",
+      "chars": 9728,
+      "verified": true
+    },
+    {
+      "path": "research/source-examples/stepfever/judgment-engine.ts",
+      "sha": "99c2830eb34a2bf10b7f3613c155074f9e408846",
+      "chars": 2415,
+      "verified": true
+    },
+    {
+      "path": "research/source-examples/kimodo/foot_skate.py",
+      "sha": "2e1b77c862beacbdd72265e855b2f77b6e8cbec2",
+      "chars": 8869,
+      "verified": true
+    }
+  ],
+  "assets": [],
+  "required": {
+    "licensed_songs": 3,
+    "charts": 15,
+    "vrm_versions": [
+      "0.x",
+      "1.0"
+    ],
+    "motion": "full-body independently evaluated",
+    "ai_weights": "usable legal weights and runtime",
+    "ground_truth": "independent labeled contact and beat data"
+  },
+  "status": "INCOMPLETE",
+  "explanation": "Repository code examples are not actual VRM, audio, motion, AI models or validated runtime. No binary assets are asserted as acquired."
+}
