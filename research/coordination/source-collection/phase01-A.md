@@ -8,3 +8,15 @@
 - 適用候補：ゲームの曲位置・判定・BPMとキャラの全身ダンスを同じ音声基準に合わせるための参照。Web Audio連携・遅延補正・映像の実動作と公開条件は未検証。StepFeverの採用決定ではない。
 - 次の調査：AudioContextのpause/resumeとノーツ/全身モーションの共通時刻、ブラウザのautoplayとoutputLatency、入力経路別のずれを実機で比較できる検証技術。
 
+
+## 2026-12-16｜音声・入力・VRoid描画の共通時計とポーズ復帰（追加調査）
+- 正本照合: ROADMAP.md blob 9ed58df06c531c5ab382bed6e9f5977aca71c9bb、GAME_REQUIREMENTS.md blob c72bf6475fd8db5e23f8f386c0bb5fcab0822114。既存StepFever調査を保持し、別実装の時計・画面遷移・復帰を調査。
+- 原典: ctbot000/rhythm-game、固定commit 1a42d2e082cdf3890b4fca886484973db49df0e2（2026-09-11）。https://github.com/ctbot000/rhythm-game/tree/1a42d2e082cdf3890b4fca886484973db49df0e2 。取得方法: GitHub APIのcommits/HEADで固定版確認後、同版の4ファイル全文を取得。LICENSE blob 47b67fff5caaef0baa32a2a43c0f20ccf668ca36、MIT（著作権表示・許諾文保持で商用利用・改変・再配布可）。コードの許諾であり別素材の権利を保証しない。
+- js/game.js blob 890b4685473167603a89988f47be1124713ec719 https://github.com/ctbot000/rhythm-game/blob/1a42d2e082cdf3890b4fca886484973db49df0e2/js/game.js#L115-L203 ：songTimeAt / songTimeOfEvent / start / pause / resume。_frame (L370-385) は毎フレーム音声時計を読み、描画・判定に渡す。DOMイベント時刻をperformance時計から音声時計に変換。js/chart.jsへのES module依存。
+- js/audio.js blob 939c49ba5ab32e0d0215dfe1604611874217d870 https://github.com/ctbot000/rhythm-game/blob/1a42d2e082cdf3890b4fca886484973db49df0e2/js/audio.js#L45-L86 ：Web Audio初期化、音楽/SE別Gain、outputLatency優先・baseLatency代替、最大0.25秒に制限。L364-420のplayTimeline/_pump/stopTimelineは先読みスケジューラと発音停止。合成音楽用であり任意の実音源再生・VRM連動は未実証。
+- js/main.js blob 42754ec53caae77fa4bec78885291f04d0d33f3d https://github.com/ctbot000/rhythm-game/blob/1a42d2e082cdf3890b4fca886484973db49df0e2/js/main.js#L250-L355 ：20拍のうち最初4拍を除く校正、中央値相当（偶数時は上側中央値）、最低5入力、±200ms制限。画面遷移・選曲・設定・結果の参考。上限値はこの実装の値でありSTEP DRIVEの品質基準にしない。
+- 適用候補: 音声基準の曲位置を4レーン描画・VRoidの拍位相に共通供給し、入力イベントの時刻と描画時刻を区別。ポーズ時は音・ノーツ・モーションを一緒に停止し、再開時に同じ曲位置を参照する方式を比較する。原典は再開時に2拍巻き戻し、保持中ノーツをdoneにする仕様のため、要求に対する採否は未確定。原典の再開方法をそのまま採用しない。
+- 仕様照合: https://www.w3.org/TR/webaudio-1.1/ のgetOutputTimestampは出力側contextTimeとperformanceTimeを対応させる。出力時刻を利用する方式ではoutputLatencyを再度引かない。currentTimeとの差を出力遅延の真値にしない。未処理時の両値0やsuspend中の外挿に注意。 https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/outputLatency は2025年3月以降の最新ブラウザ対応を示すが旧版は要確認。
+- 独立実例・反証: https://web.dev/articles/audio-output-latency のWebCodecs/AudioWorkletとcanvas映像同期デモは音声出力遅延を視覚側に反映する例。 https://github.com/WebAudio/web-audio-api/issues/2461 には2026-04-02付のFirefoxのcontextTime更新間隔・performanceTime対応に関する利用者報告がある。 https://bugzilla.mozilla.org/show_bug.cgi?id=2085696 は取得時ASSIGNEDで出力遅延分のperformanceTime誤差を扱う。 https://github.com/takumayellow/syncadence-v2/blob/main/docs/research/03-web-audio-timing.md は日本語の別リズムゲーム設計資料で、Safariの時刻単位不具合やイベント時刻の扱いを記載。後者は設計資料であり動作実証として数えない。ブラウザ不具合は対象版で再現確認が必要。
+- 局所算術試験（原典式を手動転記したJavaScript、実ブラウザ/上流コード実行ではない）4/4一致: audioTime=12, audioStart=10, latency=.1, offset=20ms → 曲位置1.92秒; outputLatency=.4 → .25秒（原典の上限による150ms差、要注意）; outputLatencyなし/baseLatency=.02 → .02秒; performance時刻1000→1010msの入力変換 → 曲位置1.93秒。これらは合成入力の算術確認であり音声出力・判定品質の合格ではない。
+- 未確認: 実ブラウザでの音声出力・Bluetooth/USB機器切替、タイムスタンプ精度、フレーム落ち、ポーズ時のホールド/振付状態、実VRM・実曲との同期。次回候補: ブラウザ実装のWeb Platform Tests、WebKitの修正原典、音声出力時計とAnimationMixerの絶対時刻制御の比較。今回の保存は調査記録のみ。外部コードや素材の複製、ゲーム制作、ロードマップ変更はなし。
