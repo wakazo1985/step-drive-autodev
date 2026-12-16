@@ -193,3 +193,8 @@
   "verified_saved": true,
   "missing": "Independently execute tests and collect 3 playable licensed audio tracks, 15 charts and hold expected outputs."
 }\n
+
+## C parser fuzz test 2026-12-16
+- Upstream: https://github.com/religa/stepfever/blob/bfc323222aae35bbc9a35c7ec2ab7ccf3d0a9268/packages/core/tests/parser.fuzz.test.ts
+- Fixed commit: `bfc323222aae35bbc9a35c7ec2ab7ccf3d0a9268`; MIT LICENSE blob `ad2e4e0dd70d0134fa2692be492f7edc16a476d8`.
+- Actual source blob `af02819bbc68e2b8d2b0980a61a58f237d970279`, dst `research/source-examples/stepfever/parser.fuzz.test.ts`, 5115 chars. Source content and GitHub blob reread exact match. Static `describe` marker and file nonempty PASS. Upstream vitest execution 0; generated fuzz and invalid charts not tested; 3 songs×5 playable charts absent. This is a supplemental test source, not full chart acquisition.
