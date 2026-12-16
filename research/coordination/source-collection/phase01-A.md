@@ -116,3 +116,13 @@
 - https://github.com/chemag/metiq/blob/10b15cbf091b2aae756df95b577581df9cc07a9b/test/test_aruco_compat.py blob 9149f064489930950aaf70b8432c2219118d87f0 全文取得。unittestで列ベクトル[[2],[7],[0],[1]]、一次元[2,7,0,1]の双方に同じshape (4,)と値を期待し、未検出Noneも保持する3試験。実行は未実施。録画マーカーの誤検出や測定欠落をゲームの同期不良と誤認しないための検証候補。
 - 固定版LICENSEとrequirements.txtを再取得し前回blobと一致。BSD-3-Clause（通知・条件・免責保持、無断推薦禁止）、商用利用・改変・再配布可。Python、numpy、opencv-contrib-python-headless等が必要だが依存版未固定。Windows実行未確認。READMEの校正手順をWebで再確認し、測定系の偏りをaudio-offsetで補正することを確認。公開基準動画の個別権利・既知遅延データは未取得。代替は既取得の光センサー方式だが追加購入なし。
 - 新規公開ファイル全文取得2件、再取得2件、コミット取得1件、実行試験0件。独立資料・論文の新規取得なし。次回は既知遅延の上流テスト、基準動画の権利とWindows依存固定を探索。今回の変更は担当A台帳のみ。
+
+
+## 2026-12-16 22時｜既知遅延の生成用ソースと上流試験の欠陥
+- 正本2件・既存台帳全文取得。Metiq既取得固定版（2026-08-22）の新規5ファイルを全文取得。以下は同版のBSD-3-Clause条件（通知・免責保持、無断推薦禁止）で利用候補。生成素材の個別配布条件は未確定、動画転載なし。
+- https://github.com/chemag/metiq/blob/10b15cbf091b2aae756df95b577581df9cc07a9b/test/verify_generate.py blob a34f304658b4f340cb437226ef0c23ae8a0451ee: generate_test_file、add_delay、write_frame。12秒、1280x720、30fps原画、16kHz音声、3秒周期の合成信号。音声遅延をサンプルの挿入・削除で作り、黒画面・停止フレームを注入、FFmpegでMOVに合成。外部録画なしで既知条件を作る候補。numpy、OpenCV、graycode、scipy、FFmpeg、同リポジトリ内モジュール依存。非整数の出力FPS倍率はintで切り捨てるため任意FPS対応とはみなさない。
+- https://github.com/chemag/metiq/blob/10b15cbf091b2aae756df95b577581df9cc07a9b/test/tests.py blob 2b9708c9c889914d7234c2f5f6c7c6c0d2f3cd: E2ETests 12メソッド、既知遅延の期待値はvideo_delay-audio_delay。音声30ms遅れ=-0.03秒、30ms先行=+0.03秒、双方200ms遅れ=0秒、音声200ms/映像500ms=+0.3秒。重要な反証: test_6はsettings定義のみで生成・解析・検証を呼ばない。ほかのテストもverify_metiq_cliのFalse戻り値をassertしていないため、測定不一致でもunittest成功になり得る。test_5の説明100msと実入力200msも不一致。既存試験を無修正で合格証拠にしない。
+- https://github.com/chemag/metiq/blob/10b15cbf091b2aae756df95b577581df9cc07a9b/test/verify_config.py blob 37eaeee3a32c982d2e5bbbf6d0cd27dc5a1ce42a: PREC=0.01秒は測定器の上流試験許容差でありゲーム品質閾値ではない。
+- https://github.com/chemag/metiq/blob/10b15cbf091b2aae756df95b577581df9cc07a9b/Makefile blob 0ff44def391ef6c4b3a3e127af7b6e7ae85f90fa: venv-verifyでpip checkとcv2/metiq importを実行。bin/python、POSIX環境変数構文を使用するためWindowsネイティブでそのまま動作するとは判断しない。依存固定版未確定。
+- https://github.com/chemag/metiq/blob/10b15cbf091b2aae756df95b577581df9cc07a9b/src/media_generate.py blob 8693b0f65dde32e663f1f02075e366002ef80683: media_generateは映像とWAVを一時生成しFFmpegで映像コピー/AAC音声のMP4に多重化。既存動画を再配布せず基準信号を生成する代替経路。実生成・解析は未実施。
+- testディレクトリ取得はUNKNOWN: Action failed。Makefileのtestターゲットから実在するtest/tests.pyへ辿り取得成功。日英Web検索を実施したが今回の独立資料・論文の新規取得は0件。新規公開ソース全文5件、実行試験0件。次回は上流試験の実行環境・False検出の独立検証、生成素材の権利確認。変更対象は担当A台帳のみ。
