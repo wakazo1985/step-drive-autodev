@@ -79,3 +79,11 @@
 - track.test.js: 124 BPM 30秒で推定時刻6,9,12,15,18,21,24,27,30秒、96 BPMでchunk1000/8192の曲線一致、110→130 BPM各20秒で18秒地点110・末尾130、5秒120 BPMで推定1件。downmixは左右平均なので逆相入力の消失を別途試験する。原典実行0件、期待値の静的取得のみ。
 - 独立評価候補 https://github.com/mir-evaluation/mir_eval/blob/main/mir_eval/beat.py の公開本文でf_measure、cemgil、continuity、半倍テンポ/裏拍比較を確認。https://mir-eval.readthedocs.io/latest/api/beat.html の仕様と照合。既定の冒頭5秒除外はゲーム開始時の評価には不適切な可能性があり別集計する。固定版・ライセンス・依存の実取得は未実施、採用保留。研究 https://doi.org/10.1080/09298210701653252 (2008-05-31オンライン公開、140抜粋・40人の拍注釈) と https://arxiv.org/abs/2605.12287 (2026-05-12、倍半分・連続性・完全失敗の分析) の概要を確認。論文全文・データ権利未取得。日本語/英語3検索語、個別Issue/PR・独立利用者事例未確認。
 - 適用: BPMのみ一致しても譜面の拍位置が正しいとは限らないため、拍時刻列の評価を別にする。次は原典Nodeテスト実行、midi.js取得、独立拍注釈・3曲15譜面の実取得。ゲーム制作なし。
+
+
+## 2026-12-17｜mir_eval 0.8.2 固定版・外部期待値
+- 新規原典5件を固定タグ0.8.2から実取得。https://github.com/mir-evaluation/mir_eval/blob/0.8.2/mir_eval/beat.py blob 21211a07f9cf5d2c7f60a20f4774a3bab61c2435、同タグ mir_eval/util.py blob 15e812ea9ac677ac31ce30db1aa96e4a1ae39074、tests/test_beat.py blob 11afea70d12452d75fe1305cb2b1f8dcea6ea079、LICENSE.txt blob ae0c0b8eb2b3ac302264f925c4c58892c7759722、setup.cfg blob bc6f82bc77688fe9fed3de3b4dfef223d162208b。setup.pyも取得（blob 7f1a1763ca9cebc7bc16576d353d3284ee5d3c7d）。計6件。リリース https://github.com/mir-evaluation/mir_eval/releases の短縮commit 8db0b38、完全SHA・公開年未確認。
+- MIT原文（2014 Colin Raffel）確認、商用・改変・再配布可、著作権・許諾表示保持。setup.cfgはPython>=3.7、numpy>=1.15.4、scipy>=1.4.0、decorator、試験用pytest等。ブラウザ直接動作ではなく独立オフライン評価候補。LICENSEとpyproject.tomlは404、正しいLICENSE.txt/setup.cfgで解消。
+- 固定版f_measureは一対一のイベント対応をutil.match_eventsで求め、既定窓0.07秒。cemgil既定sigma 0.04秒。trim_beatsは5秒未満を除くためゲーム開始区間を別評価する。前節のmain版と区別。外部期待値 tests/test_beat.py: 0..9秒をtrimすると5..9秒、同一拍列は全6指標1、空列は警告と0、逆順/2次元/過大時刻はValueError、continuity([6,6],[6,7])とcontinuity([6,6],[6.5,7])は0。製品判定窓ではない。
+- 局所JSで原典trim期待値のみ照合: [5,6,7,8,9]、期待[5,6,7,8,9]と一致1/1。Python原典実行ではない。tests/data/beatディレクトリ取得はUNKNOWN Action failed、data/beatは404。個別fixture未取得。
+- 外部検索3語、リリース・仕様・原典照合。独立論文本文、日本語資料、個別Issue/PR・利用者事例は今回未取得。次はfixtureの個別パス取得、Python実行、独立拍注釈と3曲15譜面。採用確定なし、ゲーム制作なし。
