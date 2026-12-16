@@ -144,3 +144,11 @@
 - https://github.com/amazon-science/avgen-eval-toolkit/blob/main/Human_Annotations/audioset_filenames.csv blob 150b89ee1d2d83e037a8936e08154e4051594f51 全文取得。動画ID一覧であり動画や人間評価値そのものではない。元AudioSet動画の個別権利未確認、転載なし。
 - 論文 https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/10198_ECCV_2024_paper.php と https://www.amazon.science/code-and-datasets/audio-visual-synchrony-evaluation （2024-07-29更新）を照合。200原動画、18,200改変動画、6万超の比較評価は原典報告値。人間評価との相関は集合0.79、個別0.54でありゲーム合格閾値ではない。独立研究 https://www.robots.ox.ac.uk/~vgg/publications/2021/Chen21b/chen21b.pdf は一般音源の同期評価、https://arxiv.org/abs/2610.16338 （2026-10-12）は人間評価と既存指標の不一致を報告。後者は概要のみ、データ・権利未確認。日英検索実施、独立日本語資料・利用者事例未取得。
 - 新規公開ファイル全文7件、固定commit取得1件、実行試験0件。PEAVS生成CLIは構文欠陥により採用保留、既取得Metiqを代替候補として維持。次回は人間評価CSVの実体・個別権利、修正版の有無、合成データの実行条件を探索。ゲーム本体変更なし。
+
+
+## 2026-12-17 02時｜FFmpegによる既知音声遅延の独立生成
+- 正本2件・既存台帳取得。既存全文にFFmpeg/FFmpeg、adelayの記録がないことを照合。PEAVSの生成CLIの構文欠陥に依存しない代替として、外部動画不要の合成音声を検証。
+- 固定タグ n6.1.1 の原典3ファイル全文取得: https://github.com/FFmpeg/FFmpeg/blob/n6.1.1/libavfilter/af_adelay.c blob 87a86170a87b9bc1420a8d774acfe51d85ae8c3d（ChanDelay、adelay_options、チャンネル別バッファ処理、libavutil/libavfilter依存）、https://github.com/FFmpeg/FFmpeg/blob/n6.1.1/COPYING.LGPLv2.1 blob 58af0d3787aec7d6f8d833535d64879156e7ec23、https://github.com/FFmpeg/FFmpeg/blob/n6.1.1/LICENSE.md blob 613070e1b631a919a74c862f2a75a0f249a631ff。原典はLGPL2.1以降、商用利用可能、再配布時はソース提供等の条件、GPL有効化や外部ライブラリによる条件変更、nonfree構成は再配布不可。今回は外部CLI利用のみ、バイナリ同梱なし。タグのcommit日時未取得。
+- 公式 https://www.ffmpeg.org/ffmpeg-filters.html のadelay仕様と独立日本語実例 https://nico-lab.net/adelay_with_ffmpeg/ （2025-09-15更新）、https://neko-note.org/ffmpeg-av-sync/ （2026-11-28、白フラッシュと音声による測定例）、https://www.ffmpeg-cookbook.com/ja/articles/fix-audio-drift/ （2026-10-14更新、固定遅延とドリフトの区別）を照合。固定遅延はドリフト検証の代替にならない。ストリーム開始PTSだけでは実際の信号差を保証しない。
+- 実行環境 Linux FFmpeg 7.1.5-0+deb13u1（取得原典タグとは異なる）。実コマンド ffmpeg -v error -f lavfi -i aevalsrc=1:s=48000:d=0.1 -af adelay=D:all=1 -f s16le - をPython subprocessで実行、PCM先頭非ゼロサンプルを独立に検出。D=0,30,200ms、期待位置0,1440,9600、実測0,1440,9600、総サンプル4800,6240,14400。3/3一致。無音挿入による長さ変化も確認。外部音源・動画・追加課金なし。音声単体の局所試験であり音画同期・実VRM・Windows・固定タグ実行の証拠ではない。
+- 新規公開ファイル3件、実行3条件、実動画/VRM試験0件。PEAVS人間評価CSV・個別権利・修正版、独立論文追加取得は未実施。次回は白フラッシュと音声マーカーの同時生成・復号後の時刻照合、評価CSV実体を探索。担当A台帳のみ変更。
