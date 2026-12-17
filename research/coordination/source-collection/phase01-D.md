@@ -174,3 +174,12 @@
 - {"path":"research/coordination/source-collection/phase01-D/sources/osu-mania/osu.Game.Rulesets.Mania.Tests/TestSceneHoldNoteInput.cs","source":"https://github.com/ppy/osu/blob/599445bf1526c71d69cc17f214eac9d1536f9942/osu.Game.Rulesets.Mania.Tests/TestSceneHoldNoteInput.cs","sha":"d0b5174748c14ef8c19e665a76d2b57393ab87e8","chars":21449,"commit":"7e3b8f88b0f196813982a9192a4b7886482f7d0c","match":true}
 - {"path":"research/coordination/source-collection/phase01-D/sources/osu-mania/osu.Game.Rulesets.Mania.Tests/ManiaScoreProcessorTest.cs","source":"https://github.com/ppy/osu/blob/599445bf1526c71d69cc17f214eac9d1536f9942/osu.Game.Rulesets.Mania.Tests/ManiaScoreProcessorTest.cs","sha":"1516aaf058582509906022135c75e9b0807bf46f","chars":1787,"commit":"2caa618005f163ac665357a483923242489fb221","match":true}
 - MIT、既存固定版LICENCE同梱。C#/.NET 10、NUnit、osu framework、LegacyReplayPlaybackTestScene/RateAdjustedBeatmapTestScene等の依存全体未取得。静的読込のみ、実行0。境界試験は旧Score V1/V2の差を明示、遅いMEHの旧挙動はコメントアウトされ再現対象外。ホールドは無入力、正常、早押し、途中解除、再押下、近接ノート、コンボを含む。ランク試験は精度を入力として与えるため精度計算の独立正解ではない。STEP DRIVEの採点閾値として未採用。次は入力・期待値の機械可読化と依存取得、上流実行、独立支持脚/滑走意図、音声上流15試験。ゲーム本体変更なし。
+
+
+## 2026-12-18｜追加不足項目の手動収集
+- Three.js r180 同梱 stats.module.js REVISION=16 と上流stats.js MIT許諾原文。https://github.com/mrdoob/stats.js を照合。begin/endで計測区間ms、1000ms以上経過時のframes*1000/経過ms、memoryが存在する場合のみヒープ表示。模擬時計・DOMで3ケース過程を実行した。描画実測のFPS、GPU時間、音声/入力遅延、Web実機性能、メモリAPIの実利用、独立接地/滑走意図は未検証。上流ライセンスとThree.jsの両方を保持。
+- 原典実ファイルと許諾/依存の新規保存3件、main再取得一致を確認。
+  - `research/coordination/source-collection/phase01-D/sources/three-r180-stats/LICENSE` blob cf781430404b0ae0ba7d8dea3457a3515dd7c9b9、原典 https://github.com/mrdoob/three.js/blob/r180/LICENSE
+  - `research/coordination/source-collection/phase01-D/sources/three-r180-stats/examples/jsm/libs/stats.module.js` blob 0d372ba2603efa8f8b61d7c69ab8bb7ef7093a7b、原典 https://github.com/mrdoob/three.js/blob/r180/examples/jsm/libs/stats.module.js
+  - `research/coordination/source-collection/phase01-D/sources/three-r180-stats/stats.js-LICENSE` blob d3f2e9b7b9f15ce2ac38dc66a431023ee9371238、原典 https://github.com/mrdoob/stats.js/blob/master/LICENSE
+- 局所試験 3/3。証拠 `research/coordination/source-collection/phase01-D/evidence/20261218-extra-source-manual.json` blob 507229719b4f79d82b90c037e8cd0687b5080a18、commit cca67e0757dbd895949bda9a72b4ac3bb12edb10、再取得一致 true。ゲーム本体・正本変更なし。工程01未完了。
