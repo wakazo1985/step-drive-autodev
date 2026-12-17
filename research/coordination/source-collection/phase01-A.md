@@ -247,3 +247,12 @@
 
 ## 2026-12-18 00時台｜状態遷移依存補完・局所試験
 固定タグ 3.1.0、MIT既存LICENSE保持。原典 https://github.com/jakesgordon/javascript-state-machine/tree/3.1.0 、保存先 research/coordination/source-collection/phase01-A/sources/javascript-state-machine-3.1.0/、原典同名パス。新規取得: [{"path":"src/util/camelize.js","sha":"b2645fd6a159c1377757333edd023688ed6b9681","bytes":974},{"path":"src/util/exception.js","sha":"cf62304863fa6db1acb844f17958eb39d22c40ef","bytes":224},{"path":"src/util/mixin.js","sha":"330664b0acb6663d5500029ee8fcaf2f078c809a","bytes":279},{"path":"src/plugin/history.js","sha":"46799c0a7ee6d26100ccfeec438e905aedf7b17d","bytes":2212},{"path":"src/plugin/visualize.js","sha":"0bee32b7fee85119618c0ba09e4efb27d4ed57b0","bytes":4902},{"path":"package-lock.json","sha":"b860621903eb80af925ffabc2f2ba681b779e5e8","bytes":207823}]。前回の4件 src/app.js, config.js, jsm.js, plugin.js はmain treeで存在確認。package-lockは開発依存固定用、インストール未実施。局所試験7/7、既存配布bundleをV8で直接実行、上流AVA全体・ブラウザ未実行。証拠 research/coordination/source-collection/phase01-A/evidence/20261218-fsm-local.json。比較 https://www.npmjs.com/package/javascript-state-machine と https://github.com/jakesgordon/javascript-state-machine/blob/master/docs/lifecycle-events.md 、https://blog.gitcode.com/368684d4ef01167b81bff06cbd69c314.html 。4レーン/VRM同時表示、音声/入力/振付連携、全担当要求対応表は残件。ゲーム本体変更なし。
+
+
+## 2026-12-18｜追加不足項目の手動収集
+- Tween.js v25.0.0 MIT。演出用イージング候補（ノーツ進行の音声時計は線形の時間軸とし、演出用曲線と区別）。Linear.None、Quadratic.In/Out、Cubic.InOut、Bounce.Out、Back.Out、generatePow の境界と実値を検査。BackのオーバーシュートはUI用途に限定する。v25ではTween.updateのみで自動開始しない変更がある（https://github.com/tweenjs/tween.js/releases）。Easing.tsの局所試験のみ、Tween本体や画面描画は未試験。残件：タイトル・選曲・背景ステージ・ノーツ表示実例、Aの4レーン/VRM連携。
+- 原典実ファイルと許諾/依存の新規保存3件、main再取得一致を確認。
+  - `research/coordination/source-collection/phase01-A/sources/tweenjs-25.0.0/LICENSE` blob 0de4f0b667617bcd4a7619c1a0c6b29a8d229442、原典 https://github.com/tweenjs/tween.js/blob/v25.0.0/LICENSE
+  - `research/coordination/source-collection/phase01-A/sources/tweenjs-25.0.0/src/Easing.ts` blob e9ed93bc12d3d66a9e4e0bf59dfda00507aab840、原典 https://github.com/tweenjs/tween.js/blob/v25.0.0/src/Easing.ts
+  - `research/coordination/source-collection/phase01-A/sources/tweenjs-25.0.0/package.json` blob f5d7db1b24b1898b6131a9aefd45f4bdbc06c7e0、原典 https://github.com/tweenjs/tween.js/blob/v25.0.0/package.json
+- 局所試験 7/7。証拠 `research/coordination/source-collection/phase01-A/evidence/20261218-extra-source-manual.json` blob db7456c5a94edd82a651ee65b8fb1b5b37ca6731、commit 4b396bfdeb739b3470839f249f332606a7e97181、再取得一致 true。ゲーム本体・正本変更なし。工程01未完了。
