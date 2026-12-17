@@ -1,0 +1,365 @@
+{
+  "source": "https://github.com/ppy/osu/blob/599445bf1526c71d69cc17f214eac9d1536f9942/osu.Game.Rulesets.Mania.Tests/TestSceneHoldNoteInput.cs",
+  "sourceBlob": "d0b5174748c14ef8c19e665a76d2b57393ab87e8",
+  "license": "MIT; ppy Pty Ltd; see ../sources/osu-mania/LICENCE",
+  "scope": "Upstream reference only, not STEP DRIVE scoring specification. Frames are full key states, not edge events. Missing assertions are not inferred.",
+  "beatmap": {
+    "holdStartMs": 1500,
+    "holdEndMs": 4000,
+    "column": 0,
+    "sliderTickRate": 4,
+    "scrollSpeed": 0.1
+  },
+  "cases": [
+    {
+      "name": "TestNoInput",
+      "frames": [
+        {
+          "timeMs": 250,
+          "pressed": []
+        },
+        {
+          "timeMs": 5250,
+          "pressed": []
+        }
+      ],
+      "expected": {
+        "head": "Miss",
+        "tail": "Miss",
+        "note": "IgnoreMiss"
+      },
+      "combo": []
+    },
+    {
+      "name": "TestCorrectInput",
+      "frames": [
+        {
+          "timeMs": 1500,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 4000,
+          "pressed": []
+        }
+      ],
+      "expected": {
+        "head": "Perfect",
+        "tail": "Perfect",
+        "note": "IgnoreHit"
+      },
+      "combo": []
+    },
+    {
+      "name": "TestLateRelease",
+      "frames": [
+        {
+          "timeMs": 1500,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 5250,
+          "pressed": []
+        }
+      ],
+      "expected": {
+        "head": "Perfect",
+        "tail": "Miss",
+        "note": "IgnoreMiss"
+      },
+      "combo": []
+    },
+    {
+      "name": "TestPressTooEarlyAndReleaseAfterTail",
+      "frames": [
+        {
+          "timeMs": 250,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 5250,
+          "pressed": [
+            "Key1"
+          ]
+        }
+      ],
+      "expected": {
+        "head": "Miss",
+        "tail": "Miss"
+      },
+      "combo": []
+    },
+    {
+      "name": "TestPressTooEarlyAndReleaseAtTail",
+      "frames": [
+        {
+          "timeMs": 250,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 4000,
+          "pressed": []
+        }
+      ],
+      "expected": {
+        "head": "Miss",
+        "tail": "Miss"
+      },
+      "combo": []
+    },
+    {
+      "name": "TestPressTooEarlyThenPressAtStartAndReleaseAfterTail",
+      "frames": [
+        {
+          "timeMs": 250,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 260,
+          "pressed": []
+        },
+        {
+          "timeMs": 1500,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 5250,
+          "pressed": []
+        }
+      ],
+      "expected": {
+        "head": "Perfect",
+        "tail": "Miss"
+      },
+      "combo": []
+    },
+    {
+      "name": "TestPressTooEarlyThenPressAtStartAndReleaseAtTail",
+      "frames": [
+        {
+          "timeMs": 250,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 260,
+          "pressed": []
+        },
+        {
+          "timeMs": 1500,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 4000,
+          "pressed": []
+        }
+      ],
+      "expected": {
+        "head": "Perfect",
+        "tail": "Perfect"
+      },
+      "combo": []
+    },
+    {
+      "name": "TestPressAtStartAndBreak",
+      "frames": [
+        {
+          "timeMs": 1500,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 1510,
+          "pressed": []
+        },
+        {
+          "timeMs": 5250,
+          "pressed": []
+        }
+      ],
+      "expected": {
+        "head": "Perfect",
+        "tail": "Miss"
+      },
+      "combo": []
+    },
+    {
+      "name": "TestPressAtStartThenReleaseAndImmediatelyRepress",
+      "frames": [
+        {
+          "timeMs": 1500,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 1501,
+          "pressed": []
+        },
+        {
+          "timeMs": 1502,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 4000,
+          "pressed": []
+        }
+      ],
+      "expected": {
+        "head": "Perfect",
+        "tail": "Meh"
+      },
+      "combo": [
+        {
+          "judgementIndex": 0,
+          "combo": 1
+        },
+        {
+          "judgementIndex": 1,
+          "combo": 0
+        },
+        {
+          "judgementIndex": 3,
+          "combo": 1
+        }
+      ]
+    },
+    {
+      "name": "TestPressAtStartThenBreakThenRepressAndReleaseAfterTail",
+      "frames": [
+        {
+          "timeMs": 1500,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 1510,
+          "pressed": []
+        },
+        {
+          "timeMs": 2500,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 5250,
+          "pressed": []
+        }
+      ],
+      "expected": {
+        "head": "Perfect",
+        "tail": "Miss"
+      },
+      "combo": []
+    },
+    {
+      "name": "TestPressAtStartThenBreakThenRepressAndReleaseAtTail",
+      "frames": [
+        {
+          "timeMs": 1500,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 1510,
+          "pressed": []
+        },
+        {
+          "timeMs": 2500,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 4000,
+          "pressed": []
+        }
+      ],
+      "expected": {
+        "head": "Perfect",
+        "tail": "Meh"
+      },
+      "combo": []
+    },
+    {
+      "name": "TestPressDuringNoteAndReleaseAfterTail",
+      "frames": [
+        {
+          "timeMs": 2500,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 5250,
+          "pressed": []
+        }
+      ],
+      "expected": {
+        "head": "Miss",
+        "tail": "Miss"
+      },
+      "combo": []
+    },
+    {
+      "name": "TestPressDuringNoteAndReleaseAtTail",
+      "frames": [
+        {
+          "timeMs": 2500,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 4000,
+          "pressed": []
+        }
+      ],
+      "expected": {
+        "head": "Miss",
+        "tail": "Meh"
+      },
+      "combo": []
+    },
+    {
+      "name": "TestPressAndReleaseAtTail",
+      "frames": [
+        {
+          "timeMs": 4000,
+          "pressed": [
+            "Key1"
+          ]
+        },
+        {
+          "timeMs": 4010,
+          "pressed": []
+        }
+      ],
+      "expected": {
+        "head": "Miss",
+        "tail": "Meh"
+      },
+      "combo": []
+    }
+  ]
+}
