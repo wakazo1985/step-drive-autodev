@@ -219,3 +219,14 @@
 - src/plugins/howler.spatial.js — https://github.com/goldfire/howler.js/blob/v2.2.4/src/plugins/howler.spatial.js ; 6ae0fdcd8fcc4031d7d49e805540888da05a72e4 ; 25279文字 ; commit c0174327b6d13e4b7db6636c415026d00c1eeecc。core依存、空間音声候補。容量は文字数でバイト未測定。
 - 日本語独立例 https://blog.katsubemakito.net/html5/audio-howlerjs1 はpause/play/stopとloaderror/playerror/endイベントを説明。https://salivity.github.io/howler.js/article/how-to-pause-and-resume-all-audio-in-howler-js は再生中の音源だけを復帰する方式とWeb Audio context停止方式を比較、HTML5 fallbackには後者が効かない。内部配列への依存は採用保留。公式 https://github.com/goldfire/howler.js/releases とREADMEを照合。ルール候補: ポーズ直前の再生IDを保持し、既に停止していたSEを再開しない。音声再生イベントと実出力は区別。実行試験0、実ブラウザ未検証、上流テスト未取得。
 - 正本2件とABCD台帳4件取得。Bはmeshoptimizer v0.22の実ファイル4件と証拠を記録、上流参照版14件中12成功2失敗。Dはaudio-latency-test上流テストを保存した記録あり、実行未実施。Cは4K生成器の許諾原文未取得、音源実体0との記録。B/C/Dの全実ファイル再照合は未実施。Aの4レーン描画・画面遷移・VRoid同時表示の実物収集は残件。ゲーム本体・正本・他担当変更なし。採用・工程合格判定なし。
+
+
+## 2026-12-17 15時｜Howler上流の停止・復帰試験コード取得
+- 固定版 v2.2.4 (2023-09-19, release 003b917)、既存MIT LICENSE.md と原典のblob一致確認。商用・再配布は許諾表示保持。保存先 `research/coordination/source-collection/phase01-A/sources/howler-2.2.4/`。今回の実ファイル記録（文字数、バイト未測定）:
+- {"p":"tests/core.webaudio.html","sha":"7c16bae63424d3bb8e9cf0c42d8536ae118b5ae1","chars":415,"match":true,"commit":"170944ef294b9e9341f01c5a9edf3e98484dce96","steps":0} 原典 https://github.com/goldfire/howler.js/blob/v2.2.4/tests/core.webaudio.html
+- {"p":"tests/core.html5audio.html","sha":"ecf3ae6737c98a1e1d8b60d6a5105117df1f7b3b","chars":445,"match":true,"commit":"0cab2e736f9328d8a30b6df7a9692b5dec8285b5","steps":0} 原典 https://github.com/goldfire/howler.js/blob/v2.2.4/tests/core.html5audio.html
+- {"p":"tests/js/core.webaudio.js","sha":"f669031015d1adc4566ed8dd9a4dc5744ecb5f44","chars":5028,"match":true,"commit":"27768bca553687bca6f934e941cddf2f61b76235","steps":27} 原典 https://github.com/goldfire/howler.js/blob/v2.2.4/tests/js/core.webaudio.js
+- {"p":"tests/js/core.html5audio.js","sha":"cd546ef7d358a57503b7171b0f085540132143ce","chars":4909,"match":true,"commit":"3cffb0f37502f0c51a8cdb0b0d6373059269a715","steps":27} 原典 https://github.com/goldfire/howler.js/blob/v2.2.4/tests/js/core.html5audio.js
+- Web Audio/HTML5 Audioの上流手動試験は同じ音源IDをplay→pause→play→stopと操作し、ラベルと待機時間を使う。自動アサーションや物理出力の独立正解ではない。Web Audio側はplayイベントを待つがHTML5側は呼出直後に表示を更新する。音源sound1/2のwebm/mp3は個別権利未確認につき未保存。CSSには埋込画像があり権利未確認のため未保存。試験実行0、ブラウザ・音源・CSS依存未充足。候補パス4件は404、実際のHTML参照から正しいJSパスを取得。
+- 比較: https://mclab.uunyan.com/lab/html/audio004.htm (2019頃、日本語利用者の自動再生差報告)、https://github.com/goldfire/howler.js/issues/1278 (2020-02-09、ネットワーク障害後HTML5 fallback報告)、https://bgm.cotorano.com/blog/howler-js-onloaderror-unlock-first-load/ (2026年公開と検索表示、初回再生失敗と復帰状態の区別)。https://github.com/goldfire/howler.js/releases と公式READMEも照合。利用者報告は今回再現なし、独立論文未取得。検索3語。
+- 正本2件とABCD台帳4件取得。CはPULSEGRIDのHTML/CSSを既に保存したためAで重複複製しない。DはNode取得経路障害を記録。全担当実ファイル一覧の独立照合は未実施。次はCの既存UIコードの要求対応付け、4レーンとVRMの同時表示・状態遷移の別実装、権利明確な試験音源と局所実行。ゲーム本体・正本・他担当変更なし。
