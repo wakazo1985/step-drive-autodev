@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-17",
+  "source": "5ddfed1b151a66566f9d7812c6bab2da33ce7e90",
+  "environment": "JavaScript V8 isolate; original chart.js text with export keywords removed for Function wrapper; no DOM or audio",
+  "networkError": "curl: (6) Could not resolve host: raw.githubusercontent.com; existing GitHub copy fetched instead",
+  "fixture": {
+    "song": {
+      "id": "fixture",
+      "bpm": 120
+    },
+    "rendered": {
+      "secPerBeat": 0.5,
+      "duration": 4,
+      "events": [
+        {
+          "t": 1,
+          "part": "lead",
+          "midi": 60,
+          "beats": 0
+        },
+        {
+          "t": 1,
+          "part": "kick",
+          "beats": 0
+        },
+        {
+          "t": 2,
+          "part": "lead",
+          "midi": 72,
+          "beats": 0
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "fn": "judgeFor",
+      "input": 0,
+      "expected": "PERFECT",
+      "actual": "PERFECT",
+      "pass": true
+    },
+    {
+      "fn": "judgeFor",
+      "input": 0.045,
+      "expected": "PERFECT",
+      "actual": "PERFECT",
+      "pass": true
+    },
+    {
+      "fn": "judgeFor",
+      "input": -0.045,
+      "expected": "PERFECT",
+      "actual": "PERFECT",
+      "pass": true
+    },
+    {
+      "fn": "judgeFor",
+      "input": 0.045001,
+      "expected": "GREAT",
+      "actual": "GREAT",
+      "pass": true
+    },
+    {
+      "fn": "judgeFor",
+      "input": -0.045001,
+      "expected": "GREAT",
+      "actual": "GREAT",
+      "pass": true
+    },
+    {
+      "fn": "judgeFor",
+      "input": 0.09,
+      "expected": "GREAT",
+      "actual": "GREAT",
+      "pass": true
+    },
+    {
+      "fn": "judgeFor",
+      "input": -0.09,
+      "expected": "GREAT",
+      "actual": "GREAT",
+      "pass": true
+    },
+    {
+      "fn": "judgeFor",
+      "input": 0.090001,
+      "expected": "GOOD",
+      "actual": "GOOD",
+      "pass": true
+    },
+    {
+      "fn": "judgeFor",
+      "input": -0.090001,
+      "expected": "GOOD",
+      "actual": "GOOD",
+      "pass": true
+    },
+    {
+      "fn": "judgeFor",
+      "input": 0.14,
+      "expected": "GOOD",
+      "actual": "GOOD",
+      "pass": true
+    },
+    {
+      "fn": "judgeFor",
+      "input": -0.14,
+      "expected": "GOOD",
+      "actual": "GOOD",
+      "pass": true
+    },
+    {
+      "fn": "judgeFor",
+      "input": 0.140001,
+      "expected": "MISS",
+      "actual": "MISS",
+      "pass": true
+    },
+    {
+      "fn": "judgeFor",
+      "input": -0.140001,
+      "expected": "MISS",
+      "actual": "MISS",
+      "pass": true
+    },
+    {
+      "fn": "judgeFor",
+      "input": 0.19,
+      "expected": "MISS",
+      "actual": "MISS",
+      "pass": true
+    },
+    {
+      "fn": "judgeFor",
+      "input": -0.19,
+      "expected": "MISS",
+      "actual": "MISS",
+      "pass": true
+    },
+    {
+      "fn": "comboMultiplier",
+      "input": 0,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "fn": "comboMultiplier",
+      "input": 100,
+      "expected": 1.5,
+      "actual": 1.5,
+      "pass": true
+    },
+    {
+      "fn": "comboMultiplier",
+      "input": 200,
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "fn": "comboMultiplier",
+      "input": 201,
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "fn": "noteValue",
+      "input": [
+        "PERFECT",
+        0
+      ],
+      "expected": 300,
+      "actual": 300,
+      "pass": true
+    },
+    {
+      "fn": "noteValue",
+      "input": [
+        "GREAT",
+        100
+      ],
+      "expected": 300,
+      "actual": 300,
+      "pass": true
+    },
+    {
+      "fn": "noteValue",
+      "input": [
+        "GOOD",
+        200
+      ],
+      "expected": 200,
+      "actual": 200,
+      "pass": true
+    },
+    {
+      "fn": "noteValue",
+      "input": [
+        "MISS",
+        200
+      ],
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "fn": "gradeFor",
+      "input": 100,
+      "expected": "SSS",
+      "actual": "SSS",
+      "pass": true
+    },
+    {
+      "fn": "gradeFor",
+      "input": 99.99,
+      "expected": "SS",
+      "actual": "SS",
+      "pass": true
+    },
+    {
+      "fn": "gradeFor",
+      "input": 98,
+      "expected": "SS",
+      "actual": "SS",
+      "pass": true
+    },
+    {
+      "fn": "gradeFor",
+      "input": 97.99,
+      "expected": "S",
+      "actual": "S",
+      "pass": true
+    },
+    {
+      "fn": "gradeFor",
+      "input": 95,
+      "expected": "S",
+      "actual": "S",
+      "pass": true
+    },
+    {
+      "fn": "gradeFor",
+      "input": 90,
+      "expected": "A",
+      "actual": "A",
+      "pass": true
+    },
+    {
+      "fn": "gradeFor",
+      "input": 80,
+      "expected": "B",
+      "actual": "B",
+      "pass": true
+    },
+    {
+      "fn": "gradeFor",
+      "input": 70,
+      "expected": "C",
+      "actual": "C",
+      "pass": true
+    },
+    {
+      "fn": "gradeFor",
+      "input": 50,
+      "expected": "D",
+      "actual": "D",
+      "pass": true
+    },
+    {
+      "fn": "gradeFor",
+      "input": 49.99,
+      "expected": "F",
+      "actual": "F",
+      "pass": true
+    },
+    {
+      "fn": "buildChart count",
+      "input": "easy",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "fn": "buildChart count",
+      "input": "normal",
+      "expected": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "fn": "buildChart count",
+      "input": "hard",
+      "expected": 3,
+      "actual": 3,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "total": 36,
+    "pass": 36,
+    "fail": 0
+  }
+}
