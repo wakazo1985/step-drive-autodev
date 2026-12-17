@@ -183,3 +183,8 @@
   - `research/coordination/source-collection/phase01-D/sources/three-r180-stats/examples/jsm/libs/stats.module.js` blob 0d372ba2603efa8f8b61d7c69ab8bb7ef7093a7b、原典 https://github.com/mrdoob/three.js/blob/r180/examples/jsm/libs/stats.module.js
   - `research/coordination/source-collection/phase01-D/sources/three-r180-stats/stats.js-LICENSE` blob d3f2e9b7b9f15ce2ac38dc66a431023ee9371238、原典 https://github.com/mrdoob/stats.js/blob/master/LICENSE
 - 局所試験 3/3。証拠 `research/coordination/source-collection/phase01-D/evidence/20261218-extra-source-manual.json` blob 507229719b4f79d82b90c037e8cd0687b5080a18、commit cca67e0757dbd895949bda9a72b4ac3bb12edb10、再取得一致 true。ゲーム本体・正本変更なし。工程01未完了。
+
+
+## 2026-12-18｜ホールド独立fixture 14ケース
+- `research/coordination/source-collection/phase01-D/fixtures/osu-mania-hold-input-14.json` / blob 9a79d49e23923b5de64391499d35504fc1eac6eb / commit 6d5314556208ebd3e4323fd802a643ca1861e216 / 6858文字 / main再取得一致 true。原典 https://github.com/ppy/osu/blob/599445bf1526c71d69cc17f214eac9d1536f9942/osu.Game.Rulesets.Mania.Tests/TestSceneHoldNoteInput.cs blob d0b5174748c14ef8c19e665a76d2b57393ab87e8、MIT ppy Pty Ltd、既存LICENCE参照。既存コードから定数・フレームの全キー状態・head/tail/note判定・明示コンボを機械抽出。14ケースの時刻順序とhead/tail存在をJSで検査、14/14。上流ゲーム実行0、得点・精度・4レーン同時押しの真値ではない。JSON利用は標準パーサ、上流再現は.NET 10/NUnit/osu framework等未確保。未記載期待値は補完しない。
+- 独立支持脚優先調査: https://csr.bu.edu/groundlink/ は左右別GRF/CoPと骨格同期を提供（SIGGRAPH Asia 2023）、https://addbiomechanics.org/download_data.html はCC BY 4.0の実測接触力、https://doi.org/10.1299/jsmeshd.2020.C-2-1 は意図的滑走を含む摩擦モデル。今回Web確認のみ、個別実データ・GroundLink権利・滑走意図正解未取得。次は小規模実測データ取得と左右対応確認。性能・公開追加項目も未完。ゲーム本体・閾値変更なし。
