@@ -256,3 +256,12 @@
   - `research/coordination/source-collection/phase01-A/sources/tweenjs-25.0.0/src/Easing.ts` blob e9ed93bc12d3d66a9e4e0bf59dfda00507aab840、原典 https://github.com/tweenjs/tween.js/blob/v25.0.0/src/Easing.ts
   - `research/coordination/source-collection/phase01-A/sources/tweenjs-25.0.0/package.json` blob f5d7db1b24b1898b6131a9aefd45f4bdbc06c7e0、原典 https://github.com/tweenjs/tween.js/blob/v25.0.0/package.json
 - 局所試験 7/7。証拠 `research/coordination/source-collection/phase01-A/evidence/20261218-extra-source-manual.json` blob db7456c5a94edd82a651ee65b8fb1b5b37ca6731、commit 4b396bfdeb739b3470839f249f332606a7e97181、再取得一致 true。ゲーム本体・正本変更なし。工程01未完了。
+
+
+## 2026-12-18｜全画面切替の実ソース
+固定タグ v6.0.2、MIT許諾原文同梱、ESM、実行時外部npm依存なし。開発試験xo/tsdは未取得。原典・main照合:
+- {"path":"research/coordination/source-collection/phase01-A/sources/screenfull-6.0.2/license","origin":"https://github.com/sindresorhus/screenfull/blob/v6.0.2/license","sha":"fa7ceba3eb4a9657a9db7f3ffca4e4e97a9019de","bytes":1117,"commit":"a698c6ff74fad14c0e5ca8b2c55e948ace47cbe1","match":true}
+- {"path":"research/coordination/source-collection/phase01-A/sources/screenfull-6.0.2/package.json","origin":"https://github.com/sindresorhus/screenfull/blob/v6.0.2/package.json","sha":"b0205a0481535631a012cc1e4af6679824f794ce","bytes":772,"commit":"ad51e61f02663ab2b4f87eee661ccf38bc7c12a9","match":true}
+- {"path":"research/coordination/source-collection/phase01-A/sources/screenfull-6.0.2/index.js","origin":"https://github.com/sindresorhus/screenfull/blob/v6.0.2/index.js","sha":"d4f47df2983639dbcfca66c137e89da76fd39cf7","bytes":3515,"commit":"739712826fe2accbdcf5fd3cd61d06367c1315d7","match":true}
+- {"path":"research/coordination/source-collection/phase01-A/sources/screenfull-6.0.2/index.d.ts","origin":"https://github.com/sindresorhus/screenfull/blob/v6.0.2/index.d.ts","sha":"413270db0649da08b3353af64bb5be68cfd6e443","bytes":4706,"commit":"9499ba1ef8b323714baa1a73a16672e7523297ca","match":true}
+- 比較: https://developer.mozilla.org/ja/docs/Web/API/Fullscreen_API 、https://caniuse.com/fullscreen%2C 、https://forums.gamesalad.com/discussion/96001/html-game-in-fullscreen 、https://github.com/stablyai/orca/issues/6442 、https://saschb2b.github.io/open-work-work/docs/platform/browser-fullscreen/ 。利用者操作からゲーム全体のコンテナを全画面化し、changeで実状態を確認、解除時にHUD・入力フォーカス・描画サイズを復帰する候補。iPhone任意要素は制約あり。iframe権限、拒否時の通常表示、旧WebKitのPromiseなし経路を検査対象とする。原典のrequest/exitはPromise拒否時にchangeリスナーを明示解除しないため失敗後の再試行を要検証。採用未決定。実行0、実ブラウザ0、固定commit未取得。正本2件とABCD台帳取得、全実物一覧・要求対応表・素材manifest未照合。残件: 4レーン/VRM同時表示、タイトル・背景素材、音声/入力/振付連携、全画面局所試験。ゲーム本体・正本・他担当変更なし。
