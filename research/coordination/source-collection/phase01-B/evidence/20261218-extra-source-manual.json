@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-18",
+  "role": "B",
+  "acquired": [
+    {
+      "path": "research/coordination/source-collection/phase01-B/sources/three-vrm-3.4.2-springbone/LICENSE",
+      "source": "https://github.com/pixiv/three-vrm/blob/v3.4.2/LICENSE",
+      "sha": "22ac028717596cee5fc705bb3158864f1317afe8",
+      "upstreamSha": "22ac028717596cee5fc705bb3158864f1317afe8",
+      "commit": "37153dbe1a95cc56d9a9512ce154a72b50b4bdc3",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-B/sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/VRMSpringBoneJoint.ts",
+      "source": "https://github.com/pixiv/three-vrm/blob/v3.4.2/packages/three-vrm-springbone/src/VRMSpringBoneJoint.ts",
+      "sha": "be274d0b082d722c6a3a748092df86a833532f49",
+      "upstreamSha": "be274d0b082d722c6a3a748092df86a833532f49",
+      "commit": "db00cefb0b4065dd4c1931e3107296a0cb362eeb",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-B/sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/VRMSpringBoneJointSettings.ts",
+      "source": "https://github.com/pixiv/three-vrm/blob/v3.4.2/packages/three-vrm-springbone/src/VRMSpringBoneJointSettings.ts",
+      "sha": "d326e89500c71244a62b640b4c67ac7a284a9b13",
+      "upstreamSha": "d326e89500c71244a62b640b4c67ac7a284a9b13",
+      "commit": "d48c07956d5aff3cf4139caa1d574ac74017e958",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-B/sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/package.json",
+      "source": "https://github.com/pixiv/three-vrm/blob/v3.4.2/packages/three-vrm-springbone/package.json",
+      "sha": "fd67277eaa9e21b1b87cdb425acac0f682c163bc",
+      "upstreamSha": "fd67277eaa9e21b1b87cdb425acac0f682c163bc",
+      "commit": "3abc06227fcf9523d12dbbafa81a574c6c987b8c",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-B/sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/Matrix4InverseCache.ts",
+      "source": "https://github.com/pixiv/three-vrm/blob/v3.4.2/packages/three-vrm-springbone/src/utils/Matrix4InverseCache.ts",
+      "sha": "5e444bc5af3fcd25f04f110effe2733cbd01e858",
+      "upstreamSha": "5e444bc5af3fcd25f04f110effe2733cbd01e858",
+      "commit": "01851673efa5f71cc32b192ec7aa4d19f6b64eee",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-B/sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/VRMSpringBoneColliderGroup.ts",
+      "source": "https://github.com/pixiv/three-vrm/blob/v3.4.2/packages/three-vrm-springbone/src/VRMSpringBoneColliderGroup.ts",
+      "sha": "270f3a866f577014e0ecae064c0b22a222c991ed",
+      "upstreamSha": "270f3a866f577014e0ecae064c0b22a222c991ed",
+      "commit": "f223c6a83e8a86bcc3c082da2b8426d26294dd5e",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-B/sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/VRMSpringBoneManager.ts",
+      "source": "https://github.com/pixiv/three-vrm/blob/v3.4.2/packages/three-vrm-springbone/src/VRMSpringBoneManager.ts",
+      "sha": "2c0c76058fee0d067238197943e47713b5458bd7",
+      "upstreamSha": "2c0c76058fee0d067238197943e47713b5458bd7",
+      "commit": "c445f623bd7e68e8533a382d392956c55429d540",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-B/sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/mat4InvertCompat.ts",
+      "source": "https://github.com/pixiv/three-vrm/blob/v3.4.2/packages/three-vrm-springbone/src/utils/mat4InvertCompat.ts",
+      "sha": "a68f5b2621d5dc2e9d985657c37c1cceabf2d4ff",
+      "upstreamSha": "a68f5b2621d5dc2e9d985657c37c1cceabf2d4ff",
+      "commit": "ea1860d81d958e095c7a5ec685c4203e5b99626a",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-B/sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/traverseAncestorsFromRoot.ts",
+      "source": "https://github.com/pixiv/three-vrm/blob/v3.4.2/packages/three-vrm-springbone/src/utils/traverseAncestorsFromRoot.ts",
+      "sha": "c95b6447e901ccffefcf34d0419d6bd7e9a638ac",
+      "upstreamSha": "c95b6447e901ccffefcf34d0419d6bd7e9a638ac",
+      "commit": "1e92184db0616eea5178cd0776a9090feeaf7f28",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-B/sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/traverseChildrenUntilConditionMet.ts",
+      "source": "https://github.com/pixiv/three-vrm/blob/v3.4.2/packages/three-vrm-springbone/src/utils/traverseChildrenUntilConditionMet.ts",
+      "sha": "6b347e1f328638e251efc583ee6acbf7739eea51",
+      "upstreamSha": "6b347e1f328638e251efc583ee6acbf7739eea51",
+      "commit": "465bd3308b01706bc4d97f8093df0a9593d98371",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-B/sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/lowestCommonAncestor.ts",
+      "source": "https://github.com/pixiv/three-vrm/blob/v3.4.2/packages/three-vrm-springbone/src/utils/lowestCommonAncestor.ts",
+      "sha": "600cf5d4f3ddcedeea62d479ef2c9ea19b535021",
+      "upstreamSha": "600cf5d4f3ddcedeea62d479ef2c9ea19b535021",
+      "commit": "17c0d1a9450a4f824d76a6e255fb3c7ad411ac58",
+      "match": true,
+      "existing": false
+    }
+  ],
+  "tests": {
+    "environment": "V8, actual Three.js r180 Matrix4 and upstream mat4InvertCompat with TypeScript annotations removed at runtime; no VRM rendering",
+    "sourceBlob": "7dcd0fbcbc04b8d9a20ecb96c1ce344cb55150d5",
+    "cases": [
+      {
+        "name": "inverse translation",
+        "actual": [
+          -2,
+          -3,
+          -4
+        ],
+        "expected": [
+          -2,
+          -3,
+          -4
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "notes": "three-vrm v3.4.2 MIT、springbone peer three>=0.137。VRMSpringBoneJoint/Manager、設定、衝突グループ、行列逆変換キャッシュと関連関数の原典。https://pixiv.github.io/three-vrm/docs/classes/three-vrm-springbone.VRMSpringBoneJoint.html を照合。行列補助関数は既取得Three.js r180の実Matrix4で局所試験、VRM全身レンダリング・衝突・髪/衣装描画・揺れ検査は未実施。Collider実装・実モデル・全身モーション・AI重み・独立支持脚、連続中断FAIL対策が残件。"
+}
