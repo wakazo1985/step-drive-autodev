@@ -210,3 +210,12 @@
 - 担当A/sources/howler-2.2.4/ 以下に原典3ファイルを無改変保存、main再取得で全文とblob SHA一致: LICENSE.md 29686f511f6fbe01c49365d7cea7469180fe89b3 (1088文字)、package.json 82ea2c02f3077bb9a48bbe7b2470c8b7a6dbee3c (1931文字)、src/howler.core.js 5198bdfcd09ee0cf8ae7135c9e455cc493873fc3 (82687文字)。保存commit順 f8bbdfec33694006283de898d18fea3960703eab / 47365aab8d639ca1f8d0c39e3856df83bb8024b8 / 6969b2f79033c0323078f24f6c82a16057fbc1c5。容量は文字数のみ、バイト未測定。配布ビルド・spatial plugin・上流テスト未保存。
 - ルール候補: https://www.npmjs.com/package/howler のAPI仕様に従い、pause(id)で位置保持、play(id)で同一音源再開、stop(id)で位置ゼロ、muteは進行を止めない。ゲームのポーズと音量操作を区別する。https://github.com/goldfire/howler.js/discussions/1571 (2022-02-27、2023-02-26返信) はChromiumで先頭復帰の報告、HTML5 currentTime代入を除去した個別回避例はseek非対応のため一般解ではない。https://github.com/goldfire/howler.js/issues/1725 (2024-05-26) は自動再生制約時にplayerrorが発火しない報告。音声開始確認なしでノーツ・振付を進めない候補ルール。実再現なし。
 - 正本2件・ABCD台帳4件取得。Bの床反力読込、Cの譜面生成、Dの往復遅延測定は各最新台帳に原典取得記録あり、実行0と記載。各担当の実ファイル全体一覧は未確認。今回Aの実ファイル保存3/3、局所実行0、独立日本語資料・論文・実ブラウザ未検証。次は配布ビルドと上流テスト、4レーン表示・画面遷移実装の実物取得。ゲーム本体・正本・他担当変更なし。
+
+
+## 2026-12-17 11:56 JST｜Howler配布入口と空間音声ソースの実物追加
+- 固定版 v2.2.4 (2023-09-19, release 003b917), MIT。既存LICENSE.md/package.json/coreと同版。原典とmain再取得の全文・blob一致3/3。保存先 phase01-A/sources/howler-2.2.4/ 以下:
+- dist/howler.js — https://github.com/goldfire/howler.js/blob/v2.2.4/dist/howler.js ; bb5a463ec7e0724df30d2ecc539612396ef7297c ; 107968文字 ; commit 0f2e01b472e3e80d24c2d75d465c4d8db7dcd865。package.jsonの配布入口、音楽/SE制御候補。
+- dist/howler.core.min.js — https://github.com/goldfire/howler.js/blob/v2.2.4/dist/howler.core.min.js ; 3901ac4fa38d37aedbf65b836dab7cdeb0bd6f31 ; 26924文字 ; commit 564df60b261abeeecc35448d319dcb95c0cc2cad。空間音声不要時の軽量候補。
+- src/plugins/howler.spatial.js — https://github.com/goldfire/howler.js/blob/v2.2.4/src/plugins/howler.spatial.js ; 6ae0fdcd8fcc4031d7d49e805540888da05a72e4 ; 25279文字 ; commit c0174327b6d13e4b7db6636c415026d00c1eeecc。core依存、空間音声候補。容量は文字数でバイト未測定。
+- 日本語独立例 https://blog.katsubemakito.net/html5/audio-howlerjs1 はpause/play/stopとloaderror/playerror/endイベントを説明。https://salivity.github.io/howler.js/article/how-to-pause-and-resume-all-audio-in-howler-js は再生中の音源だけを復帰する方式とWeb Audio context停止方式を比較、HTML5 fallbackには後者が効かない。内部配列への依存は採用保留。公式 https://github.com/goldfire/howler.js/releases とREADMEを照合。ルール候補: ポーズ直前の再生IDを保持し、既に停止していたSEを再開しない。音声再生イベントと実出力は区別。実行試験0、実ブラウザ未検証、上流テスト未取得。
+- 正本2件とABCD台帳4件取得。Bはmeshoptimizer v0.22の実ファイル4件と証拠を記録、上流参照版14件中12成功2失敗。Dはaudio-latency-test上流テストを保存した記録あり、実行未実施。Cは4K生成器の許諾原文未取得、音源実体0との記録。B/C/Dの全実ファイル再照合は未実施。Aの4レーン描画・画面遷移・VRoid同時表示の実物収集は残件。ゲーム本体・正本・他担当変更なし。採用・工程合格判定なし。
