@@ -230,3 +230,11 @@
 - Web Audio/HTML5 Audioの上流手動試験は同じ音源IDをplay→pause→play→stopと操作し、ラベルと待機時間を使う。自動アサーションや物理出力の独立正解ではない。Web Audio側はplayイベントを待つがHTML5側は呼出直後に表示を更新する。音源sound1/2のwebm/mp3は個別権利未確認につき未保存。CSSには埋込画像があり権利未確認のため未保存。試験実行0、ブラウザ・音源・CSS依存未充足。候補パス4件は404、実際のHTML参照から正しいJSパスを取得。
 - 比較: https://mclab.uunyan.com/lab/html/audio004.htm (2019頃、日本語利用者の自動再生差報告)、https://github.com/goldfire/howler.js/issues/1278 (2020-02-09、ネットワーク障害後HTML5 fallback報告)、https://bgm.cotorano.com/blog/howler-js-onloaderror-unlock-first-load/ (2026年公開と検索表示、初回再生失敗と復帰状態の区別)。https://github.com/goldfire/howler.js/releases と公式READMEも照合。利用者報告は今回再現なし、独立論文未取得。検索3語。
 - 正本2件とABCD台帳4件取得。CはPULSEGRIDのHTML/CSSを既に保存したためAで重複複製しない。DはNode取得経路障害を記録。全担当実ファイル一覧の独立照合は未実施。次はCの既存UIコードの要求対応付け、4レーンとVRMの同時表示・状態遷移の別実装、権利明確な試験音源と局所実行。ゲーム本体・正本・他担当変更なし。
+
+
+## 2026-12-17 18時｜画面状態遷移の公開ライブラリ実物取得
+固定タグ3.1.0、原典 https://github.com/jakesgordon/javascript-state-machine/tree/3.1.0 、MIT原文確認（著作権・許諾表示保持）。実行時外部依存なし、開発試験はAVA等が必要。保存先 research/coordination/source-collection/phase01-A/sources/javascript-state-machine-3.1.0/ 。
+- {"path":"LICENSE","sha":"b01dd40697c1d7e1b941c6681f179093e1087b09","chars":1110,"match":true,"commit":"d89f05ad9eddc6d8bfd20b4027e4ff8d4f9051b5"}
+- {"path":"package.json","sha":"7eee8a9df35838ac57b39eb1109a48ffd764bfc3","chars":1259,"match":true,"commit":"897af7c607e4e589a0f8124ef4a470e955c015ae"}
+- {"path":"lib/state-machine.js","sha":"b8b9e379a7890021cfc34c34d367ea86daa961f4","chars":20517,"match":true,"commit":"0e665228a7d949e40f531c616a01e5afedc9376a"}
+- 比較: https://www.npmjs.com/package/javascript-state-machine と https://github.com/jakesgordon/javascript-state-machine/blob/master/docs/states-and-transitions.md 、開発者のゲーム利用例 https://jakesgordon.com/writing/javascript-state-machine/ 、別実装 https://github.com/jhund/js-finite-state-machine と https://github.com/StoneCypher/jssm 。候補ルール: 状態ごとに許可イベントを定義し、canで不正遷移を拒否、入退場コールバックで音声・描画の開始停止を連携する。音声開始の実出力保証は別問題。タイトル/選曲/プレイ/ポーズ/結果の状態管理候補、採用未決定。タグcommit未取得、文字数のみ、局所試験0、上流試験未取得、日本語独立事例・Issue/PR・論文未確認。正本2件・ABCD台帳4件取得、全実物一覧未確認。次は上流試験と局所実行、VRM同時描画。ゲーム本体・正本・他担当変更なし。
