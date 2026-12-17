@@ -121,3 +121,15 @@
 - READMEはPython3.11以上/Windows10・11、requirements.txtはPython3.13 required、librosa==0.11.0、pygame==2.6.1、customtkinter==5.2.2、pyinstaller==6.20.0。READMEのnumpy/scipy等と依存一覧に差あり。PatternEngine未取得。ブラウザ直接動作ではなくオフライン15譜面生成候補。4段階の表示ラベルと連続難易度0.1〜1.0を持つが5難易度の品質保証なし。
 - 独立比較: https://doi.org/10.14943/doctoral.k15547 (北海道大学博士論文、2023-03-23、難易度調整)、https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201902267920486240 (低難易度の時刻・方向選択研究、概要のみ)、https://www.slprits.com/pubs/tsujino-202202.pdf (ダンス譜面と身体認知、検索本文抜粋)、https://huggingface.co/datasets/stepmanai/ffr_charts (2025-07初版、4000超の象徴譜面、MITと配布者表記、音源なし、原譜面作者の許諾と実ファイル未確認)。密度だけでなく方向パターン、同時押し、ホールド重複、拍位置、再現性を別評価する。論文全文・個別Issue/PR・独立実行事例未取得。
 - 旧hyakの正規リリース https://github.com/uncle-sheepsky/hyak-cc0-bgm/releases でv1、短縮commit 0ec68c9、FLAC/MP3配布を再確認したが実音源取得0、ハッシュ実測0。次は音源実取得、PatternEngineと許諾原文、固定commit、生成器実行、15譜面の独立検査。検索3語、原典6件、実行0件。ゲーム制作なし。
+
+
+## 2026-12-17｜PULSEGRID 実ファイル引継ぎ・依存補完
+固定原典 https://github.com/ctbot000/rhythm-game/tree/1a42d2e082cdf3890b4fca886484973db49df0e2 。MIT原文を担当ディレクトリに保持。商用・再配布可（著作権・許諾表示保持）。保存先 `research/coordination/source-collection/phase01-C/sources/pulsegrid/`。原典とmainの全文・blob SHA照合結果（UTF-8 bytes）:
+- `js/chart.js` 5ddfed1b151a66566f9d7812c6bab2da33ce7e90 / 13291 bytes / 一致
+- `js/game.js` 890b4685473167603a89988f47be1124713ec719 / 30248 bytes / 一致
+- `js/songs.js` 40b41fd43fb4b862c1a55a582d9081f189a41b37 / 16165 bytes / 一致
+- `js/audio.js` 939c49ba5ab32e0d0215dfe1604611874217d870 / 14887 bytes / 一致
+- `LICENSE` 47b67fff5caaef0baa32a2a43c0f20ccf668ca36 / 1065 bytes / 一致
+- `js/storage.js` a2692f5466b378156850b5a59e74b5aec768132e / 2778 bytes / 一致
+- `js/main.js` 42754ec53caae77fa4bec78885291f04d0d33f3d / 15916 bytes / 一致
+今回 storage.js/main.js の新規保存処理後、集計用TextEncoderが未定義で例外となったため再取得で照合した。既存5件は新規件数に含めない。READMEは依存なしのブラウザES modules、Web Audioを説明。判定・採点の独立比較: https://sm.waiei.net/citmin/theme.html は同時押しを1コンボにする設定とホールドNGのコンボ扱いの差を記載、https://itgwiki.dominick.cc/en/software/stepmania-judgements は判定窓のテーマ差を説明。STEP DRIVE採用値ではない。実行試験0、実音源0、15譜面未確保。HTML/CSS・実機入力・境界試験・独立期待値は残件。
