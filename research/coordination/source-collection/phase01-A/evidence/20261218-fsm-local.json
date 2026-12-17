@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-18",
+  "sourceBlob": "b8b9e379a7890021cfc34c34d367ea86daa961f4",
+  "environment": "V8 isolate, CommonJS module wrapper; no browser or audio",
+  "tests": [
+    {
+      "name": "order",
+      "actual": [
+        "before",
+        "leave",
+        "enter",
+        "after"
+      ],
+      "expected": [
+        "before",
+        "leave",
+        "enter",
+        "after"
+      ],
+      "pass": true
+    },
+    {
+      "name": "pause",
+      "actual": "paused",
+      "expected": "paused",
+      "pass": true
+    },
+    {
+      "name": "resume",
+      "actual": "play",
+      "expected": "play",
+      "pass": true
+    },
+    {
+      "name": "invalid start",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "name": "cancel",
+      "actual": "a",
+      "expected": "a",
+      "pass": true
+    },
+    {
+      "name": "pending",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "name": "resolved",
+      "actual": "b",
+      "expected": "b",
+      "pass": true
+    }
+  ],
+  "upstreamSuiteExecuted": false
+}
