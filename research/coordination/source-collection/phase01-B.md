@@ -190,3 +190,8 @@
 ## 2026-12-17 23時台｜Three.js r180 中断・復帰局所試験
 - 既存 core blob 7dcd0fbcbc04b8d9a20ecb96c1ce344cb55150d5 をGitHubから直接取得しV8で実行。外部DNS不要。ES exportを実行時のみ変換、AbortController未定義を最小スタブで補完（描画・通信未検証）。revision 180。試験入力・独立期待値・実出力は `research/coordination/source-collection/phase01-B/evidence/three-r180-interruption-20261217.json`、blob 43b150ebe4de70eaeaf7a9adbe7f8391bb3206d4、commit 4dc35ad486507bd17e6280f4717968555de136f3、再取得全文一致 true。
 - 6件実行、6成功、0失敗。単一座標の合成fixtureであり全身・接地・VRM・実ゲーム未検証。新規上流ソース・素材・重み0。Issue https://github.com/mrdoob/three.js/issues/35855 (2026-12-06) のsetTimeループ残留、https://github.com/mrdoob/three.js/issues/11147 のwarp再生速度残留を追加確認。後者はr185修正扱い、r180の再現は未実施。次はwarpと連続中断、VRM、素材、AI重み、独立接地データ。正本・本体変更なし。
+
+
+## 2026-12-18｜r180 warp・連続中断の局所再現
+- 正本2件、既存台帳、前回証拠、既存coreを取得。Web検索2語、Issue #11147 と AnimationAction API を照合。https://github.com/mrdoob/three.js/issues/11147
+- 証拠 `research/coordination/source-collection/phase01-B/evidence/three-r180-warp-reversal-20261218.json` blob de375e31466c4affe22aa03d38c8f19e57613870 commit 0e9e3a1ae03e8d0d903a29d5daa5d0ab93cffaec、再取得一致 true。実測 [{"name":"warp reset restores original speed","actual":0.5,"expected":1,"pass":false},{"name":"explicit speed restoration","actual":1,"expected":1,"pass":true},{"name":"first fade quarter","actual":7.5,"expected":7.5,"pass":true},{"name":"reversal continuity","actual":0,"expected":7.5,"pass":false}]。合成単一座標、V8、exportアダプタとAbortControllerスタブ。上流無改変。期待値は速度1と中断直前の座標連続性。ゲーム採用・全身・接地・VRM未検証。新規上流ソース・素材・重み0。次は連続中断の既存対策実装と全身素材・独立接地データ。
