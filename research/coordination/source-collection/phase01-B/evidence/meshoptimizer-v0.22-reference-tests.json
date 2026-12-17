@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-17",
+  "environment": "JS isolate; WebAssembly undefined",
+  "method": "Unmodified saved upstream files; in-memory export adapter and byte equality assertion; upstream synchronous test bodies only",
+  "source": "c09cc9467740f53530a9397776fde794f280cacb",
+  "test": "87658b45ed7df6153bb17dc165b0aec85459ff7b",
+  "results": [
+    {
+      "name": "decodeVertexBuffer",
+      "status": "pass"
+    },
+    {
+      "name": "decodeVertexBuffer_More",
+      "status": "pass"
+    },
+    {
+      "name": "decodeVertexBuffer_Mode2",
+      "status": "pass"
+    },
+    {
+      "name": "decodeIndexBuffer16",
+      "status": "fail",
+      "error": "Error: Assertion failed"
+    },
+    {
+      "name": "decodeIndexBuffer32",
+      "status": "fail",
+      "error": "Error: Assertion failed"
+    },
+    {
+      "name": "decodeIndexBufferV1",
+      "status": "pass"
+    },
+    {
+      "name": "decodeIndexBufferV1_More",
+      "status": "pass"
+    },
+    {
+      "name": "decodeIndexBufferV1_3Edges",
+      "status": "pass"
+    },
+    {
+      "name": "decodeIndexSequence",
+      "status": "pass"
+    },
+    {
+      "name": "decodeFilterOct8",
+      "status": "pass"
+    },
+    {
+      "name": "decodeFilterOct12",
+      "status": "pass"
+    },
+    {
+      "name": "decodeFilterQuat12",
+      "status": "pass"
+    },
+    {
+      "name": "decodeFilterExp",
+      "status": "pass"
+    },
+    {
+      "name": "decodeGltfBuffer",
+      "status": "pass"
+    },
+    {
+      "name": "decodeGltfBufferAsync",
+      "status": "not run",
+      "reason": "reference decoder lacks async API"
+    }
+  ]
+}
