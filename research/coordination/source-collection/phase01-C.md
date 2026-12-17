@@ -140,3 +140,10 @@
 - sources/pulsegrid/index.html 8341 bytes, b413aed6a39013f5d9e902c8a5490c893736b6c5, 原典 https://github.com/ctbot000/rhythm-game/blob/1a42d2e082cdf3890b4fca886484973db49df0e2/index.html, 保存commit dc7261ee5154b89d2adbe653e7a910685c8ecc08。画面・入力UIの依存。
 - sources/pulsegrid/css/style.css 14451 bytes, d789f1dd47f6c799a2a929ae29be8f9484fc6435, 原典 https://github.com/ctbot000/rhythm-game/blob/1a42d2e082cdf3890b4fca886484973db49df0e2/css/style.css, 保存commit ee3013f55a34022749f7fcae3648659d6ecf39e6。画面表示依存。READMEはES modules・静的HTTP・Web Audio・外部依存なしと説明。ブラウザ実行未試験。
 - 同期比較: https://www.w3.org/TR/webaudio-1.0/ と https://developer.mozilla.org/ja/docs/Web/API/AudioContext/getOutputTimestamp および https://github.com/WebAudio/web-audio-api/issues/2461 を確認。出力時刻ペアによる入力時刻写像と currentTime/outputLatency による近似は区別し、二重補正を避ける。https://github.com/takumayellow/syncadence-v2/blob/main/docs/research/03-web-audio-timing.md はSafari旧版の時刻尺度不具合を報告（原バグ未照合）。採用値未確定。検索2語、論文・実機試験未実施。次は既存chart.jsの境界・採点原典実行、ゲームパッド、SM/SSC、音源3曲15譜面。今回局所実行0、実素材0。正本2件・台帳取得済み。
+
+
+## 2026-12-17 15:30｜PULSEGRID 判定・採点・譜面生成の局所試験
+- 既存 chart.js blob 5ddfed1b151a66566f9d7812c6bab2da33ce7e90、固定原典 https://github.com/ctbot000/rhythm-game/blob/1a42d2e082cdf3890b4fca886484973db49df0e2/js/chart.js を使用。既存MIT原文保持。新規原典取得0件。raw.githubusercontent.comへのcurlはDNS解決失敗(6)、GitHub保存済み原典の再取得で代替。
+- 実試験ログ・入力・手計算期待値・実出力: `phase01-C/evidence/pulsegrid-chart-local-20261217.json` blob 0d84e205608c43d2e03ed11d5213e4dbf9772a40、保存commit 6ad67d1531d808cbe8acefabf17701f88f562f6c、全文照合済み。V8上で原典のexportキーワードのみ除去してFunctionラッパーで実行。判定15、倍率4、得点4、ランク10、合成イベント譜面数3、計36/36一致。合成入力は試験専用で実楽曲・実譜面ではない。DOM・Web Audio・game.jsの入力/ホールド/結果処理は未実行。
+- 比較資料 https://osu.ppy.sh/wiki/id/Gameplay/Judgement/osu%21mania はOD依存の判定幅と丸め、https://osu.ppy.sh/wiki/lv/Gameplay/Judgement/osu%21mania はホールド始終点の評価方式差、https://w.atwiki.jp/iamkenzen/pages/148.html はコンボ/精度とランクの別設計・丸めの利用者報告、https://github.com/stepmania/stepmania/blob/5_1-new/src/Player.cpp は判定窓設定を確認。既存タイトルの値は採用しない。論文・個別PRの追加取得なし。
+- 残件: game.jsの実入力・最寄り選択・同時押し・ホールド・終了処理試験、独立期待値の拡充、SM/SSC、ゲームパッド、音源3曲、15譜面、SE。ゲーム本体変更なし。
