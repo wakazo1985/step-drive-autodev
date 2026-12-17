@@ -133,3 +133,10 @@
 - `js/storage.js` a2692f5466b378156850b5a59e74b5aec768132e / 2778 bytes / 一致
 - `js/main.js` 42754ec53caae77fa4bec78885291f04d0d33f3d / 15916 bytes / 一致
 今回 storage.js/main.js の新規保存処理後、集計用TextEncoderが未定義で例外となったため再取得で照合した。既存5件は新規件数に含めない。READMEは依存なしのブラウザES modules、Web Audioを説明。判定・採点の独立比較: https://sm.waiei.net/citmin/theme.html は同時押しを1コンボにする設定とホールドNGのコンボ扱いの差を記載、https://itgwiki.dominick.cc/en/software/stepmania-judgements は判定窓のテーマ差を説明。STEP DRIVE採用値ではない。実行試験0、実音源0、15譜面未確保。HTML/CSS・実機入力・境界試験・独立期待値は残件。
+
+
+## 2026-12-17 14:30｜PULSEGRID UI依存実体補完
+- 固定commit 1a42d2e082cdf3890b4fca886484973db49df0e2 の未保存2件を取得、mainへ無改変保存し全文・blob一致2/2。MIT原文は既存 sources/pulsegrid/LICENSE (47b67fff5caaef0baa32a2a43c0f20ccf668ca36)。商用・再配布可、表示保持。既存chart.jsも取得確認（5ddfed1b151a66566f9d7812c6bab2da33ce7e90）。
+- sources/pulsegrid/index.html 8341 bytes, b413aed6a39013f5d9e902c8a5490c893736b6c5, 原典 https://github.com/ctbot000/rhythm-game/blob/1a42d2e082cdf3890b4fca886484973db49df0e2/index.html, 保存commit dc7261ee5154b89d2adbe653e7a910685c8ecc08。画面・入力UIの依存。
+- sources/pulsegrid/css/style.css 14451 bytes, d789f1dd47f6c799a2a929ae29be8f9484fc6435, 原典 https://github.com/ctbot000/rhythm-game/blob/1a42d2e082cdf3890b4fca886484973db49df0e2/css/style.css, 保存commit ee3013f55a34022749f7fcae3648659d6ecf39e6。画面表示依存。READMEはES modules・静的HTTP・Web Audio・外部依存なしと説明。ブラウザ実行未試験。
+- 同期比較: https://www.w3.org/TR/webaudio-1.0/ と https://developer.mozilla.org/ja/docs/Web/API/AudioContext/getOutputTimestamp および https://github.com/WebAudio/web-audio-api/issues/2461 を確認。出力時刻ペアによる入力時刻写像と currentTime/outputLatency による近似は区別し、二重補正を避ける。https://github.com/takumayellow/syncadence-v2/blob/main/docs/research/03-web-audio-timing.md はSafari旧版の時刻尺度不具合を報告（原バグ未照合）。採用値未確定。検索2語、論文・実機試験未実施。次は既存chart.jsの境界・採点原典実行、ゲームパッド、SM/SSC、音源3曲15譜面。今回局所実行0、実素材0。正本2件・台帳取得済み。
