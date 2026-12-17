@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-18",
+  "revision": "180",
+  "blob": "7dcd0fbcbc04b8d9a20ecb96c1ce344cb55150d5",
+  "environment": "V8, export adapter, AbortController stub; synthetic scalar tracks",
+  "fixture": "const out=[];const check=(name,actual,expected)=>out.push({name,actual,expected,pass:Math.abs(actual-expected)<1e-6});function setup(){const o=new T.Object3D(),m=new T.AnimationMixer(o);const clip=(name,d,x)=>new T.AnimationClip(name,d,[new T.NumberKeyframeTrack(\".position[x]\",[0,d],[x,x])]);return {o,m,a:m.clipAction(clip(\"a\",1,10)),b:m.clipAction(clip(\"b\",2,0))}};{const {o,m,a,b}=setup();a.play();a.crossFadeTo(b.play(),.5,true);m.update(.51);a.reset().play();check(\"warp reset restores original speed\",a.timeScale,1);a.setEffectiveTimeScale(1);check(\"explicit speed restoration\",a.getEffectiveTimeScale(),1)}{const {o,m,a,b}=setup();a.play();a.crossFadeTo(b.play(),1,false);m.update(.25);const before=o.position.x;check(\"first fade quarter\",before,7.5);b.crossFadeTo(a.reset().play(),1,false);m.update(0);check(\"reversal continuity\",o.position.x,before)}return out;",
+  "results": [
+    {
+      "name": "warp reset restores original speed",
+      "actual": 0.5,
+      "expected": 1,
+      "pass": false
+    },
+    {
+      "name": "explicit speed restoration",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "first fade quarter",
+      "actual": 7.5,
+      "expected": 7.5,
+      "pass": true
+    },
+    {
+      "name": "reversal continuity",
+      "actual": 0,
+      "expected": 7.5,
+      "pass": false
+    }
+  ],
+  "source": "https://github.com/mrdoob/three.js/issues/11147"
+}
