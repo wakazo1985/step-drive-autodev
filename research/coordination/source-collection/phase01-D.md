@@ -129,3 +129,13 @@
 - makeSequence は20msの1–8kHz掃引を0.3秒間隔で5回生成、crossCorrelate はFFT相関、detectDelay はピーク間隔と背景比を検査、measureRoundTrip はcurrentFrame付き録音と同じ音声時計で再生予約。stitch は欠落区間をゼロのまま残し、waitFor のタイムアウト結果を直接検査しないため、欠測/タイムアウトを明示する検査が必要。マイク取得前後の初期化がtry/finally外にあるため初期化失敗時の資源解放も検査候補。既定5成功を要求するが失敗上限到達時に3成功でも結果を返す場合がある。静的確認であり実行再現なし。
 - 独立比較: https://github.com/gilpanal/weblatencytest (WAC 2025報告) はMLS相関で100回比較、Ubuntu Chrome平均64.50ms/標準偏差7.94msと報告。https://source.android.com/docs/core/audio/latency/measure は物理ループバックと正規化相関を説明。https://android.git.googlesource.com/platform/external/oboe/%2Bshow/adfd7de17d4d509985a9bf95c7dbbd97ddb1f6e1/apps/OboeTester/docs/Usage.md は固定版のAndroid測定手順、https://developer.android.com/games/sdk/oboe/low-latency-audio は設定差による20ms対205msの往復遅延例。Android値をブラウザ閾値に転用しない。比較先はWeb閲覧のみ、個別権利・Issue/PR未確認、日本語検索実施したが独立日本語原典未取得。
 - STEP DRIVE適用: 外部音声経路の往復遅延と再現性を検査する候補。出力単独の遅延ではなく入力＋出力＋音響伝搬を含むため、2で割って出力遅延と断定しない。Bluetoothマイク使用時のプロファイル変更、AEC等の無効化要求が無視される場合、VRM描画負荷を別検査。原典4ファイル、実行試験0、実測0。次は上流合成テストの取得・実行と物理出力単独の独立測定方法。ゲーム制作・閾値設定なし。
+
+
+## 2026-12-17｜audio-latency-test 実ファイル引渡し・上流試験追加
+固定原典 https://github.com/teasoup90/audio-latency-test/tree/c1330f98e94b80cfda0a46c6ea646ed2143afe36 (0.1.0, MIT, 外部npm依存なし)。保存先 `research/coordination/source-collection/phase01-D/sources/audio-latency-test/`。既存5件をmainから照合（以下はblob SHA、文字数でありバイト数ではない）:
+- LICENSE 74359db725520c50cb201d077eaf434bfee2d490 / 1064
+- package.json 764137e51d25d8973be9566862a6b46b94ea6f69 / 845
+- README.md 602058f2d66d55393d21d6339a428ee52664b515 / 6271
+- src/audio-latency-test.js 0f3362ecc879d46f913abccb671df1acc583910d / 17514
+- src/audio-latency-test.d.ts 0f371bcf583f6b18f9ff9adf251215c388eefa64 / 2253
+- 新規 test/core.test.mjs 原典 https://github.com/teasoup90/audio-latency-test/blob/c1330f98e94b80cfda0a46c6ea646ed2143afe36/test/core.test.mjs blob 32495617b743b2a96797a5e641cb561842c7b508、mainに保存し原典全文一致、commit a1a2f97ea57683ea9d303ef31b429ad432b4c1fd。上流15ケース（既知遅延4、雑音・開始オフセット、44.1kHz、無音・雑音・単発拒否、FFT・相関、信号生成2、統計・乱数2）。Node標準node:test/assertを使用、実行コマンド node --test test/core.test.mjs。今回は実行未実施、物理遅延未測定。ブラウザはHTTPS/localhost、ユーザー操作・マイク許可・AudioWorkletが必要。MIT表示を同梱。W3C https://www.w3.org/TR/2026/WD-webaudio-1.1-20260922/ は音声時計と出力遅延推定を区別、https://pmc.ncbi.nlm.nih.gov/articles/PMC13161328/ はMLS往復測定が入出力遅延の和であることを説明。実ゲームの閾値ではない。次はNode実行ログ、独立判定fixture、滑走意図正解。ゲーム本体変更なし。
