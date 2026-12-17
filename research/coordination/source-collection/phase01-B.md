@@ -185,3 +185,8 @@
 ## 2026-12-17 20時台｜Three.js r180 実行依存の不足解消
 - research/coordination/source-collection/phase01-B/sources/three-r180/build/three.core.js を404確認後、原典 https://github.com/mrdoob/three.js/blob/r180/build/three.core.js から全文取得し無改変保存。原典・main再取得blob一致 7dcd0fbcbc04b8d9a20ecb96c1ce344cb55150d5、UTF-8 1403455 bytes、保存commit f439b5d26cd00a80aef03a3009bd280c8670e7a6。固定tag r180、原典commit未確認。MIT SPDXおよび既存LICENSE blob cf781430404b0ae0ba7d8dea3457a3515dd7c9b9 確認。ES module、アニメーションコアの局所試験候補。ブラウザ描画には別途レンダラ等が必要。
 - 代替CommonJS原典 build/three.cjs blob ca4833532c363b72477b2e8a6f47cc0e2fc7b09a 取得確認、保存なし。Web検索2語、公式 https://threejs.org/docs/pages/AnimationMixer と https://threejs.org/manual/pages/game.html および第三者 https://www.zachsimms.com/typescript/three-js/fundamentals/ を比較。同一版を使用する必要。正本2件取得。局所試験0、素材・重み0。次はコア実行と中断・再開の試験、VRM、接地、モーション実体。ゲーム本体・正本変更なし。
+
+
+## 2026-12-17 23時台｜Three.js r180 中断・復帰局所試験
+- 既存 core blob 7dcd0fbcbc04b8d9a20ecb96c1ce344cb55150d5 をGitHubから直接取得しV8で実行。外部DNS不要。ES exportを実行時のみ変換、AbortController未定義を最小スタブで補完（描画・通信未検証）。revision 180。試験入力・独立期待値・実出力は `research/coordination/source-collection/phase01-B/evidence/three-r180-interruption-20261217.json`、blob 43b150ebe4de70eaeaf7a9adbe7f8391bb3206d4、commit 4dc35ad486507bd17e6280f4717968555de136f3、再取得全文一致 true。
+- 6件実行、6成功、0失敗。単一座標の合成fixtureであり全身・接地・VRM・実ゲーム未検証。新規上流ソース・素材・重み0。Issue https://github.com/mrdoob/three.js/issues/35855 (2026-12-06) のsetTimeループ残留、https://github.com/mrdoob/three.js/issues/11147 のwarp再生速度残留を追加確認。後者はr185修正扱い、r180の再現は未実施。次はwarpと連続中断、VRM、素材、AI重み、独立接地データ。正本・本体変更なし。
