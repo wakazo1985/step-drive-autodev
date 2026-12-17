@@ -199,3 +199,8 @@
   - `research/coordination/source-collection/phase01-C/sources/idb-keyval-6.2.1/src/index.ts` blob 8467fbec50ed402e16dcb13157b22f987a690711、原典 https://github.com/jakearchibald/idb-keyval/blob/v6.2.1/src/index.ts
   - `research/coordination/source-collection/phase01-C/sources/idb-keyval-6.2.1/package.json` blob 3247c517e6cd9f75469e12cccc7d04a4f984d6e2、原典 https://github.com/jakearchibald/idb-keyval/blob/v6.2.1/package.json
 - 局所試験 2/2。証拠 `research/coordination/source-collection/phase01-C/evidence/20261218-extra-source-manual.json` blob 98446be5db10a590a00893a15073d170612836ad、commit 14c2c2816231452047598ecfab7e4842b0174a65、再取得一致 true。ゲーム本体・正本変更なし。工程01未完了。
+
+
+## 2026-12-18｜独立ゲームパッド実装 Gamepads.js 1.2.2
+- 原典 https://github.com/FThompson/Gamepads.js/tree/1.2.2 、MIT (Finn Thompson 2019)、表示保持、商用・再配布可。保存先 phase01-C/sources/gamepads-1.2.2/、原典同名パス。取得・再照合: [{"p":"LICENSE","sha":"d905d9c67b855e2f014235434b343d9e211a3991","bytes":1069,"match":true,"commit":"3f8fe75e1b3da81df2d1840a11a6f905dd629d58"},{"p":"gamepads.js","sha":"2ef9faa1d3005f9d91ca36c77d954613afb93a87","bytes":13099,"match":true,"commit":"89b2d83b66fa2bd59b9612c5f8b5f5556b4ddf6d"},{"p":"package.json","sha":"bcb80b3bdd707fe65807fe69734d601ef6094388","bytes":784,"match":true,"commit":"912441a1a8f4e4f8b439699e4fd296f9809dd704"}]
+- navigator.getGamepads() のポーリングで接続・切断を検出する独立候補。Phaserのイベントキュー方式と異なる。package.jsonに実行依存なし、上流test scriptは未実装。ブラウザ実機・切断時の離上・再接続・フォーカス喪失は未検証、採用未決定。固定タグのcommit未確認。音源3曲・15譜面未取得。局所試験0。ゲーム本体変更なし。
