@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-18",
+  "role": "D",
+  "acquired": [
+    {
+      "path": "research/coordination/source-collection/phase01-D/sources/three-r180-stats/LICENSE",
+      "source": "https://github.com/mrdoob/three.js/blob/r180/LICENSE",
+      "sha": "cf781430404b0ae0ba7d8dea3457a3515dd7c9b9",
+      "upstreamSha": "cf781430404b0ae0ba7d8dea3457a3515dd7c9b9",
+      "commit": "40a275dd9d3e1c01a9f1350527ee253a3ae012e5",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-D/sources/three-r180-stats/examples/jsm/libs/stats.module.js",
+      "source": "https://github.com/mrdoob/three.js/blob/r180/examples/jsm/libs/stats.module.js",
+      "sha": "0d372ba2603efa8f8b61d7c69ab8bb7ef7093a7b",
+      "upstreamSha": "0d372ba2603efa8f8b61d7c69ab8bb7ef7093a7b",
+      "commit": "3d0ecaafcf29b39883e2b4e108e3ccbc785cd78c",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-D/sources/three-r180-stats/stats.js-LICENSE",
+      "source": "https://github.com/mrdoob/stats.js/blob/master/LICENSE",
+      "sha": "d3f2e9b7b9f15ce2ac38dc66a431023ee9371238",
+      "upstreamSha": "d3f2e9b7b9f15ce2ac38dc66a431023ee9371238",
+      "commit": "f58ac58478c00a2e2af3222ab0d936c84671b726",
+      "match": true,
+      "existing": false
+    }
+  ],
+  "tests": {
+    "environment": "V8 with simulated clock and DOM/canvas stubs; no actual rendering or FPS measurement",
+    "labels": [
+      "FPS",
+      "51 FPS (51-51)"
+    ],
+    "cases": [
+      {
+        "name": "two panels without memory API",
+        "actual": 2,
+        "expected": 2,
+        "pass": true
+      },
+      {
+        "name": "frame duration displayed",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "name": "simulated fps displayed",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      }
+    ]
+  },
+  "notes": "Three.js r180 同梱 stats.module.js REVISION=16 と上流stats.js MIT許諾原文。https://github.com/mrdoob/stats.js を照合。begin/endで計測区間ms、1000ms以上経過時のframes*1000/経過ms、memoryが存在する場合のみヒープ表示。模擬時計・DOMで3ケース過程を実行した。描画実測のFPS、GPU時間、音声/入力遅延、Web実機性能、メモリAPIの実利用、独立接地/滑走意図は未検証。上流ライセンスとThree.jsの両方を保持。"
+}
