@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-18",
+  "role": "A",
+  "acquired": [
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/tweenjs-25.0.0/LICENSE",
+      "source": "https://github.com/tweenjs/tween.js/blob/v25.0.0/LICENSE",
+      "sha": "0de4f0b667617bcd4a7619c1a0c6b29a8d229442",
+      "upstreamSha": "0de4f0b667617bcd4a7619c1a0c6b29a8d229442",
+      "commit": "a03c8c95fb503f051633fc6ed1b53457a3925569",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/tweenjs-25.0.0/src/Easing.ts",
+      "source": "https://github.com/tweenjs/tween.js/blob/v25.0.0/src/Easing.ts",
+      "sha": "e9ed93bc12d3d66a9e4e0bf59dfda00507aab840",
+      "upstreamSha": "e9ed93bc12d3d66a9e4e0bf59dfda00507aab840",
+      "commit": "8d42ff76189956ece86cdae188f22447da7953bf",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/tweenjs-25.0.0/package.json",
+      "source": "https://github.com/tweenjs/tween.js/blob/v25.0.0/package.json",
+      "sha": "f5d7db1b24b1898b6131a9aefd45f4bdbc06c7e0",
+      "upstreamSha": "f5d7db1b24b1898b6131a9aefd45f4bdbc06c7e0",
+      "commit": "3052bf3f8c2ccac5cf391084ebc0719ccaea7d30",
+      "match": true,
+      "existing": false
+    }
+  ],
+  "tests": {
+    "environment": "V8; removed TypeScript type syntax from unchanged upstream logic at execution only",
+    "cases": [
+      {
+        "name": "linear 0.5",
+        "actual": 0.5,
+        "expected": 0.5,
+        "pass": true
+      },
+      {
+        "name": "quadratic in .5",
+        "actual": 0.25,
+        "expected": 0.25,
+        "pass": true
+      },
+      {
+        "name": "quadratic out .5",
+        "actual": 0.75,
+        "expected": 0.75,
+        "pass": true
+      },
+      {
+        "name": "cubic inout .5",
+        "actual": 0.5,
+        "expected": 0.5,
+        "pass": true
+      },
+      {
+        "name": "bounce end",
+        "actual": 1,
+        "expected": 1,
+        "pass": true
+      },
+      {
+        "name": "back overshoot",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "name": "generated pow",
+        "actual": 0.25,
+        "expected": 0.25,
+        "pass": true
+      }
+    ]
+  },
+  "notes": "Tween.js v25.0.0 MIT。演出用イージング候補（ノーツ進行の音声時計は線形の時間軸とし、演出用曲線と区別）。Linear.None、Quadratic.In/Out、Cubic.InOut、Bounce.Out、Back.Out、generatePow の境界と実値を検査。BackのオーバーシュートはUI用途に限定する。v25ではTween.updateのみで自動開始しない変更がある（https://github.com/tweenjs/tween.js/releases）。Easing.tsの局所試験のみ、Tween本体や画面描画は未試験。残件：タイトル・選曲・背景ステージ・ノーツ表示実例、Aの4レーン/VRM連携。"
+}
