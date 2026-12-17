@@ -143,3 +143,7 @@
 
 ## 2026-12-17｜Node局所試験の取得経路検査
 - `research/coordination/source-collection/phase01-D/evidence/2026-12-17-audio-node-access.md` に実エラーと既存4ファイルのSHA照合、比較資料を保存。Node v22.16.0、直接取得DNS失敗、Web raw取得失敗、GitHub API読取成功。上流試験0/15、物理測定0。証拠blob ddbf1c785f035474fa0d7a9ec7fc5c8efd678ddf、commit cd6b00ea182ef01d8078a7743781947cbed859db。次はAPI取得本文をローカルに移送しハッシュ一致後にNode実行。ゲーム変更なし。
+
+
+## 2026-12-17｜音声遅延コード部分局所試験
+- `research/coordination/source-collection/phase01-D/evidence/2026-12-17-audio-partial-node.md` にNode v22.16.0の部分抽出試験2/2成功を保存。証拠blob 3116fadb9c67cf411d505963a72a3120c77ed3ab、commit df1c9c9f22df6eb1439c3208b737c6342ecfcf84。既存MIT原典から3関数と2テストを手動転記、全原典ハッシュ一致未検証。上流全体0/15、物理測定0、新規実ソース保存0。直接raw取得DNS失敗。次は全原典の移送・照合と上流全試験、独立判定fixture・支持脚データ。
