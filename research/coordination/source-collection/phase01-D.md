@@ -139,3 +139,7 @@
 - src/audio-latency-test.js 0f3362ecc879d46f913abccb671df1acc583910d / 17514
 - src/audio-latency-test.d.ts 0f371bcf583f6b18f9ff9adf251215c388eefa64 / 2253
 - 新規 test/core.test.mjs 原典 https://github.com/teasoup90/audio-latency-test/blob/c1330f98e94b80cfda0a46c6ea646ed2143afe36/test/core.test.mjs blob 32495617b743b2a96797a5e641cb561842c7b508、mainに保存し原典全文一致、commit a1a2f97ea57683ea9d303ef31b429ad432b4c1fd。上流15ケース（既知遅延4、雑音・開始オフセット、44.1kHz、無音・雑音・単発拒否、FFT・相関、信号生成2、統計・乱数2）。Node標準node:test/assertを使用、実行コマンド node --test test/core.test.mjs。今回は実行未実施、物理遅延未測定。ブラウザはHTTPS/localhost、ユーザー操作・マイク許可・AudioWorkletが必要。MIT表示を同梱。W3C https://www.w3.org/TR/2026/WD-webaudio-1.1-20260922/ は音声時計と出力遅延推定を区別、https://pmc.ncbi.nlm.nih.gov/articles/PMC13161328/ はMLS往復測定が入出力遅延の和であることを説明。実ゲームの閾値ではない。次はNode実行ログ、独立判定fixture、滑走意図正解。ゲーム本体変更なし。
+
+
+## 2026-12-17｜Node局所試験の取得経路検査
+- `research/coordination/source-collection/phase01-D/evidence/2026-12-17-audio-node-access.md` に実エラーと既存4ファイルのSHA照合、比較資料を保存。Node v22.16.0、直接取得DNS失敗、Web raw取得失敗、GitHub API読取成功。上流試験0/15、物理測定0。証拠blob ddbf1c785f035474fa0d7a9ec7fc5c8efd678ddf、commit cd6b00ea182ef01d8078a7743781947cbed859db。次はAPI取得本文をローカルに移送しハッシュ一致後にNode実行。ゲーム変更なし。
