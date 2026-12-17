@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-17",
+  "revision": "180",
+  "blob": "7dcd0fbcbc04b8d9a20ecb96c1ce344cb55150d5",
+  "environment": "V8 isolate; export adapter and minimal AbortController stub; no browser or rendering",
+  "fixture": "const o=new T.Object3D(),m=new T.AnimationMixer(o),c=new T.AnimationClip(\"success\",1,[new T.NumberKeyframeTrack(\".position[x]\",[0,1],[0,10])]),idle=new T.AnimationClip(\"idle\",1,[new T.NumberKeyframeTrack(\".position[x]\",[0,1],[0,0])]),a=m.clipAction(c),b=m.clipAction(idle);const out=[];const check=(name,actual,expected)=>out.push({name,actual,expected,pass:typeof expected===\"number\"?Math.abs(actual-expected)<1e-6:actual===expected});a.setLoop(T.LoopOnce,1).play();m.update(.25);check(\"success quarter\",o.position.x,2.5);check(\"cached action\",m.clipAction(c)===a,true);a.crossFadeTo(b.reset().play(),.25,false);m.update(.125);check(\"miss blend midpoint\",o.position.x,1.875);m.update(.125);check(\"idle after fade\",o.position.x,0);b.stop();a.reset().setEffectiveWeight(1).setEffectiveTimeScale(1).play();m.update(.25);check(\"restart quarter\",o.position.x,2.5);a.stop();m.uncacheRoot(o);check(\"uncached\",m.existingAction(c)===null,true);return out;",
+  "results": [
+    {
+      "name": "success quarter",
+      "actual": 2.5,
+      "expected": 2.5,
+      "pass": true
+    },
+    {
+      "name": "cached action",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "miss blend midpoint",
+      "actual": 1.875,
+      "expected": 1.875,
+      "pass": true
+    },
+    {
+      "name": "idle after fade",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "restart quarter",
+      "actual": 2.5,
+      "expected": 2.5,
+      "pass": true
+    },
+    {
+      "name": "uncached",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    }
+  ]
+}
