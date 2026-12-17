@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-18",
+  "role": "C",
+  "acquired": [
+    {
+      "path": "research/coordination/source-collection/phase01-C/sources/idb-keyval-6.2.1/LICENCE",
+      "source": "https://github.com/jakearchibald/idb-keyval/blob/v6.2.1/LICENCE",
+      "sha": "e234988309ac5645fdf88a85156381bbb6820dbe",
+      "upstreamSha": "e234988309ac5645fdf88a85156381bbb6820dbe",
+      "commit": "24176459faf3a76150e258aefb2f9b9b07e75f4d",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-C/sources/idb-keyval-6.2.1/src/index.ts",
+      "source": "https://github.com/jakearchibald/idb-keyval/blob/v6.2.1/src/index.ts",
+      "sha": "8467fbec50ed402e16dcb13157b22f987a690711",
+      "upstreamSha": "8467fbec50ed402e16dcb13157b22f987a690711",
+      "commit": "357f64983e0619f245c8dcd8b0e2f496e990aed2",
+      "match": true,
+      "existing": false
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-C/sources/idb-keyval-6.2.1/package.json",
+      "source": "https://github.com/jakearchibald/idb-keyval/blob/v6.2.1/package.json",
+      "sha": "3247c517e6cd9f75469e12cccc7d04a4f984d6e2",
+      "upstreamSha": "3247c517e6cd9f75469e12cccc7d04a4f984d6e2",
+      "commit": "e3b47e72f1e87be3ad6f4962ccd0ac2e6338211d",
+      "match": true,
+      "existing": false
+    }
+  ],
+  "tests": {
+    "environment": "V8; original promisifyRequest function with TS types removed at execution, synthetic request only; no IndexedDB persistence tested",
+    "cases": [
+      {
+        "name": "success result",
+        "actual": 42,
+        "expected": 42,
+        "pass": true
+      },
+      {
+        "name": "abort rejection",
+        "actual": "test-error",
+        "expected": "test-error",
+        "pass": true
+      }
+    ]
+  },
+  "notes": "idb-keyval v6.2.1 Apache-2.0（LICENCE取得）。IndexedDBのget/set/update/del等を設定・スコアや譜面の保持に使う候補。promisifyRequestの成功・abortの例外伝播を合成イベントで実行。https://github.com/jakearchibald/idb-keyval を照合。実IndexedDB保存、データ容量・失敗処理、ブラウザ横断試験は未実施。音源3曲/15譜面を今回取得したものとは数えない。実音源/譜面、採点・ホールド・入力、音量と調整の実試験が残件。"
+}
