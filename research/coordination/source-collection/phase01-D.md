@@ -147,3 +147,13 @@
 
 ## 2026-12-17｜音声遅延コード部分局所試験
 - `research/coordination/source-collection/phase01-D/evidence/2026-12-17-audio-partial-node.md` にNode v22.16.0の部分抽出試験2/2成功を保存。証拠blob 3116fadb9c67cf411d505963a72a3120c77ed3ab、commit df1c9c9f22df6eb1439c3208b737c6342ecfcf84。既存MIT原典から3関数と2テストを手動転記、全原典ハッシュ一致未検証。上流全体0/15、物理測定0、新規実ソース保存0。直接raw取得DNS失敗。次は全原典の移送・照合と上流全試験、独立判定fixture・支持脚データ。
+
+
+## 2026-12-17｜osu!mania 独立リプレイ試験実体
+固定原典 https://github.com/ppy/osu/tree/599445bf1526c71d69cc17f214eac9d1536f9942 。MIT原文確認、著作権/許諾表示保持条件。保存先 phase01-D/sources/osu-mania/ 以下（原典相対パスを保持、全4件main再取得で本文・blob一致）:
+- LICENCE / 1092 B / 9ffcc70c132b8f05cbbc199ca2af257600b40ee3 / commit f8c16a5e5c16034d003f64578f116c8212518fcc
+- osu.Game.Rulesets.Mania.Tests/Mods/TestSceneManiaModSuddenDeath.cs / 2318 B / 15c49ab0a06674a219311659bb3e9bbd8903826a / commit b7ce4ecfb1b89d6cd2f3342cddef23963103db3a
+- osu.Game.Rulesets.Mania.Tests/osu.Game.Rulesets.Mania.Tests.csproj / 708 B / 9c42f72a90865d99a0ef52a9aa5b5d7483cf1b01 / commit d57579a75a91b2a226e9ac1cbfda3db59585f23d
+- osu.TestProject.props / 527 B / 7e87bc54149c5733be5250256b3f376f5741968e / commit 4403e066fecc45f411455f3a81daa11b72f8ecbf
+- phase01-D/fixtures/osu-mania-sudden-death.json / 1165 B / d4d823aec35050ae004a9a8a97dd3d9d9ee7b663 / commit 2ca8d0ddc95cdc89b6409174784689922c9b6b5a / 原典テストから入力・期待値を転記した2ケース、main再取得本文一致。静的文字列照合2/2、ゲーム実行試験0。1000msノートに1020ms押下で失敗状態false、1000–3000msホールドを2000msで解除すると失敗状態trueかつ結果2件。SuddenDeath固有の期待値で通常採点の正解ではない。
+- .NET 10、NUnit 4.6.1、Test SDK 18.10.0、Adapter 6.3.0、osu.Game.TestsとManiaプロジェクト等が必要。依存全体未取得、ブラウザ直接実行不可とみなすのではなく未検証。上流実行0。比較 https://gamescience.jp/2022/Paper/Sasaki_2022.pdf#page=13 は4レーンDFJKのタップ研究、ホールド対象外。https://github.com/ppy/osu/actions/runs/21005378739 は別コミットの上流試験が前処理例外で失敗した記録、今回の固定版の失敗とは断定しない。日本語/英語検索実施。通常得点・コンボ・精度、同時押し、BPM変化、ポーズ、全MISS、支持脚/滑走意図、音声上流試験は残件。ゲーム本体・正本変更なし。
