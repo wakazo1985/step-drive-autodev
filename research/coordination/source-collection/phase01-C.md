@@ -204,3 +204,8 @@
 ## 2026-12-18｜独立ゲームパッド実装 Gamepads.js 1.2.2
 - 原典 https://github.com/FThompson/Gamepads.js/tree/1.2.2 、MIT (Finn Thompson 2019)、表示保持、商用・再配布可。保存先 phase01-C/sources/gamepads-1.2.2/、原典同名パス。取得・再照合: [{"p":"LICENSE","sha":"d905d9c67b855e2f014235434b343d9e211a3991","bytes":1069,"match":true,"commit":"3f8fe75e1b3da81df2d1840a11a6f905dd629d58"},{"p":"gamepads.js","sha":"2ef9faa1d3005f9d91ca36c77d954613afb93a87","bytes":13099,"match":true,"commit":"89b2d83b66fa2bd59b9612c5f8b5f5556b4ddf6d"},{"p":"package.json","sha":"bcb80b3bdd707fe65807fe69734d601ef6094388","bytes":784,"match":true,"commit":"912441a1a8f4e4f8b439699e4fd296f9809dd704"}]
 - navigator.getGamepads() のポーリングで接続・切断を検出する独立候補。Phaserのイベントキュー方式と異なる。package.jsonに実行依存なし、上流test scriptは未実装。ブラウザ実機・切断時の離上・再接続・フォーカス喪失は未検証、採用未決定。固定タグのcommit未確認。音源3曲・15譜面未取得。局所試験0。ゲーム本体変更なし。
+
+
+## 2026-12-18｜Gamepads.js 局所入力試験
+- 既存原典 blob 2ef9faa1d3005f9d91ca36c77d954613afb93a87 をmainから取得しV8で無改変実行。合成navigatorスナップショット7件、期待一致5件、不一致2件。切断時に離上イベントなし、押下状態で再接続時に押下イベントなし。STEP DRIVE側で切断時の入力解除と再接続時の状態同期が必要。正式採用・実機合格ではない。
+- 証拠 `research/coordination/source-collection/phase01-C/evidence/20261218-gamepads-snapshot-test.json` blob 5bf6df1d61bae0f5d8bfb9d4f319fcc8df94ec08、再取得一致 true。比較: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API と https://hakuhin.jp/js/gamepad.html 。フォーカス喪失・実機・音源3曲・15譜面は未検証/未取得。新規ソース・素材0件。ゲーム本体変更なし。
