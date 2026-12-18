@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-18",
+  "source": "research/coordination/source-collection/phase01-C/sources/gamepads-1.2.2/gamepads.js",
+  "blob": "2ef9faa1d3005f9d91ca36c77d954613afb93a87",
+  "environment": "V8 synthetic navigator snapshots; original source executed with injected module and navigator",
+  "cases": [
+    {
+      "name": "connect",
+      "input": [],
+      "expected": [
+        "connect"
+      ],
+      "actual": [
+        "connect"
+      ],
+      "pass": true
+    },
+    {
+      "name": "chord",
+      "input": [
+        12,
+        14
+      ],
+      "expected": [
+        "buttonpress:12",
+        "buttonpress:14"
+      ],
+      "actual": [
+        "buttonpress:12",
+        "buttonpress:14"
+      ],
+      "pass": true
+    },
+    {
+      "name": "held",
+      "input": [
+        12,
+        14
+      ],
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "release",
+      "input": [
+        14
+      ],
+      "expected": [
+        "buttonrelease:12"
+      ],
+      "actual": [
+        "buttonrelease:12"
+      ],
+      "pass": true
+    },
+    {
+      "name": "disconnect while held",
+      "input": null,
+      "expected": [
+        "buttonrelease:14",
+        "disconnect:false"
+      ],
+      "actual": [
+        "disconnect:false"
+      ],
+      "pass": false
+    },
+    {
+      "name": "reconnect held",
+      "input": [
+        14
+      ],
+      "expected": [
+        "connect",
+        "buttonpress:14"
+      ],
+      "actual": [
+        "connect"
+      ],
+      "pass": false
+    },
+    {
+      "name": "release after reconnect",
+      "input": [],
+      "expected": [
+        "buttonrelease:14"
+      ],
+      "actual": [
+        "buttonrelease:14"
+      ],
+      "pass": true
+    }
+  ],
+  "limitations": "No real browser, hardware, focus or audio; expected disconnect release and reconnect press are STEP DRIVE candidate safety requirements, not upstream promises."
+}
