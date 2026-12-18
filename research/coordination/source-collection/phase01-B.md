@@ -247,3 +247,23 @@
 - Packages/VRM10/package.json | blob 540bebbf226b646545de6ab4ec3f61a7daff856b | 826 UTF-16文字
 - Packages/UniGLTF/package.json | blob e4520228ee1d9ade13c17c23a53643692f2b170c | 623 UTF-16文字
 静的検査: [["VRM0 migration flag",true],["VRMA binding",true],["player file picker",false],["dependency version",true]]。Unity 2021.3、Timeline 1.7.6、UniGLTF 0.131.4。Editor専用ファイル選択はWindows Playerで利用不可。実機・VRM実素材・推論未検証。エンジン採用未決定。
+
+
+## 2026-12-18｜01-B Windows Player用VRM選択・差替え原典の追加収集
+- 正本照合：ROADMAP.md a5b51b9bf3451a931edee83c9e7b8c2da57763bc、GAME_REQUIREMENTS.md 7fe2d2c012bc32c3c94018611a7ba7d0be312a5b、A/C/Dの台帳冒頭も取得。旧プロジェクト・ゲーム本体・自動実行設定は変更しない。
+- 比較候補1：UnityStandaloneFileBrowser固定commit 04a5d49ed2545556da8a7192e86c69bd47641f10（MIT）。原典 https://github.com/gkngkc/UnityStandaloneFileBrowser/tree/04a5d49ed2545556da8a7192e86c69bd47641f10 。保存先 phase01-B/sources/unity-standalone-file-browser-04a5d49ed254/。
+- LICENSE.txt｜原典/保存blob 5f7ca9ed1cd2188c34d0585661d115e60980f9a0 / 5f7ca9ed1cd2188c34d0585661d115e60980f9a0｜照合 PASS｜commit 7a7bbb3a36463986f9dd3e0b374faee0a97f009d
+- README.md｜原典/保存blob fad3d1d25db32072ac2905476a703f46a647665b / fad3d1d25db32072ac2905476a703f46a647665b｜照合 PASS｜commit 605c6970b774fce98da667fdd767e8bc5e6ade55
+- Assets/StandaloneFileBrowser/IStandaloneFileBrowser.cs｜原典/保存blob 19c089de8af4c69757ca0e3aee79a0487cf8e19a / 19c089de8af4c69757ca0e3aee79a0487cf8e19a｜照合 PASS｜commit e3faca7f9bd093644581f2234207ad99bd94f764
+- Assets/StandaloneFileBrowser/StandaloneFileBrowser.cs｜原典/保存blob ac2ca5f10e226632cbdd26ef938e9974f4d618b1 / ac2ca5f10e226632cbdd26ef938e9974f4d618b1｜照合 PASS｜commit 43dee267923f911d9a57b68053a823938041048c
+- Assets/StandaloneFileBrowser/StandaloneFileBrowserWindows.cs｜原典/保存blob 2bdb8c2189f640d552011df7e1acf16e1bc05881 / 2bdb8c2189f640d552011df7e1acf16e1bc05881｜照合 PASS｜commit c10a95991ac128300772c3b6c8eba23140dbddad
+- Assets/StandaloneFileBrowser/Sample/BasicSample.cs｜原典/保存blob 77e427f5b9389aaea128bd3e9defb7a0acc0ef9f / 77e427f5b9389aaea128bd3e9defb7a0acc0ef9f｜照合 PASS｜commit 0f29af220c201fd2d6c4e0a52c6c4037edf613fb
+- Assets/StandaloneFileBrowser/Plugins/Ookii.Dialogs.dll.meta｜原典/保存blob 13e560df688aece2538ab3d03b190d1dcc456b00 / 13e560df688aece2538ab3d03b190d1dcc456b00｜照合 PASS｜commit cadc0829aebf45cda46b3c180ff977ce9c58383e
+- Assets/StandaloneFileBrowser/Plugins/System.Windows.Forms.dll.meta｜原典/保存blob f757441dc5a05a210bf28384f690749ff0c2aa96 / f757441dc5a05a210bf28384f690749ff0c2aa96｜照合 PASS｜commit 3a0f5a31c46daf9e1f6f907812440f2c0bf0380e
+- Windows分岐は実在するが、Ookii.Dialogs.dll (133632 bytes, upstream blob a5164a5fe0ba299e0830c5ae3c2c554d2d1113ee) と System.Windows.Forms.dll (3053568 bytes, f6d84752d030eeb41e6a7ed3309a5fe37fabb62f) は依存本体・個別利用条件未確認につき未転載。READMEは旧.NET 2.0互換を指定する一方、https://github.com/gkngkc/UnityStandaloneFileBrowser/pull/76 と https://github.com/gkngkc/UnityStandaloneFileBrowser/issues/114 、https://github.com/gkngkc/UnityStandaloneFileBrowser/issues/50 、https://discussions.unity.com/t/openfiledialog-in-runtime/657380 、https://qiita.com/dynamonda/items/9d0d1a19dec1fc43149e にビルド/起動/依存互換の問題が報告されている。採用保留。
+- 比較候補2（優先検証）：既収集UniVRM v0.131.4の同じバージョン・MIT LICENSE.txt同梱。原典 https://github.com/vrm-c/UniVRM/tree/v0.131.4/Assets/VRM10_Samples/URPSample/Runtime 。保存先 phase01-B/sources/univrm-v0.131.4/。
+- Assets/VRM10_Samples/URPSample/Runtime/UrpSampleUI.cs｜原典/保存blob b952b47866b09c4256cddf1e081efefee0dce048 / b952b47866b09c4256cddf1e081efefee0dce048｜照合 PASS｜commit 9cc30dd860e601c308b447a22da4e5a476d66151
+- Assets/VRM10_Samples/URPSample/Runtime/FileDialogForWindows.cs｜原典/保存blob ebb0f9f04a622bcb8edb751b4de11522084d54e5 / ebb0f9f04a622bcb8edb751b4de11522084d54e5｜照合 PASS｜commit 3e453fbaee02f641983e76a6b6b784c8d3bbe19d
+- 静的検査（保存ソースの原典一致確認後、文字列条件6件）：Windows Player分岐=PASS；Win32 OS標準DLL=PASS；VRM0.x許容=PASS；再読込・表示=PASS；選択取消時に既存モデル維持=FAIL；正しい *.vrm フィルタ=FAIL。合格4/6。Unity Editor限定だった前回の不足に対し、Windows Player分岐からWin32 Comdlg32.dllを直接利用する同版実コードを確保した。SFB固有の追加DLLは不要。ただし、選択取消前に既存モデルを破棄すること、拡張子指定 "vrm" と "*" + ext により "*vrm" となること、256文字バッファ、複数選択フラグ・単一戻り値は制作前の検証/修正対象。実機確認なし。VRM表示/差替えの実動作合格とは扱わない。
+- Aへの引継ぎ：02で両候補のうちUniVRM同版の実ファイルを優先して検証し、03ではVRM0/1、選択取消、非VRM、破損VRM、長い/日本語パス、連続差替え、Mono/IL2CPPビルドの試験を行い、04で同梱条件を確認する。エンジン採用は未決定。既存SimpleVrma.csのEditor限定分岐は未変更。
+- 今回：新規実ファイル10件、原典と保存後の内容・blob照合10/10。Windows実機試験0、AIモデル重み/推論/新規モーション取得0。工程01未合格。次は音楽条件付きAIモデル・実重みと権利、VRM/VRMA実動作検証、足接地・遷移の不足収集。
