@@ -1,5 +1,11 @@
 # STEP DRIVE 工程01→02/03/04 根拠追跡（現時点の未合格を維持）
 
+## 現行PC向け詳細計画の保存・再取得照合（2026-12-18、工程01未合格）
+- `plans/02-production-roadmap.md` blob `180c06c55eead0e8c28d312db6d41f5d1a7518c7`
+- `plans/03-verification-roadmap.md` blob `84e9a6cd0a7dcb031e8b0002f838ca992c7958a6`
+- `plans/04-completion-roadmap.md` blob `9f298b6f8d78a49d8b4cdacf3ff364f968671eba`
+3ファイルともPCゲーム向け改訂本文をmainから再取得して一致。現段階の計画は実物・Windows実行・独立正解不足により採用未確定。
+
 ## 現行の要件照合（2026-12-18）
 正本 ROADMAP.md a5b51b9bf3451a931edee83c9e7b8c2da57763bc、GAME_REQUIREMENTS.md 7fe2d2c012bc32c3c94018611a7ba7d0be312a5b。Windows PC実行ファイルの配布、任意持込楽曲の5難易度譜面・曲別AI振付の自動生成・曲ID/演奏時刻同期・ローカル保存を必須とする。旧ブラウザ検証/配信の合格条件は廃止。現時点の旧参照表は取得/試験の履歴であり、PC版の全要件対応・実機試験・ビルド/配布試験は未合格。下記の旧SHAは当時の証拠を識別するため保持。詳細計画の改訂後も実取得内容が不足しているため01未合格。
 
