@@ -116,5 +116,27 @@
     "independent_arithmetic": "evidence/01-E-functional-results.json",
     "tested_upstream_original": true,
     "runtime": "Node.js only; not browser"
+  },
+  "scope_revision": {
+    "date": "2026-12-18",
+    "platform": "Windows standalone desktop PC game",
+    "browser_game": false,
+    "requirements": [
+      {
+        "path": "ROADMAP.md",
+        "sha": "a5b51b9bf3451a931edee83c9e7b8c2da57763bc"
+      },
+      {
+        "path": "GAME_REQUIREMENTS.md",
+        "sha": "7fe2d2c012bc32c3c94018611a7ba7d0be312a5b"
+      }
+    ],
+    "arbitrary_local_audio_import": true,
+    "chart_difficulties_per_song": 5,
+    "music_conditioned_full_body_ai_choreography": true,
+    "shared_song_timeline": true,
+    "songs_and_charts": "3 legal tracks and 15 auto-generated charts are minimum validation inputs, not a fixed song library",
+    "previous_roots": "roots retain the evidence acquisition context; platform fit is unverified for previous web code",
+    "windows_desktop_verified": false
   }
 }
