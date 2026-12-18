@@ -209,3 +209,8 @@
 ## 2026-12-18｜Gamepads.js 局所入力試験
 - 既存原典 blob 2ef9faa1d3005f9d91ca36c77d954613afb93a87 をmainから取得しV8で無改変実行。合成navigatorスナップショット7件、期待一致5件、不一致2件。切断時に離上イベントなし、押下状態で再接続時に押下イベントなし。STEP DRIVE側で切断時の入力解除と再接続時の状態同期が必要。正式採用・実機合格ではない。
 - 証拠 `research/coordination/source-collection/phase01-C/evidence/20261218-gamepads-snapshot-test.json` blob 5bf6df1d61bae0f5d8bfb9d4f319fcc8df94ec08、再取得一致 true。比較: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API と https://hakuhin.jp/js/gamepad.html 。フォーカス喪失・実機・音源3曲・15譜面は未検証/未取得。新規ソース・素材0件。ゲーム本体変更なし。
+
+
+## 2026-12-18｜A引継ぎ：SRGL 判定・音声同期原典
+- 固定commit d6daef16a447e0e64d9b0e9510a19fdbb43294dd https://github.com/joung2321/SRGL/tree/d6daef16a447e0e64d9b0e9510a19fdbb43294dd 。MIT原文を含む6ファイル保存、main blob照合6/6。保存先 phase01-C/sources/srgl-d6daef16/ 。LICENSE bbea71a7c9301755bebad9dc528d099fd463a2a2; SongPlayer.cs 7890ee53abbcf91e6724ad9e1a05a5badaeb6a96; JudgementQueue.cs b8da5a574eda68b9821b683401d1db064b5750f0; TimingWindow.cs bb0997a12a95bb50be8533924afea015b76511f4; LongNoteJudgementStrategy.cs 70d99b2eb37d78d8a1aef1a0089ca16335107cc3; TapNoteJudgementStrategy.cs ffbffa86699130ca56946021304f0e219eaf4b85。
+- Godot 4.6 .NET、Windows向け候補、2D専用。キュー先頭判定で最寄り選択ではない。ホールド再押下・離上判定なし。音声ドリフト補正あり。依存未完、実行試験0、採用未確定。A向け共有記録であり直接受領未確認。音源3曲・15譜面・SE、VFX依存残件。工程01未合格。
