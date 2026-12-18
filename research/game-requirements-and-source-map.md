@@ -1,6 +1,11 @@
 # STEP DRIVE 01 必須機能と実取得の対応（暫定）
 
-正本：[{"path":"ROADMAP.md","sha":"9ed58df06c531c5ab382bed6e9f5977aca71c9bb"},{"path":"GAME_REQUIREMENTS.md","sha":"c72bf6475fd8db5e23f8f386c0bb5fcab0822114"}]
+## 現行の製品要件（2026-12-18）
+- 正本 ROADMAP.md a5b51b9bf3451a931edee83c9e7b8c2da57763bc、GAME_REQUIREMENTS.md 7fe2d2c012bc32c3c94018611a7ba7d0be312a5b。対象はWindows PC実行ファイルで起動するデスクトップゲーム。以前のWeb関連実ソース・試験記録は取得証拠として保持し、PC向け採用可否は未確認。Web実機動作・静的配信を合格条件にしない。
+- 任意のローカル音源の読込・解析（拍/オンセット/構造）、曲ID・共通演奏時刻による5難易度自動譜面と曲別AI振付の生成・同期・ローカル保存/再利用を必須とする。3曲15譜面は最低検証対象。Windows対応エンジン・VRM・推論重み・PC音声/入力・ビルド・配布・実機の検証証拠は不足。
+- 以下は前回の取得状況と局所試験の履歴。実取得物のPC適用確認と現在の要件への対応をABCD収集後に更新する。
+
+当時の正本：[{"path":"ROADMAP.md","sha":"9ed58df06c531c5ab382bed6e9f5977aca71c9bb"},{"path":"GAME_REQUIREMENTS.md","sha":"c72bf6475fd8db5e23f8f386c0bb5fcab0822114"}]
 
 取得済みソースの実blob SHA（モデル・曲・重みの取得済みを意味しない）：
 
@@ -24,12 +29,12 @@
 |ダンスの自然さ|`research/quality-methods.md` (評価式の調査のみ)|全身参照振付・接地意図独立正解・映像比較なし|
 |楽曲・SE|`research/source-examples/hyak-bgm/` にCC0原文＋生成ソース3曲（180/200/210BPM）|生成コード5ファイル取得済み。WAV/MP3実ファイル0件・SE0件・生成実行0件|
 |ゲーム画面・カメラ・背景・照明|`research/source-examples/three-vrm/basic.html` (af7f380d)|ブラウザ描画参考例のみ。全身＋4レーン完成UIなし|
-|ブラウザ・公開環境|`plans/04-completion-roadmap.md` (d6814191)|公開条件の計画のみ。実WebGL・CORS・WASM・配信試験なし|
+|Windows PCビルド・配布環境|`plans/04-completion-roadmap.md`（PC向け改訂）|Windows実行ファイル/依存・クリーン環境起動・配布物読込は未検証。旧Web配信は対象外|
 |譜面と操作の正解|`tests/fixtures/stepfever-judgment-engine-node.json` (4c51c8a2), `evidence/01-E-functional-results.json` (629b8b29)|判定関数Node13PASS・E再計算13PASS。hold/同時押し/曲終了正解なし|
 |VRoidの正しい身体動作|未確保：独立接地/支持脚/滑走意図ラベル＋VRM0/1モーション対|性能と身体自然さは未検証|
 |音楽とダンスの同期|未確保：拍付き実音楽＋同期付き全身モーション・期待着拍|独立同期実測0件|
 |足滑り・自然さ・性能|`research/source-examples/kimodo/foot_skate.py` (2e1b77c8), `research/quality-methods.md`|式の調査と局所算術再現あり。製品閾値は未設定、独立正解不足|
-|独立したブラウザ検証|未確保：Playwright等の実ブラウザ環境・入力再生ログ・実VRM|Node局所試験をブラウザ成功としない|
+|独立したWindows PC検証|未確保：実機テストランナー・入力再生ログ・実VRM・GPU/音声/ゲームパッド・実行ファイル|Nodeやブラウザ局所試験をWindows PC実機成功としない|
 |公開・権利監査|`research/licenses-and-compatibility.md` (be4758f3), `hyak-bgm/LICENSE.txt` (6b10969f)|取得コードMIT/Apacheと3曲生成ソースCC0の原文あり。素材本体・AI重み権利未監査|
 |`plans/02-production-roadmap.md`|`plans/02-production-roadmap.md` (6e6d3ebc)|存在・部分詳細、実取得素材への追記が必要。工程02は未着手|
 |`plans/03-verification-roadmap.md`|`plans/03-verification-roadmap.md` (90383d2e)|存在・部分詳細、独立期待値・実動作条件を補完要。工程03は未着手|
@@ -40,7 +45,7 @@
 |03 検証|工程03の本体総合検証には未着手|工程01未完了のため着手禁止|
 |04 完成|工程04の公開には未着手|工程01未完了のため着手禁止|
 
-未充足：実VRM0/1、全身モーション、AI重み、3曲、15譜面、SE、独立支持脚正解、実ブラウザ試験。各行を採用済み扱いしない。
+未充足：実VRM0/1、全身モーション、AI重み、3曲、15譜面、SE、独立支持脚正解、Windows PC実機・ビルド/配布試験・任意楽曲の生成/同期。各行を採用済み扱いしない。
 
 
 ## 2026-12-16 A実証更新
