@@ -1,0 +1,353 @@
+{
+  "verified_commit": "a71030b3a0a6af7f1bb8f949979eb3aa0ccac5b2",
+  "main_at_readback": "3e453fbaee02f641983e76a6b6b784c8d3bbe19d",
+  "tree_blob_check": [
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/LICENSE.md",
+      "expected": "05519693673e35cc80bba699e69af3de1d9886d7",
+      "actual": "05519693673e35cc80bba699e69af3de1d9886d7",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/README.md",
+      "expected": "d0d7c9df5c1d9529a188e4156bbb8c95d0f57f05",
+      "actual": "d0d7c9df5c1d9529a188e4156bbb8c95d0f57f05",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/conductor.gd",
+      "expected": "c703fa106731f25f984bb3aab95b93038fa499ca",
+      "actual": "c703fa106731f25f984bb3aab95b93038fa499ca",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/conductor.gd.uid",
+      "expected": "d597f5a7bfe9708ae641434c2e9fc5d1c20bb997",
+      "actual": "d597f5a7bfe9708ae641434c2e9fc5d1c20bb997",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/metronome.gd",
+      "expected": "bde6b5a359974db4265e843b68b3f5e4ebbdf2d2",
+      "actual": "bde6b5a359974db4265e843b68b3f5e4ebbdf2d2",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/metronome.gd.uid",
+      "expected": "222a78fe922667b62979d7a3ef3c40712ac06e04",
+      "actual": "222a78fe922667b62979d7a3ef3c40712ac06e04",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/note_manager.gd",
+      "expected": "a658aa2585d011d2bc36582d9ddfd28f6b6939df",
+      "actual": "a658aa2585d011d2bc36582d9ddfd28f6b6939df",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/note_manager.gd.uid",
+      "expected": "4b341530020b6e28636e4a67c3fa689dd294e1d8",
+      "actual": "4b341530020b6e28636e4a67c3fa689dd294e1d8",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/play_stats.gd",
+      "expected": "46a48e88ee345cb6f79b07794b48ec7d5a516a82",
+      "actual": "46a48e88ee345cb6f79b07794b48ec7d5a516a82",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/play_stats.gd.uid",
+      "expected": "a573378e2ff683d00ddcaf3384ac402ab4ba6d5e",
+      "actual": "a573378e2ff683d00ddcaf3384ac402ab4ba6d5e",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/globals/enums.gd",
+      "expected": "a8964819334c221559dcd140103e577d75a63b23",
+      "actual": "a8964819334c221559dcd140103e577d75a63b23",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/globals/enums.gd.uid",
+      "expected": "72ff4414bbd6e9edcb9e3d995b2ce10353b1c9db",
+      "actual": "72ff4414bbd6e9edcb9e3d995b2ce10353b1c9db",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/globals/global_settings.gd",
+      "expected": "71d941e537a3eb205cc0e6e7685b0dda5139241f",
+      "actual": "71d941e537a3eb205cc0e6e7685b0dda5139241f",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/globals/global_settings.gd.uid",
+      "expected": "ee9c4456fe5333142547c5dc36a33bd49da08fa2",
+      "actual": "ee9c4456fe5333142547c5dc36a33bd49da08fa2",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/globals/one_euro_filter.gd",
+      "expected": "a8b865dea154d12d358fd0fec0f721ff385e8e0e",
+      "actual": "a8b865dea154d12d358fd0fec0f721ff385e8e0e",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/globals/one_euro_filter.gd.uid",
+      "expected": "252abbbfa05f21de1c55f3c0adb6a80c9a80579d",
+      "actual": "252abbbfa05f21de1c55f3c0adb6a80c9a80579d",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/objects/guide/guide.gd",
+      "expected": "2b8033cff020b0b478afedc7566c6025e21a13ed",
+      "actual": "2b8033cff020b0b478afedc7566c6025e21a13ed",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/objects/guide/guide.gd.uid",
+      "expected": "080a968d3475c51892ebfdcf5ecb9d567073d9e7",
+      "actual": "080a968d3475c51892ebfdcf5ecb9d567073d9e7",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/objects/guide/guide.tscn",
+      "expected": "fb5d7429f0b21dc356a776ac3683aa2b90fe8566",
+      "actual": "fb5d7429f0b21dc356a776ac3683aa2b90fe8566",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/objects/note/note.gd",
+      "expected": "aac8449d38c8b0d65c1ecdea33131ecb5e8e8a00",
+      "actual": "aac8449d38c8b0d65c1ecdea33131ecb5e8e8a00",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/objects/note/note.gd.uid",
+      "expected": "d7db7aefa0a5dcd55c4bcf94bf3916e4994cd5dd",
+      "actual": "d7db7aefa0a5dcd55c4bcf94bf3916e4994cd5dd",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/objects/note/note.tscn",
+      "expected": "a5ad586f48b854284fd472165245c14d4c661722",
+      "actual": "a5ad586f48b854284fd472165245c14d4c661722",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/project.godot",
+      "expected": "2bdca97bb37f7594a9906fad8628db16e1162508",
+      "actual": "2bdca97bb37f7594a9906fad8628db16e1162508",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/scenes/main/main.gd",
+      "expected": "602f177166a66da0873937b77fe730cbcb81e5a1",
+      "actual": "602f177166a66da0873937b77fe730cbcb81e5a1",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/scenes/main/main.gd.uid",
+      "expected": "801884673e527b5f57a2b16344f44ea2e275fc69",
+      "actual": "801884673e527b5f57a2b16344f44ea2e275fc69",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/scenes/main/main.tscn",
+      "expected": "2c15480b61745d15b5d36e387794c1b640c78030",
+      "actual": "2c15480b61745d15b5d36e387794c1b640c78030",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/scenes/main/pause_handler.gd",
+      "expected": "791474457f1760ece0fb5bec5b1f0c875e912f30",
+      "actual": "791474457f1760ece0fb5bec5b1f0c875e912f30",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/scenes/main/pause_handler.gd.uid",
+      "expected": "1358245b8fd611adf3ae0c42b4eec0423608d619",
+      "actual": "1358245b8fd611adf3ae0c42b4eec0423608d619",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/loading/runtime_save_load/README.md",
+      "expected": "44b4b6f98d3d1e6fa69e205509832ce13cd9adfd",
+      "actual": "44b4b6f98d3d1e6fa69e205509832ce13cd9adfd",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/loading/runtime_save_load/project.godot",
+      "expected": "cd112235cb58e64cd5efcef39e4d1cbafae46c69",
+      "actual": "cd112235cb58e64cd5efcef39e4d1cbafae46c69",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/loading/runtime_save_load/runtime_save_load.gd",
+      "expected": "f904e12724acc2eda3867777fbf398df857c6e05",
+      "actual": "f904e12724acc2eda3867777fbf398df857c6e05",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/loading/runtime_save_load/runtime_save_load.gd.uid",
+      "expected": "9538aa2690eaa5ed975ca5011254daa1e2b56668",
+      "actual": "9538aa2690eaa5ed975ca5011254daa1e2b56668",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/loading/runtime_save_load/runtime_save_load.tscn",
+      "expected": "322951c43ef9fa6efff79d21f8ba49ed42a22365",
+      "actual": "322951c43ef9fa6efff79d21f8ba49ed42a22365",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/SOURCE_MANIFEST.json",
+      "expected": "46a323a0eea4b0bf4af1ba446e4f1ab04c90ce9e",
+      "actual": "46a323a0eea4b0bf4af1ba446e4f1ab04c90ce9e",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio.json",
+      "expected": "28e3a4e369145bfe5b220494a708044374be2bf7",
+      "actual": "28e3a4e369145bfe5b220494a708044374be2bf7",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio.log",
+      "expected": "f9f02de4b8542a873fe2f7e5f956fad33659bbdd",
+      "actual": "f9f02de4b8542a873fe2f7e5f956fad33659bbdd",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio-test.gd",
+      "expected": "650b5035ef92455ac565d340635c3a643e7cfca5",
+      "actual": "650b5035ef92455ac565d340635c3a643e7cfca5",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio-reproduce.sh",
+      "expected": "694071ff9c94aa9e2b49cecec2fc82453e4886f6",
+      "actual": "694071ff9c94aa9e2b49cecec2fc82453e4886f6",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio-fixtures/unsupported.ogg",
+      "expected": "8516dd9f5140de28d8b0403736256231b6ac5d30",
+      "actual": "8516dd9f5140de28d8b0403736256231b6ac5d30",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio-fixtures/broken.wav",
+      "expected": "1e8a04d3ee2b3a89274cd226cf3935617817264b",
+      "actual": "1e8a04d3ee2b3a89274cd226cf3935617817264b",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio-fixtures/input.ogg",
+      "expected": "6a36e161d92cf776107612a0e8d28c732fadfecb",
+      "actual": "6a36e161d92cf776107612a0e8d28c732fadfecb",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio-fixtures/input.mp3",
+      "expected": "49c4d7a15f07cb0af47ac79ee5e8f9e265380a20",
+      "actual": "49c4d7a15f07cb0af47ac79ee5e8f9e265380a20",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio-fixtures/input.wav",
+      "expected": "22ce1070c8394c0b498458ffa7ccc9aeb6310efd",
+      "actual": "22ce1070c8394c0b498458ffa7ccc9aeb6310efd",
+      "match": true
+    },
+    {
+      "path": "plans/02-production-roadmap.md",
+      "expected": "6f9b02cfd64a281f746f96cb927012ccc29c4ed3",
+      "actual": "6f9b02cfd64a281f746f96cb927012ccc29c4ed3",
+      "match": true
+    },
+    {
+      "path": "plans/03-verification-roadmap.md",
+      "expected": "43df60537cfb44bce50ae22dabd573e03435fb66",
+      "actual": "43df60537cfb44bce50ae22dabd573e03435fb66",
+      "match": true
+    },
+    {
+      "path": "plans/04-completion-roadmap.md",
+      "expected": "09e5acf9cb899c7a506d9cdeb93fa8e9a8e5a198",
+      "actual": "09e5acf9cb899c7a506d9cdeb93fa8e9a8e5a198",
+      "match": true
+    },
+    {
+      "path": "research/game-requirements-and-source-map.md",
+      "expected": "59fe8f7ae88f37bb2d49c7f3183b43a05906d786",
+      "actual": "59fe8f7ae88f37bb2d49c7f3183b43a05906d786",
+      "match": true
+    },
+    {
+      "path": "evidence/01-roadmap-traceability.md",
+      "expected": "64851cd8325bda28be4acf08621e73726ae3f3ff",
+      "actual": "64851cd8325bda28be4acf08621e73726ae3f3ff",
+      "match": true
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A.md",
+      "expected": "4a68186f7d80197ad7526e6edfd072bf05d76f72",
+      "actual": "4a68186f7d80197ad7526e6edfd072bf05d76f72",
+      "match": true
+    }
+  ],
+  "text_readback": [
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/conductor.gd",
+      "match": true,
+      "sha": "c703fa106731f25f984bb3aab95b93038fa499ca"
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/loading/runtime_save_load/runtime_save_load.gd",
+      "match": true,
+      "sha": "f904e12724acc2eda3867777fbf398df857c6e05"
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/SOURCE_MANIFEST.json",
+      "match": true,
+      "sha": "46a323a0eea4b0bf4af1ba446e4f1ab04c90ce9e"
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio.json",
+      "match": true,
+      "sha": "28e3a4e369145bfe5b220494a708044374be2bf7"
+    },
+    {
+      "path": "plans/02-production-roadmap.md",
+      "match": true,
+      "sha": "6f9b02cfd64a281f746f96cb927012ccc29c4ed3"
+    },
+    {
+      "path": "plans/03-verification-roadmap.md",
+      "match": true,
+      "sha": "43df60537cfb44bce50ae22dabd573e03435fb66"
+    },
+    {
+      "path": "plans/04-completion-roadmap.md",
+      "match": true,
+      "sha": "09e5acf9cb899c7a506d9cdeb93fa8e9a8e5a198"
+    },
+    {
+      "path": "research/game-requirements-and-source-map.md",
+      "match": true,
+      "sha": "59fe8f7ae88f37bb2d49c7f3183b43a05906d786"
+    },
+    {
+      "path": "evidence/01-roadmap-traceability.md",
+      "match": true,
+      "sha": "64851cd8325bda28be4acf08621e73726ae3f3ff"
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-A.md",
+      "match": true,
+      "sha": "4a68186f7d80197ad7526e6edfd072bf05d76f72"
+    }
+  ],
+  "scope": "全49ファイルGit blob一致。10テキスト全文再取得一致。製品合格/Windows実機合格ではない。"
+}
