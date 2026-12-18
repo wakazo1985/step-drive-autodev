@@ -238,3 +238,12 @@
 - 反証と独立補足: https://github.com/V-Sekai/godot-vrm/issues/142 はVRMA未実装、https://github.com/V-Sekai/godot-vrm/issues/143 はVRM1 springBone stiffness読込キー問題、 https://github.com/AzPepoze/godot-vrm は保守継続forkだが固定版・実コード・ライセンス比較未了。 https://github.com/vrm-c/UniVRM はUnityの別候補。 https://github.com/Stanford-TML/EDGE は音楽入力のAIモーション候補でWindows公式未対応、重み本体未取得。いずれも採用確定ではない。
 - 今回の取得: 正本2件＋台帳、上流固定テキスト原典4件、実ファイル新規保存4件、保存後照合4/4。静的試験3件（PASS 2、FAIL 1）。Windows実機・VRM0/1表示・VRMA再生・AI推論・実重み取得は0件、未検証。ゲーム本体・正本・自動実行設定は変更なし。
 - 次の具体的不足: (a) Godot VRMA読込の実装済み代替（独立addons/vrmaまたはUniVRM）を固定commit/権利と実VRMAで調査、(b) 正規VRM0.x/1.0モデルの権利確定と取得、(c) EDGEのWindows依存と実重み取得、曲別の生成結果、(d) Foot IK・支持脚独立正解、(e) 高負荷モデルのWindows実動作。工程01を継続、02へ移行禁止。
+
+
+## 2026-12-18 UniVRM v0.131.4 保存照合・静的検査
+原典 https://github.com/vrm-c/UniVRM/tree/v0.131.4 （MIT、LICENSE同梱）。保存先 research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/ 。
+- LICENSE.txt | blob f0e7895df8f8107b6e17b44d3b86bb9aefb55666 | 1134 UTF-16文字
+- Assets/VRM10_Samples/SimpleVrma/SimpleVrma.cs | blob dcd4660e0fee09b38a3ef6a65069e6c50f3eeeac | 1699 UTF-16文字
+- Packages/VRM10/package.json | blob 540bebbf226b646545de6ab4ec3f61a7daff856b | 826 UTF-16文字
+- Packages/UniGLTF/package.json | blob e4520228ee1d9ade13c17c23a53643692f2b170c | 623 UTF-16文字
+静的検査: [["VRM0 migration flag",true],["VRMA binding",true],["player file picker",false],["dependency version",true]]。Unity 2021.3、Timeline 1.7.6、UniGLTF 0.131.4。Editor専用ファイル選択はWindows Playerで利用不可。実機・VRM実素材・推論未検証。エンジン採用未決定。
