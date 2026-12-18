@@ -1,0 +1,57 @@
+{
+  "source": "https://github.com/ekza-space/ekza-studio/blob/b7e3e92f25d2656caace50c0869aeef0d562dbf3/fixtures/models/polybot-truth.json",
+  "blob": "321fa895fc39a0dec77b44c2caf04665d40e483b",
+  "bytes": 45610,
+  "tests": [
+    [
+      "point mapping",
+      true
+    ],
+    [
+      "dominant joint mapping",
+      true
+    ],
+    [
+      "pose bone sets",
+      true
+    ],
+    [
+      "finite joint coordinates",
+      true
+    ]
+  ],
+  "points": 1184,
+  "vertexCount": 1722,
+  "joints": 55,
+  "poses": [
+    "apose",
+    "tpose"
+  ],
+  "sample": {
+    "apose": {
+      "leftUpperArm": [
+        0.134943,
+        0.623179,
+        0.014056
+      ],
+      "leftLowerArm": [
+        0.229042,
+        0.550399,
+        0.016191
+      ]
+    },
+    "tpose": {
+      "leftUpperArm": [
+        0.134943,
+        0.623179,
+        0.014056
+      ],
+      "leftLowerArm": [
+        0.253922,
+        0.623179,
+        0.014056
+      ]
+    }
+  },
+  "scope": "JSON structural checks only; no retarget or contact validation"
+}
