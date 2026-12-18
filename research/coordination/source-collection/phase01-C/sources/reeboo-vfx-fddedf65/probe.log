@@ -1,0 +1,13 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+CASE packed_scene_load PASS
+CASE five_particle_layers PASS
+CASE one_light PASS
+CASE one_shot PASS
+CASE duration_default PASS
+CASE duration_at_2x PASS
+CASE replay_cancels_first_finish PASS
+CASE second_play_finishes_once PASS
+CASE autoplay_autofree PASS
+CASE stop_autofree PASS
+RESULT 10/10
