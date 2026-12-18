@@ -224,3 +224,17 @@
 ## 2026-12-18 09時台｜Polybot A/T pose fixture
 - research/coordination/source-collection/phase01-B/fixtures/polybot-truth.json: 原典 https://github.com/ekza-space/ekza-studio/blob/b7e3e92f25d2656caace50c0869aeef0d562dbf3/fixtures/models/polybot-truth.json 、blob 321fa895fc39a0dec77b44c2caf04665d40e483b、45610文字、CC0 1.0、Polygonal Mind由来、権利資料 assets/ekza-models/LICENSES.md。原典blob一致。原典記載SHA256 13f9410c9622db7ae811ca23a1bf23819fc8a432f146f1c869432b3f1a5bec48（実測未実施）。JSON、m、+Z、1184点、1722頂点対応、55関節ラベル、A/Tポーズ各31 humanoid関節。骨格差・初期姿勢の比較用、接地の独立正解ではない。
 - research/coordination/source-collection/phase01-B/evidence/polybot-truth-20261218.json: blob 03738b2b9df8a59c6d0e1658d14715007274a7fe、commit 8c90fc807f1ae8e90ad0d4c53d85ea9a12c51bf6。main再取得済み、構造試験4/4成功。実VRM再生・リターゲット・接地未検証。初回保存直後の取得404は再取得で解消。Seed-san、AI重み、12振付、反転中断対策は未完。
+
+
+## 2026-12-18｜Godot Windows VRM対応・VRMA未実装の固定ソース検証
+- 最新正本 ROADMAP.md blob a5b51b9bf3451a931edee83c9e7b8c2da57763bc と GAME_REQUIREMENTS.md を取得確認。既存台帳 blob 73a8cb5070d67bfdad6bf0724891e51a302022d3 から、未蓄積の Windows PC 向け Godot-VRM 固定実装を優先。旧danceは使用せず。
+- 原典 V-Sekai/godot-vrm 固定commit e15199f980064028bfa4fbee5e70dddb82dd55c3（commit API committer date 2026-07-08T17:19:01Z）。MIT LICENSE にも「sample .vrm は別ライセンス」と明記。Godot 4.0+向け、VRM 0.x 読込時にVRM1相当の骨格名へ変換、VRM1読込、MToon、表情アニメーション、springBoneがREADMEに記載。商用・再配布はMIT許諾文保持の範囲、サンプルモデルの権利は別途確認。
+- 原典4件を無改変で保存しmainから再取得、全4件で全文一致・原典blob一致。すべて `research/coordination/source-collection/phase01-B/sources/godot-vrm-e15199f98006/` 以下。
+  1. `LICENSE` blob cb069513d91663ea991745a1f7df52a0317d3229、commit a4b33826f3641bbc302b8a9253528847850fbaa5。原典 https://github.com/V-Sekai/godot-vrm/blob/e15199f980064028bfa4fbee5e70dddb82dd55c3/LICENSE
+  2. `addons/vrm/README.md` blob ba8efdb4bec7e9dd631190705d1f69d4f624a3f2、commit 3532a3bc1f71fd56cebc0b17c89615bd6282600d。原典 https://github.com/V-Sekai/godot-vrm/blob/e15199f980064028bfa4fbee5e70dddb82dd55c3/addons/vrm/README.md
+  3. `addons/vrm/1.0/VRMC_vrm_animation.gd` blob c730cb01a14695a1abf080136a7cb789bf0b9169、commit 8ebd9214d0883f1481c2daa2030b59e7960f38c8。原典 https://github.com/V-Sekai/godot-vrm/blob/e15199f980064028bfa4fbee5e70dddb82dd55c3/addons/vrm/1.0/VRMC_vrm_animation.gd
+  4. `addons/vrm/1.0/VRMC_vrm.gd` blob 868caa9b92c5364ad529c620655d78852a3b69cb、commit 30a37d76edb9fa92c32ca699db925af83c294d7a。原典 https://github.com/V-Sekai/godot-vrm/blob/e15199f980064028bfa4fbee5e70dddb82dd55c3/addons/vrm/1.0/VRMC_vrm.gd
+- 局所静的試験: (1) READMEのVRM0/VRM1対応明記 PASS、(2) `VRMC_vrm.gd` の `_import_preflight` / `_import_post` 関数確認 PASS、(3) VRMA実装確認 FAIL（`VRMC_vrm_animation.gd` は `@tool\nextends GLTFDocumentExtension\n\npass` のみ）。VRMAは未実装として扱い、既存のCC0 dance.vrma/idle.vrmaをGodotで読めると断言しない。上流READMEは VRMC_node_constraint とretarget併用に既知の不具合、およびspringbone最適化未完を明記。
+- 反証と独立補足: https://github.com/V-Sekai/godot-vrm/issues/142 はVRMA未実装、https://github.com/V-Sekai/godot-vrm/issues/143 はVRM1 springBone stiffness読込キー問題、 https://github.com/AzPepoze/godot-vrm は保守継続forkだが固定版・実コード・ライセンス比較未了。 https://github.com/vrm-c/UniVRM はUnityの別候補。 https://github.com/Stanford-TML/EDGE は音楽入力のAIモーション候補でWindows公式未対応、重み本体未取得。いずれも採用確定ではない。
+- 今回の取得: 正本2件＋台帳、上流固定テキスト原典4件、実ファイル新規保存4件、保存後照合4/4。静的試験3件（PASS 2、FAIL 1）。Windows実機・VRM0/1表示・VRMA再生・AI推論・実重み取得は0件、未検証。ゲーム本体・正本・自動実行設定は変更なし。
+- 次の具体的不足: (a) Godot VRMA読込の実装済み代替（独立addons/vrmaまたはUniVRM）を固定commit/権利と実VRMAで調査、(b) 正規VRM0.x/1.0モデルの権利確定と取得、(c) EDGEのWindows依存と実重み取得、曲別の生成結果、(d) Foot IK・支持脚独立正解、(e) 高負荷モデルのWindows実動作。工程01を継続、02へ移行禁止。
