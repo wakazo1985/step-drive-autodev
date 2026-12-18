@@ -1,5 +1,11 @@
 # STEP DRIVE 01 必須機能と実取得の対応（暫定）
 
+## 現行PC向け詳細計画の保存・再取得照合（2026-12-18、工程01未合格）
+- `plans/02-production-roadmap.md` blob `180c06c55eead0e8c28d312db6d41f5d1a7518c7`
+- `plans/03-verification-roadmap.md` blob `84e9a6cd0a7dcb031e8b0002f838ca992c7958a6`
+- `plans/04-completion-roadmap.md` blob `9f298b6f8d78a49d8b4cdacf3ff364f968671eba`
+3ファイルともPCゲーム向け改訂本文をmainから再取得して一致。現段階の計画は実物・Windows実行・独立正解不足により採用未確定。
+
 ## 現行の製品要件（2026-12-18）
 - 正本 ROADMAP.md a5b51b9bf3451a931edee83c9e7b8c2da57763bc、GAME_REQUIREMENTS.md 7fe2d2c012bc32c3c94018611a7ba7d0be312a5b。対象はWindows PC実行ファイルで起動するデスクトップゲーム。以前のWeb関連実ソース・試験記録は取得証拠として保持し、PC向け採用可否は未確認。Web実機動作・静的配信を合格条件にしない。
 - 任意のローカル音源の読込・解析（拍/オンセット/構造）、曲ID・共通演奏時刻による5難易度自動譜面と曲別AI振付の生成・同期・ローカル保存/再利用を必須とする。3曲15譜面は最低検証対象。Windows対応エンジン・VRM・推論重み・PC音声/入力・ビルド・配布・実機の検証証拠は不足。
