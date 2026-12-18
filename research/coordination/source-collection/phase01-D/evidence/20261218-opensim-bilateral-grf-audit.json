@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-18",
+  "role": "D",
+  "phase": "01",
+  "source_repository": "opensim-org/opensim-core",
+  "fixed_commit": "7e60ab548bd77562a78d1fdac1447a7bec64c17f",
+  "sources": [
+    {
+      "path": "Applications/CMC/tests/resources/subject01_walk1_grf.mot",
+      "git_blob_sha": "9436f1fbf9906b5ca602b067bec61b1c69bc6901",
+      "characters": 68066,
+      "url": "https://github.com/opensim-org/opensim-core/blob/7e60ab548bd77562a78d1fdac1447a7bec64c17f/Applications/CMC/tests/resources/subject01_walk1_grf.mot"
+    },
+    {
+      "path": "Applications/CMC/tests/resources/subject01_walk1_ik.mot",
+      "git_blob_sha": "3921d98647f24c1607f9acd1575c8c273ae9b884",
+      "characters": 207262,
+      "url": "https://github.com/opensim-org/opensim-core/blob/7e60ab548bd77562a78d1fdac1447a7bec64c17f/Applications/CMC/tests/resources/subject01_walk1_ik.mot"
+    },
+    {
+      "path": "Applications/CMC/tests/resources/subject01_externalForces.xml",
+      "git_blob_sha": "27598549852d2c4902f6a09384a01283b6a9b4f6",
+      "characters": 3184,
+      "url": "https://github.com/opensim-org/opensim-core/blob/7e60ab548bd77562a78d1fdac1447a7bec64c17f/Applications/CMC/tests/resources/subject01_externalForces.xml"
+    },
+    {
+      "path": "Applications/CMC/tests/resources/subject01_Setup_CMC.xml",
+      "git_blob_sha": "c4054c3141c20503e9a77461b6e0219d17cc98fe",
+      "characters": 4443,
+      "url": "https://github.com/opensim-org/opensim-core/blob/7e60ab548bd77562a78d1fdac1447a7bec64c17f/Applications/CMC/tests/resources/subject01_Setup_CMC.xml"
+    },
+    {
+      "path": "LICENSE.txt",
+      "git_blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "characters": 11358,
+      "url": "https://github.com/opensim-org/opensim-core/blob/7e60ab548bd77562a78d1fdac1447a7bec64c17f/LICENSE.txt"
+    },
+    {
+      "path": "NOTICE",
+      "git_blob_sha": "5b0ae88a40d6287e64aea1e4aafa0717f3e71234",
+      "characters": 3869,
+      "url": "https://github.com/opensim-org/opensim-core/blob/7e60ab548bd77562a78d1fdac1447a7bec64c17f/NOTICE"
+    }
+  ],
+  "external_documentation": [
+    "https://opensimconfluence.atlassian.net/wiki/spaces/OpenSim/pages/53086215/Gait%2B2392%2Band%2B2354%2BModels",
+    "https://opensimconfluence.atlassian.net/wiki/spaces/OpenSim/pages/53089415",
+    "https://opensimconfluence.atlassian.net/wiki/spaces/OpenSim33/pages/53674342/www.atlassian.com",
+    "https://opensimconfluence.atlassian.net/wiki/spaces/OpenSim/pages/53088203"
+  ],
+  "rights": "Apache-2.0 API license and NOTICE inspected. Experimental human data specific redistribution permission not established; no raw data copied into target repository. Acquire fixed original for private verification, pending rights clarification before redistribution.",
+  "execution": {
+    "environment": "V8 JS, actual fetched text parsed",
+    "tests": {
+      "force_19_columns": true,
+      "force_451_rows": true,
+      "force_all_numeric": true,
+      "force_timestamps_monotonic": true,
+      "kinematic_165_columns": true,
+      "kinematic_73_rows": true,
+      "kinematic_all_numeric": true,
+      "kinematic_timestamps_monotonic": true,
+      "xml_same_force_file": true,
+      "xml_right_mapping": true,
+      "xml_left_mapping": true,
+      "setup_binds_both_files": false,
+      "bilateral_heel_and_toe_columns": true
+    },
+    "force": {
+      "rows": 451,
+      "columns": 19,
+      "first": 0.75,
+      "last": 1.5,
+      "samplesPerSecond": 600,
+      "right": {
+        "min": 0,
+        "max": 768.9653592,
+        "zeros": 43,
+        "negative": 0
+      },
+      "left": {
+        "min": 0,
+        "max": 770.4415741,
+        "zeros": 246,
+        "negative": 0
+      },
+      "strict_zero_summary": {
+        "rightOnly": 246,
+        "leftOnly": 43,
+        "bothPositive": 162,
+        "bothZero": 0,
+        "other": 0
+      }
+    },
+    "kinematics": {
+      "rows": 73,
+      "columns": 165,
+      "first": 0.4,
+      "last": 1.6,
+      "samplesPerSecond": 59.99999999999999,
+      "overlapRows": 46,
+      "maxNearestTimeDeltaSeconds": 0.000300000000000189
+    },
+    "checks_passed": 12,
+    "checks_failed": 1,
+    "failed_setup_explanation": "CMC sets subject01_externalForces.xml but desired kinematics is subject01_walk1_RRA_Kinematics_initial_q.sto, not IK. IK association is corroborated separately by duplicate embedded force columns and time overlap, not asserted by setup.",
+    "embedded_force_comparison": {
+      "duplicateColumnIndices": [
+        148,
+        154
+      ],
+      "compareRows": 46,
+      "maxErrors": [
+        2.1081771699999763,
+        1.72784568000003
+      ],
+      "meanAbsErrors": [
+        0.32915994326086634,
+        0.2948397336956535
+      ],
+      "meanAbsErrorsSwapped": [
+        623.1644849652174,
+        623.1750536730433
+      ],
+      "first3": [
+        {
+          "time": 0.75,
+          "forceTime": 0.75,
+          "errors": [
+            3.00000237984932e-8,
+            2.999999537678377e-8
+          ],
+          "swap": [
+            489.46114343,
+            489.46114336999995
+          ]
+        },
+        {
+          "time": 0.767,
+          "forceTime": 0.7667,
+          "errors": [
+            0.8975603400000409,
+            1.187148300000004
+          ],
+          "swap": [
+            635.99227007,
+            636.28185803
+          ]
+        },
+        {
+          "time": 0.783,
+          "forceTime": 0.7833,
+          "errors": [
+            0.41340874999991684,
+            0.6799147999999988
+          ],
+          "swap": [
+            718.54374755,
+            718.2772415
+          ]
+        }
+      ]
+    },
+    "strict_zero_explanation": "Counts describe exact file zero vs positive, not clinical contact or game threshold. Measured gait, not dance; slip intention, floor penetration, COM, and floating labels not established."
+  },
+  "audit": {
+    "tree_sha": "ef4eb6acda069a957b922b9bc1ac708d93d2303a",
+    "files": [
+      {
+        "path": "ROADMAP.md",
+        "read_blob": "a5b51b9bf3451a931edee83c9e7b8c2da57763bc",
+        "tree_blob": "a5b51b9bf3451a931edee83c9e7b8c2da57763bc",
+        "match": true
+      },
+      {
+        "path": "GAME_REQUIREMENTS.md",
+        "read_blob": "7fe2d2c012bc32c3c94018611a7ba7d0be312a5b",
+        "tree_blob": "7fe2d2c012bc32c3c94018611a7ba7d0be312a5b",
+        "match": true
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-A.md",
+        "read_blob": "80505c9b6cfd78936974d70fafa8f9fcdda3e4ab",
+        "tree_blob": "4a68186f7d80197ad7526e6edfd072bf05d76f72",
+        "match": false
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B.md",
+        "read_blob": "f0b0697c4a6b802c5e3be41acee3e40f26824bb1",
+        "tree_blob": "1df68e1689dd6112bfe6cb32302d6b9d95737ad9",
+        "match": false
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-C.md",
+        "read_blob": "c36c02388da2d17a7143d8b223be7d1d06a77fca",
+        "tree_blob": "c36c02388da2d17a7143d8b223be7d1d06a77fca",
+        "match": true
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-D.md",
+        "read_blob": "5a81ec3a7da3b246c9533e40e9963cf9d7b7bd5e",
+        "tree_blob": "5a81ec3a7da3b246c9533e40e9963cf9d7b7bd5e",
+        "match": true
+      },
+      {
+        "path": "plans/02-production-roadmap.md",
+        "read_blob": "6f9b02cfd64a281f746f96cb927012ccc29c4ed3",
+        "tree_blob": "6f9b02cfd64a281f746f96cb927012ccc29c4ed3",
+        "match": true
+      },
+      {
+        "path": "plans/03-verification-roadmap.md",
+        "read_blob": "43df60537cfb44bce50ae22dabd573e03435fb66",
+        "tree_blob": "43df60537cfb44bce50ae22dabd573e03435fb66",
+        "match": true
+      },
+      {
+        "path": "plans/04-completion-roadmap.md",
+        "read_blob": "09e5acf9cb899c7a506d9cdeb93fa8e9a8e5a198",
+        "tree_blob": "09e5acf9cb899c7a506d9cdeb93fa8e9a8e5a198",
+        "match": true
+      },
+      {
+        "path": "assets/manifest.json",
+        "read_blob": "1d5dd5a759b6c073f10d4a0746227e7cde1678d4",
+        "tree_blob": "1d5dd5a759b6c073f10d4a0746227e7cde1678d4",
+        "match": true
+      },
+      {
+        "path": "evidence/01-roadmap-traceability.md",
+        "read_blob": "64851cd8325bda28be4acf08621e73726ae3f3ff",
+        "tree_blob": "64851cd8325bda28be4acf08621e73726ae3f3ff",
+        "match": true
+      },
+      {
+        "path": "evidence/01-E-independent-review.json",
+        "read_blob": "4ef11dc8a4505fcd9ca20c43da56ee82d9fa092e",
+        "tree_blob": "4ef11dc8a4505fcd9ca20c43da56ee82d9fa092e",
+        "match": true
+      },
+      {
+        "path": "evidence/01-E-functional-results.json",
+        "read_blob": "77b339b9e23c75a24ecd24505ef84e593b954051",
+        "tree_blob": "77b339b9e23c75a24ecd24505ef84e593b954051",
+        "match": true
+      },
+      {
+        "path": "evidence/01-source-acquisition.json",
+        "read_blob": "65819d97b1cc38adc7057e42c999798ae1d0bd2f",
+        "tree_blob": "65819d97b1cc38adc7057e42c999798ae1d0bd2f",
+        "match": true
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio.json",
+        "read_blob": "28e3a4e369145bfe5b220494a708044374be2bf7",
+        "tree_blob": "28e3a4e369145bfe5b220494a708044374be2bf7",
+        "match": true
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/evidence/polybot-truth-20261218.json",
+        "read_blob": "03738b2b9df8a59c6d0e1658d14715007274a7fe",
+        "tree_blob": "03738b2b9df8a59c6d0e1658d14715007274a7fe",
+        "match": true
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-C/evidence/20261218-gamepads-snapshot-test.json",
+        "read_blob": "5bf6df1d61bae0f5d8bfb9d4f319fcc8df94ec08",
+        "tree_blob": "5bf6df1d61bae0f5d8bfb9d4f319fcc8df94ec08",
+        "match": true
+      }
+    ],
+    "manifest_root_checks": [
+      {
+        "path": "ROADMAP.md",
+        "recorded": "9ed58df06c531c5ab382bed6e9f5977aca71c9bb",
+        "observed": "a5b51b9bf3451a931edee83c9e7b8c2da57763bc",
+        "match": false
+      },
+      {
+        "path": "GAME_REQUIREMENTS.md",
+        "recorded": "c72bf6475fd8db5e23f8f386c0bb5fcab0822114",
+        "observed": "7fe2d2c012bc32c3c94018611a7ba7d0be312a5b",
+        "match": false
+      }
+    ],
+    "current_binary_candidates": [
+      {
+        "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio-fixtures/broken.wav",
+        "size": 13,
+        "sha": "1e8a04d3ee2b3a89274cd226cf3935617817264b"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio-fixtures/input.mp3",
+        "size": 16526,
+        "sha": "49c4d7a15f07cb0af47ac79ee5e8f9e265380a20"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio-fixtures/input.ogg",
+        "size": 6964,
+        "sha": "6a36e161d92cf776107612a0e8d28c732fadfecb"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio-fixtures/input.wav",
+        "size": 176478,
+        "sha": "22ce1070c8394c0b498458ffa7ccc9aeb6310efd"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio-fixtures/unsupported.ogg",
+        "size": 18228,
+        "sha": "8516dd9f5140de28d8b0403736256231b6ac5d30"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/ekza-models/polybot.vrm",
+        "size": 997048,
+        "sha": "2deddcea06c79c14c55763999d20e1191607504c"
+      }
+    ],
+    "findings": [
+      {
+        "owner": "A",
+        "evidence": "native Godot Linux audio 12/13; broken WAV null UI failure; 5 synthetic files not songs; manifest roots stale and assets array empty",
+        "action": "Repair null guard and retest same 13 cases on Windows; reconcile latest manifest/plan SHA; obtain 3 legal complete tracks/independent beat truth and generate 15 charts, local AI outputs."
+      },
+      {
+        "owner": "B",
+        "evidence": "polybot VRM plus truth structure 4/4; no retarget/contact validation; Unity Player file-picker incomplete; VRMA stub",
+        "action": "Acquire separately licensed VRM 0.x/1.0, run native loading and retarget, obtain independent dance motion and weights; do not count this walking GRF as dance slip truth."
+      },
+      {
+        "owner": "C",
+        "evidence": "Gamepads.js V8 synthetic snapshots 5/7; held disconnect and reconnect 2 failures; SRGL release/repress gaps",
+        "action": "Use native input, verify release-all on disconnect/reconnect while held, acquire complete hold/repress/multilane scoring fixtures, actual tracks, visual/audio materials."
+      },
+      {
+        "owner": "A",
+        "evidence": "plans 02/03/04 all present, current source requirements matched in document headings, eligibility and numeric criteria intentionally unresolved; traceability top 3 referenced plan blobs differ from current plans; historical E root SHAs stale.",
+        "action": "Update traceability and verify all evidence hashes after concurrent changes; keep 01 FAIL until inputs, outputs, dependencies, rights, independent tests, acceptance criteria fixed."
+      }
+    ],
+    "handoff": "A read this D report and acknowledge; direct receipt not verified."
+  },
+  "status": "01 FAIL / D partial; no production, automation or other-role files modified"
+}
