@@ -219,3 +219,8 @@
 - research/coordination/source-collection/phase01-B/assets/ekza-ual/dance.vrma : 29216 bytes, blob 80432fb9357bcd8c8c5f5210469b3d0d425d3724, 原典 https://github.com/ekza-space/ekza-studio/blob/b7e3e92f25d2656caace50c0869aeef0d562dbf3/apps/web/public/library/animations/dance.vrma 。
 - research/coordination/source-collection/phase01-B/assets/ekza-ual/idle.vrma : 76084 bytes, blob 1ccb494b0fbe8880fcd5e200108f45856f2c42be, 原典 https://github.com/ekza-space/ekza-studio/blob/b7e3e92f25d2656caace50c0869aeef0d562dbf3/apps/web/public/library/animations/idle.vrma 。
 - 両バイナリ無改変保存commit 03a945cd74688cf351456c54c64fbd457bf4189d、main再取得blob一致2/2。Base64復号後GLB magic=0x46546c67、ヘッダ長と実バイト長一致、JSONにVRMC_vrm_animationとanimation存在を各4項目確認、8/8成功。各52 humanoid bone mapping。これは構造試験のみ、実モデル再生・拍・接地・BPM・動作品質は未検証。VRMA対応loader/retargetが必要。SHA256は未実測。ダンス1件、通常待機1件、12振付×3BPMは未充足。AI重み・実VRM未取得。検索2語、公式VRM sampleと第三者fixtureを比較。正本・本体変更なし。
+
+
+## 2026-12-18 09時台｜Polybot A/T pose fixture
+- research/coordination/source-collection/phase01-B/fixtures/polybot-truth.json: 原典 https://github.com/ekza-space/ekza-studio/blob/b7e3e92f25d2656caace50c0869aeef0d562dbf3/fixtures/models/polybot-truth.json 、blob 321fa895fc39a0dec77b44c2caf04665d40e483b、45610文字、CC0 1.0、Polygonal Mind由来、権利資料 assets/ekza-models/LICENSES.md。原典blob一致。原典記載SHA256 13f9410c9622db7ae811ca23a1bf23819fc8a432f146f1c869432b3f1a5bec48（実測未実施）。JSON、m、+Z、1184点、1722頂点対応、55関節ラベル、A/Tポーズ各31 humanoid関節。骨格差・初期姿勢の比較用、接地の独立正解ではない。
+- research/coordination/source-collection/phase01-B/evidence/polybot-truth-20261218.json: blob 03738b2b9df8a59c6d0e1658d14715007274a7fe、commit 8c90fc807f1ae8e90ad0d4c53d85ea9a12c51bf6。main再取得済み、構造試験4/4成功。実VRM再生・リターゲット・接地未検証。初回保存直後の取得404は再取得で解消。Seed-san、AI重み、12振付、反転中断対策は未完。
