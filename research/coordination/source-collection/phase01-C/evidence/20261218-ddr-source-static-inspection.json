@@ -1,0 +1,35 @@
+{
+  "kind": "static source inspection and illustrative state model; not Godot execution",
+  "source_checks": {
+    "single_half_beat_emission": true,
+    "reset_absent_in_load": true,
+    "fixed_preview_offset": true,
+    "stack_finished_before_pending_hit_check": true
+  },
+  "input_times_sec": [
+    0.25,
+    0.5,
+    1.25,
+    1.5,
+    0.25,
+    0.5,
+    1.75
+  ],
+  "emitted_half_beats": [
+    1,
+    2,
+    5,
+    6,
+    7
+  ],
+  "skipped_half_beats": [
+    3,
+    4
+  ],
+  "seek_back_emission_suppressed_until": 1.75,
+  "acquisition": {
+    "gdquest_files": 19,
+    "phantom_camera_files": 8,
+    "all_source_blob_ids_match": true
+  }
+}

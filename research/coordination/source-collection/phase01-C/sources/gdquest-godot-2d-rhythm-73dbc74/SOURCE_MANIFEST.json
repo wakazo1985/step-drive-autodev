@@ -1,0 +1,103 @@
+{
+  "upstream": "https://github.com/gdquest-demos/godot-2d-rhythm",
+  "commit": "73dbc74d103f774e4ae1afd164e793ee83b4601e",
+  "license": "MIT source; CC BY 4.0 tracks not collected",
+  "scope": "partial source research snapshot, not a runnable game",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "3c13debd70dbf0e0f0f350db73ea1d53f683a75e",
+      "matched": true
+    },
+    {
+      "path": "README.md",
+      "sha": "e335db9e017914866d7ac1e2b66116e6e77536b2",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/Autoload/Events.gd",
+      "sha": "cf537660091f90f67ab61e6cf227769ea5e8ae15",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/HitSpawner.gd",
+      "sha": "8f40ef8230c2410100f53c5bda4b251e1f50b972",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/Hits/HitBeat.gd",
+      "sha": "2303dc371e5eed91dd9e5e3f221f33fd583bd246",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/Synchronizer.gd",
+      "sha": "413fc8acb1cfe53c1e56567d368b01e35cfea08a",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/Tracks/TrackData.gd",
+      "sha": "f6532798151829d0dc67b10006b75ea76c132532",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/UI/TrackFinished/UITrackFinished.gd",
+      "sha": "fb722674767cda2145c4c58b55db2001b7362d6d",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/UI/TrackPlaying/UIMetronome.gd",
+      "sha": "d8d6c2a79fde84f9a653f2026eeb3fd700e5fdee",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/UI/TrackPlaying/UIScore.gd",
+      "sha": "93b631cfe9c24d55aaafc305fbc1bfe88f8a0878",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/UI/TrackPlaying/UITrackPlaying.gd",
+      "sha": "7dd156901af2b310d8eb48b47d82fb0db292a494",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/UI/TrackSelector/DragDetector.gd",
+      "sha": "b469d4ee81f75b2a09a26a7a22f9206f3e538968",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/UI/TrackSelector/SelectArea.gd",
+      "sha": "61b8128c498503626d17c240441ad35fa118de11",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/UI/TrackSelector/TrackTile.gd",
+      "sha": "0f32f2d1d8275d634e44ac4bb07cf3cacedf099e",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/UI/TrackSelector/TrackTiles.gd",
+      "sha": "4ac2266f554b4d1ef2f6f7b5960dd1cf76124968",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/UI/TrackSelector/UITrackSelector.gd",
+      "sha": "9c52aa4797790d8002950f0ece566fe0cc9af8a2",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGame/VFX/VFXScore.gd",
+      "sha": "bce44960169b78bdcce37014a2778cc1dfa152c3",
+      "matched": true
+    },
+    {
+      "path": "godot/RhythmGameDemo.gd",
+      "sha": "f4a53fbca1bf685f9950819213dda15ee2d33658",
+      "matched": true
+    },
+    {
+      "path": "godot/project.godot",
+      "sha": "0aade4a6e9a11daf10a2df7fce840d4900b49921",
+      "matched": true
+    }
+  ]
+}

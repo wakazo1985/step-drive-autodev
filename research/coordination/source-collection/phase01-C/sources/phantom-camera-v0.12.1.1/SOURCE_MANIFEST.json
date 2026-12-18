@@ -1,0 +1,49 @@
+{
+  "upstream": "https://github.com/ramokz/phantom-camera",
+  "tag": "v0.12.1.1",
+  "commit": "eca3b05b2124e6936b284b170eacd981b57da414",
+  "license": "MIT",
+  "scope": "partial core-source research snapshot, not a runnable addon",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "da4f560e88f9c05f45805fdedf1ec1d71334edd7",
+      "matched": true
+    },
+    {
+      "path": "addons/phantom_camera/plugin.cfg",
+      "sha": "523eec228bb2e17724234cdac62f6ea492abc43b",
+      "matched": true
+    },
+    {
+      "path": "addons/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd",
+      "sha": "a2a18ac97af2aa0d6139b219fc2a160e85176ed8",
+      "matched": true
+    },
+    {
+      "path": "addons/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd",
+      "sha": "7e383cc0cdb286087772c805ead296e2656255aa",
+      "matched": true
+    },
+    {
+      "path": "addons/phantom_camera/scripts/resources/tween_resource.gd",
+      "sha": "0a3b46f86531cca4dd210d349bb8929b9b0a1660",
+      "matched": true
+    },
+    {
+      "path": "addons/phantom_camera/scripts/resources/camera_3d_resource.gd",
+      "sha": "f547675d87ab83d271d1d5f330ef149fc06fa6ef",
+      "matched": true
+    },
+    {
+      "path": "addons/phantom_camera/scripts/phantom_camera/phantom_camera_tween_director.gd",
+      "sha": "469a35a947146de60eed78478df9331d603627dd",
+      "matched": true
+    },
+    {
+      "path": "addons/phantom_camera/scripts/resources/tween_director_resource.gd",
+      "sha": "80872cef240d0c7ea7252f107be22b15a7c554d7",
+      "matched": true
+    }
+  ]
+}
