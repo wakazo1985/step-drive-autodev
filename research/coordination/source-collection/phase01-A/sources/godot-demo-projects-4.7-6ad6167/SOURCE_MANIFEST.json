@@ -1,0 +1,141 @@
+{
+  "origin": "https://github.com/godotengine/godot-demo-projects/tree/6ad6167e0577fe3622c18546138f456b107ce93c",
+  "tag": "4.7-6ad6167",
+  "commit": "6ad6167e0577fe3622c18546138f456b107ce93c",
+  "license": "MIT (LICENSE.md)",
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "git_blob_sha": "05519693673e35cc80bba699e69af3de1d9886d7"
+    },
+    {
+      "path": "audio/rhythm_game/README.md",
+      "git_blob_sha": "d0d7c9df5c1d9529a188e4156bbb8c95d0f57f05"
+    },
+    {
+      "path": "audio/rhythm_game/game_state/conductor.gd",
+      "git_blob_sha": "c703fa106731f25f984bb3aab95b93038fa499ca"
+    },
+    {
+      "path": "audio/rhythm_game/game_state/conductor.gd.uid",
+      "git_blob_sha": "d597f5a7bfe9708ae641434c2e9fc5d1c20bb997"
+    },
+    {
+      "path": "audio/rhythm_game/game_state/metronome.gd",
+      "git_blob_sha": "bde6b5a359974db4265e843b68b3f5e4ebbdf2d2"
+    },
+    {
+      "path": "audio/rhythm_game/game_state/metronome.gd.uid",
+      "git_blob_sha": "222a78fe922667b62979d7a3ef3c40712ac06e04"
+    },
+    {
+      "path": "audio/rhythm_game/game_state/note_manager.gd",
+      "git_blob_sha": "a658aa2585d011d2bc36582d9ddfd28f6b6939df"
+    },
+    {
+      "path": "audio/rhythm_game/game_state/note_manager.gd.uid",
+      "git_blob_sha": "4b341530020b6e28636e4a67c3fa689dd294e1d8"
+    },
+    {
+      "path": "audio/rhythm_game/game_state/play_stats.gd",
+      "git_blob_sha": "46a48e88ee345cb6f79b07794b48ec7d5a516a82"
+    },
+    {
+      "path": "audio/rhythm_game/game_state/play_stats.gd.uid",
+      "git_blob_sha": "a573378e2ff683d00ddcaf3384ac402ab4ba6d5e"
+    },
+    {
+      "path": "audio/rhythm_game/globals/enums.gd",
+      "git_blob_sha": "a8964819334c221559dcd140103e577d75a63b23"
+    },
+    {
+      "path": "audio/rhythm_game/globals/enums.gd.uid",
+      "git_blob_sha": "72ff4414bbd6e9edcb9e3d995b2ce10353b1c9db"
+    },
+    {
+      "path": "audio/rhythm_game/globals/global_settings.gd",
+      "git_blob_sha": "71d941e537a3eb205cc0e6e7685b0dda5139241f"
+    },
+    {
+      "path": "audio/rhythm_game/globals/global_settings.gd.uid",
+      "git_blob_sha": "ee9c4456fe5333142547c5dc36a33bd49da08fa2"
+    },
+    {
+      "path": "audio/rhythm_game/globals/one_euro_filter.gd",
+      "git_blob_sha": "a8b865dea154d12d358fd0fec0f721ff385e8e0e"
+    },
+    {
+      "path": "audio/rhythm_game/globals/one_euro_filter.gd.uid",
+      "git_blob_sha": "252abbbfa05f21de1c55f3c0adb6a80c9a80579d"
+    },
+    {
+      "path": "audio/rhythm_game/objects/guide/guide.gd",
+      "git_blob_sha": "2b8033cff020b0b478afedc7566c6025e21a13ed"
+    },
+    {
+      "path": "audio/rhythm_game/objects/guide/guide.gd.uid",
+      "git_blob_sha": "080a968d3475c51892ebfdcf5ecb9d567073d9e7"
+    },
+    {
+      "path": "audio/rhythm_game/objects/guide/guide.tscn",
+      "git_blob_sha": "fb5d7429f0b21dc356a776ac3683aa2b90fe8566"
+    },
+    {
+      "path": "audio/rhythm_game/objects/note/note.gd",
+      "git_blob_sha": "aac8449d38c8b0d65c1ecdea33131ecb5e8e8a00"
+    },
+    {
+      "path": "audio/rhythm_game/objects/note/note.gd.uid",
+      "git_blob_sha": "d7db7aefa0a5dcd55c4bcf94bf3916e4994cd5dd"
+    },
+    {
+      "path": "audio/rhythm_game/objects/note/note.tscn",
+      "git_blob_sha": "a5ad586f48b854284fd472165245c14d4c661722"
+    },
+    {
+      "path": "audio/rhythm_game/project.godot",
+      "git_blob_sha": "2bdca97bb37f7594a9906fad8628db16e1162508"
+    },
+    {
+      "path": "audio/rhythm_game/scenes/main/main.gd",
+      "git_blob_sha": "602f177166a66da0873937b77fe730cbcb81e5a1"
+    },
+    {
+      "path": "audio/rhythm_game/scenes/main/main.gd.uid",
+      "git_blob_sha": "801884673e527b5f57a2b16344f44ea2e275fc69"
+    },
+    {
+      "path": "audio/rhythm_game/scenes/main/main.tscn",
+      "git_blob_sha": "2c15480b61745d15b5d36e387794c1b640c78030"
+    },
+    {
+      "path": "audio/rhythm_game/scenes/main/pause_handler.gd",
+      "git_blob_sha": "791474457f1760ece0fb5bec5b1f0c875e912f30"
+    },
+    {
+      "path": "audio/rhythm_game/scenes/main/pause_handler.gd.uid",
+      "git_blob_sha": "1358245b8fd611adf3ae0c42b4eec0423608d619"
+    },
+    {
+      "path": "loading/runtime_save_load/README.md",
+      "git_blob_sha": "44b4b6f98d3d1e6fa69e205509832ce13cd9adfd"
+    },
+    {
+      "path": "loading/runtime_save_load/project.godot",
+      "git_blob_sha": "cd112235cb58e64cd5efcef39e4d1cbafae46c69"
+    },
+    {
+      "path": "loading/runtime_save_load/runtime_save_load.gd",
+      "git_blob_sha": "f904e12724acc2eda3867777fbf398df857c6e05"
+    },
+    {
+      "path": "loading/runtime_save_load/runtime_save_load.gd.uid",
+      "git_blob_sha": "9538aa2690eaa5ed975ca5011254daa1e2b56668"
+    },
+    {
+      "path": "loading/runtime_save_load/runtime_save_load.tscn",
+      "git_blob_sha": "322951c43ef9fa6efff79d21f8ba49ed42a22365"
+    }
+  ],
+  "note": "依存は同一プロジェクトのGDScript/scene、Godot 4.7以上。既存曲譜面データ・音楽・アート・ロゴは含まない。リズムゲーム全体は画像/音楽/チャート依存が欠ける部分取得。リズムゲーム本体のコピー・制作ではない。runtime loader scene/script、Conductor/OneEuroFilterを無改変で部分実行。"
+}

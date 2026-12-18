@@ -1,0 +1,119 @@
+{
+  "upstream": "https://github.com/godotengine/godot-demo-projects/tree/6ad6167e0577fe3622c18546138f456b107ce93c",
+  "tag": "4.7-6ad6167",
+  "license": "MIT (LICENSE.md); embedded sample assets are not collected",
+  "engine": "Godot Linux 4.8.stable.official.6b1d9928d headless",
+  "ffmpeg": "7.1.6-0+deb13u1",
+  "upstream_git_blob_matches": 33,
+  "execution_results": [
+    {
+      "case": "upstream_loader_wav",
+      "observed": 2,
+      "pass": true
+    },
+    {
+      "case": "upstream_loader_mp3",
+      "observed": 2.0375509262085,
+      "pass": true
+    },
+    {
+      "case": "upstream_loader_ogg",
+      "observed": 2,
+      "pass": true
+    },
+    {
+      "case": "broken_wav_api_reject",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "case": "opus_api_reject",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "case": "upstream_loader_broken_error_visible",
+      "observed": false,
+      "pass": false
+    },
+    {
+      "case": "upstream_beat_duration",
+      "observed": 0.5,
+      "pass": true
+    },
+    {
+      "case": "upstream_conductor_running",
+      "observed": {
+        "beat": 0.385390900153157,
+        "playback_sec": 0.188662126660347,
+        "raw_beat": 0.391734253320694
+      },
+      "pass": true
+    },
+    {
+      "case": "audio_pause_position_stable",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "case": "conductor_pause_phase_stable",
+      "observed": 0.0226097656181791,
+      "pass": true
+    },
+    {
+      "case": "audio_resume",
+      "observed": 0.571791410446167,
+      "pass": true
+    },
+    {
+      "case": "audio_stop",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "case": "audio_restart_from_beginning",
+      "observed": 0.0957823097705841,
+      "pass": true
+    }
+  ],
+  "exit_code": 1,
+  "pass": 12,
+  "fail": 1,
+  "limitations": [
+    "局所試験。実音声出力機器、Windows実機、VRM、全ゲームUI、4レーン/ホールド、可変BPM、3曲/15譜面、AI未実施",
+    "公式デモは壊れたWAVをnullと確認せず長さを取得してエラー。APIはnullを返した。製品ではnull確認後に状態有効化し異常をUI表示する方式を候補とする",
+    "再生時計の0.04秒/拍等は局所の診断用であり製品閾値ではない"
+  ],
+  "fixtures": [
+    {
+      "name": "unsupported.ogg",
+      "bytes": 18228,
+      "sha256": "1644cb92264e0b7427cf8ab910f76a4bd4f6f3c60e9b89930703ad97042a4dde",
+      "gitsha": "8516dd9f5140de28d8b0403736256231b6ac5d30"
+    },
+    {
+      "name": "broken.wav",
+      "bytes": 13,
+      "sha256": "1a37ba604f08f15c1c02ca669d295fb07ef0af22304f721f969304964c9fdada",
+      "gitsha": "1e8a04d3ee2b3a89274cd226cf3935617817264b"
+    },
+    {
+      "name": "input.ogg",
+      "bytes": 6964,
+      "sha256": "f4081aad859e8ee1fa6ab91e2841fc957631c8934e6bd19aa0ff90ff54ac9403",
+      "gitsha": "6a36e161d92cf776107612a0e8d28c732fadfecb"
+    },
+    {
+      "name": "input.mp3",
+      "bytes": 16526,
+      "sha256": "50c1edb94fc515a1807d797bd2ad96a1703188f10a188e36970e768b488a819d",
+      "gitsha": "49c4d7a15f07cb0af47ac79ee5e8f9e265380a20"
+    },
+    {
+      "name": "input.wav",
+      "bytes": 176478,
+      "sha256": "e30a9f63dd5d80cd13ee594f95ce605a67790b7bede88669ca22d3c6a304d630",
+      "gitsha": "22ce1070c8394c0b498458ffa7ccc9aeb6310efd"
+    }
+  ]
+}

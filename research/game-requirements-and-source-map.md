@@ -58,3 +58,16 @@
 - 上記対応表は静的コードコピー・実行済み局所試験・未取得素材を明確に分離。機能名だけで関連しないコードを「取得済み」としない。
 - Node.js v22.16.0で上流JudgmentEngineを転写差分なしでTypeScript変換・実行、git blob一致後13/13 PASS。Eは同じfixtureを独立算術で13/13 PASS。Web Audio/hold/実譜面/ゲーム本体試験とは区別。
 - 3曲分はCC0生成ソースまで固定commitで取得、WAV/MP3は未生成。曲・譜面・VRM・全身モーション・AI重み・独立正解の必要件数を縮小しない。
+
+
+## 2026-12-18 A｜ネイティブ候補とABCDの更新（旧履歴より優先）
+根拠: `research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/SOURCE_MANIFEST.json`、`research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio.json`、担当A～Dの2026-12-18最新台帳（確認main 848fc7baedc84df14cefa8f5d81c5cdffedf1c9f）。
+|要件|取得/確認済み|残件|
+|---|---|---|
+|音源・音声時計|公式Godot原典33件（依存部分）、局所13中12一致/1FAIL、合成入力5件|破損ファイルUI、Windows実音声・可変BPM、3実曲/15譜面・曲ID/保存|
+|4レーン・採点・入力|C SRGL 6件、D hold 14case、Gamepads.js 5/7|hold離上、同時押し/切断・再接続、実機、点数・曲終了|
+|VRM・AI|B Godot-VRM4、UniVRM4、既存VRMA2・姿勢fixture|VRMA stub/Player選択、複数VRM実表示、合法重みと実推論、全身振付|
+|画面・演出|C GDQuest Godot3とPhantom Camera Godot4 部分ソース|Windows全身/4レーン、選曲/タイトル/コンボ/背景・カメラ実試験|
+|独立検証|D GroundLink4、XJAudioLatencyTester3、hold14構造|左右実測・意図ラベル、Windows音声/映像/入力測定、上流実行|
+|02/03/04詳細計画|3本の追加根拠・作業条件・検査ゲートを更新|採用・品質・Windows実配布未確定|
+今回も01未合格。素材数を縮小しない。

@@ -31,3 +31,15 @@
 - 4レーン判定候補の上流 StepFever JudgmentEngine: research/source-examples/stepfever/judgment-engine.ts (blob 99c2830eb34a2bf10b7f3613c155074f9e408846), MIT。Node.js 22.16.0 / TypeScript変換後に実関数13件を実行し13件PASS。tests/fixtures/stepfever-judgment-engine-node.json (4c51c8a2dc130cceda43dede159d5d2471f039f4)。Eの別方式再計算 evidence/01-E-functional-results.json。hold終点・同時押し・曲終了・Windows PC実音声時計・製品独自品質閾値は未検証、開発採用は未確定。
 - 音楽3曲の候補：research/source-examples/hyak-bgm/{hyak_synth.py,build_track_ep1_fullver.py,build_track_ep4_fullver.py,build_track_ep5_fullver.py}（固定上流commit 0ec68c92558fe2cb3007d74b932ca0947bde3cb1, CC0 LICENSE同ディレクトリ）。宣言BPM 180/200/210、生成実行にPython/NumPy/SciPyが必要。**WAV/MP3実体は0件**。コード収集を楽曲3曲取得合格に数えない。
 - 02の具体的音楽受入手順（01の残件）：固定ソースを権利に従い取得→依存版・生成実行ログ・WAVファイルハッシュ・実曲長と拍を記録→合法配布先を確定→検証用各曲の自動生成5譜面・曲別AI振付・独立時刻入力と判定結果を確保してから02実装を開始。03/04計画は存在するが独立試験と権利条件の補完が必要。
+
+
+## 2026-12-18 A｜PCネイティブ取得成果による詳細追記（02未着手）
+根拠: `research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/SOURCE_MANIFEST.json`、`research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio.json`、担当A～Dの2026-12-18最新台帳（確認main 848fc7baedc84df14cefa8f5d81c5cdffedf1c9f）。
+|作業順候補|実入力・依存|成果候補・検査ゲート|
+|---|---|---|
+|1 エンジン選定|Godot4.7デモGDScript MIT、B Godot-VRM/UniVRM、Windows対応資料・依存|Windowsで両VRM版/VRMA、AIローカル推論・音源・入力・配布を同時実証するまで採用未確定。Godot VRMA stub、Unity Playerファイル選択FAILを解消|
+|2 音源取込・時刻|runtime loader、Conductor、OneEuroFilter、合成WAV/MP3/Vorbisと破損/Opus入力|正常拡張子/内容を検証、null時の状態保全とエラーUI、共通曲時刻・offset・pause/resume/可変BPM。Linux局所12/13、Windows実音声と修正ルート再試験が必要|
+|3 譜面と入力|C SRGL .NET 6ファイル・simfile候補、D hold14 fixture|4レーン/同時押し/hold離上・再押下/コンボ/曲終了/切断復帰の実コード・期待値・Windows入力試験。単一キー公式デモはそのまま不可|
+|4 楽曲解析→生成→保存|実音源3曲・独立BPM/拍/オンセット、解析ライブラリ・難易度生成/ID/保存実体（未確保）|任意曲→5難易度→曲ID/時間で音源・譜面・AIを保存、再読込/再解析。正解15譜面/AI推論が用意できるまで方式未確定|
+|5 全身ダンス/画面|BのVRMA2件/姿勢fixture、CのGDQuest・Phantom Camera、Dの接地評価|VRM実モデル、VRMA変換、方向・待機・連打・MISSと独立支持脚データ、視認性・独自UI/背景/カメラを確保してから制作|
+01未合格。原本まだ依存の一部と局所試験のみ。

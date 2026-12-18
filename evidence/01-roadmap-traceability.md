@@ -63,3 +63,11 @@
 
 ## 今回の照合限界
 上の機能群行は正本から抽出し、現存するソースマップと照合した暫定結果。02/03/04の各個別作業への完全な一対一対応は、実素材と独立正解の不足により未確定。機能を削減したり工程の合格条件を変更したりするものではない。
+
+
+## 2026-12-18 A｜収集実体→後続工程の参照更新
+根拠: `research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/SOURCE_MANIFEST.json`、`research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio.json`、担当A～Dの2026-12-18最新台帳（確認main 848fc7baedc84df14cefa8f5d81c5cdffedf1c9f）。
+- 02: `plans/02-production-roadmap.md` にネイティブ音源・時計・SRGL・VRM・入力・AI/保存・UI・カメラの実入力/成果候補/条件・残件を追記。
+- 03: `plans/03-verification-roadmap.md` にGodot診断実入力5、13ケースの結果（12一致・1FAIL）、Dの14 hold構造とWindows音声遅延実コード、独立接地/AI/実機未取得を追記。
+- 04: `plans/04-completion-roadmap.md` にMIT/各エンジン利用条件、テスト音声と配布曲の区別、Windows配布前の権利・実証ゲートを追記。
+- 旧表のWeb版候補、E旧試験は歴史的証拠。今回の最新のA～D集約はA台帳末尾と source-map 新規節。最新の製品条件を変更せず、Eを再開しない。01未合格。

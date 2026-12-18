@@ -49,3 +49,10 @@ URL解決試験を functions.exec の new URL(input,base) で試みたが Refere
 
 
 
+
+
+## 2026-12-18 A｜ネイティブ配布前提・権利追記（04未着手）
+根拠: `research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/SOURCE_MANIFEST.json`、`research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio.json`、担当A～Dの2026-12-18最新台帳（確認main 848fc7baedc84df14cefa8f5d81c5cdffedf1c9f）。
+- Godot本体MIT・Windows exportは候補。上流デモのMIT原文と個別ファイルSHAを保存し、配布時は該当採用コード/エンジン/追加ライブラリの通知を維持する。Unity Personalは資格制限、UEには条件付きロイヤリティ。未採用のため課金/契約変更なし。
+- テスト音声5ファイルは自作の2秒合成信号（破損テキスト・2形式のOgg含む）で研究用、実曲3件として数えない。デモのゲーム譜面・曲・画像は同梱しない。ユーザー持込音源はローカル扱い。
+- Windowsクリーン環境で音源異常処理と再読込、VRM0/1/VRMA、実推論ランタイム/依存・モデル権利、操作・物理同期、ローカル保存、配布ファイル/依存ハッシュを実証した後にパッケージ手段を確定する。03未合格のためビルド配布/公開未実行。

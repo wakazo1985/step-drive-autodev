@@ -23,3 +23,11 @@ Windows PC実機、実機ゲームパッド、独立hold期待値、独立接地
 - 入力 fixture: tests/fixtures/stepfever-judgment-engine-node.json SHA 4c51c8a2dc130cceda43dede159d5d2471f039f4。上流固定commit bfc323222aae35bbc9a35c7ec2ab7ccf3d0a9268、関数judgeHit/checkMiss/isInHitWindow/getTimingError。Node実行13件PASS、Eの独立算術再計算13件PASS（evidence/01-E-functional-results.json SHA 629b8b292bcfbf6fd175ac54066e4e8a58f5bcb7）。**これは03総合検証ではなく01の技術候補検査**。
 - 01で未確保の検証入力: 3実音源、15譜面、同時押しとhold始終点・早離上の独立期待値、複数VRMモデル、左右支持/接地/意図的滑走の独立ラベル、実モーション、AI実推論、ゲームパッド/タッチ実機、Windows実行ファイル起動・ローカル曲取込。すべてUNVERIFIEDとし、局所13件の成功だけでPASSにしない。
 - 音源候補の生成スクリプト3曲とCC0原文の取得は進行したが、生成WAVハッシュ・拍の実測と画面同期は未実施。03の数値閾値は独立根拠取得まで未確定。
+
+
+## 2026-12-18 A｜局所診断・独立試験引継ぎ（03未着手）
+根拠: `research/coordination/source-collection/phase01-A/sources/godot-demo-projects-4.7-6ad6167/SOURCE_MANIFEST.json`、`research/coordination/source-collection/phase01-A/evidence/20261218-godot-native-audio.json`、担当A～Dの2026-12-18最新台帳（確認main 848fc7baedc84df14cefa8f5d81c5cdffedf1c9f）。
+- 13診断ケース・実入力音声5件・再現runner、Linux headless実行12一致/1不一致（元loaderの壊れたWAVでnull例外）。WAV PCM、MP3、Vorbis、破損、OpusをWindows配布候補で再試験し、異常時のUI/状態保全、音源の長さ/曲ID保持を確認。局所診断の閾値は製品判定に流用しない。
+- 物理時計：D XJAudioLatencyTester上流.NET Framework 4.8/NAudio 2.2.1を補完しWindowsでWASAPI/WinMMの往復遅延を測定。実出力/映像/入力の遅延は分離、別音声デバイス・可変BPM/長時間/ポーズ・配布版で照合。往復値を出力遅延と誤認しない。
+- C SRGLはhold離上/再押下が欠落、Gamepads.js切断/再接続2FAIL。Dの14ケースは構造のみ合格なのでWindows実装で独立期待値と再実行し、4レーン同時押し・曲終了・得点を追加。
+- B VRMA実再生未検証、Godot-VRM stub、UniVRMのPlayer選択不足。D GroundLink実測左右荷重・滑走意図未取得。AI実推論、3曲×5難易度、実VRM/カメラ・映像・接地・操作全体が未検証。独立データと実行版が揃うまで03合格不可。
