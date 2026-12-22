@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-22",
+  "verified_commit": "087b43ea0ce93c6c4ec0e7d1390ba9c7383629fa",
+  "from_ref": "main",
+  "method": "GET all 21 files; compare exact bytes (normalized base64 for binary) / UTF-8 text and binary original git blob SHA",
+  "count": 21,
+  "match": 21,
+  "results": [
+    {
+      "name": "dance-arm-pump.glb",
+      "sha": "ed063c2299786ff8e8cad89a1ea5de9b3a31fc18",
+      "match": true
+    },
+    {
+      "name": "dance-body-roll.glb",
+      "sha": "bb6c3a6d0a45e13dd17e4e4543832b277a7c208e",
+      "match": true
+    },
+    {
+      "name": "dance-charleston.glb",
+      "sha": "cebd6a68a16a53fca7654e33e54c06b13a7cd1ae",
+      "match": true
+    },
+    {
+      "name": "dance-reach-hip.glb",
+      "sha": "b37c36137a0320c46aef1b0edd498e97188f5d96",
+      "match": true
+    },
+    {
+      "name": "dance-simple.glb",
+      "sha": "8ad06eb158315badf7582e1ab3d3a8b51bd003cd",
+      "match": true
+    },
+    {
+      "name": "moonwalk.glb",
+      "sha": "2b46ad567cacaefb1ebc61b189b413da4cfb08f5",
+      "match": true
+    },
+    {
+      "name": "jumping-jacks.glb",
+      "sha": "6ff683ec6ba61e7bebf8cfd1cc93a71d6b81a1fe",
+      "match": true
+    },
+    {
+      "name": "idle-subtle.glb",
+      "sha": "0a163dc71ec71ec94f7efc461d27b631480f564f",
+      "match": true
+    },
+    {
+      "name": "strafe-left.glb",
+      "sha": "e7d6be68ff6e22ace3b172dec6ee46fb01015d1f",
+      "match": true
+    },
+    {
+      "name": "strafe-right.glb",
+      "sha": "7e4a2e42f21d79e56d1214b119a54c0cc328e9c2",
+      "match": true
+    },
+    {
+      "name": "walk-backwards.glb",
+      "sha": "9665be8cb78a283cc1c9fc8da22e1617a134bfea",
+      "match": true
+    },
+    {
+      "name": "walk.glb",
+      "sha": "4133b908b2d684e11bfb4f31ec9c2bbb612d3b0f",
+      "match": true
+    },
+    {
+      "name": "idle-shakeoff.glb",
+      "sha": "1ef7453ecdee800aa9625453a58318d9231f218f",
+      "match": true
+    },
+    {
+      "name": "jump-start.glb",
+      "sha": "03af0dc204899e564593f45cba0dfd38e44fc775",
+      "match": true
+    },
+    {
+      "name": "jump-land.glb",
+      "sha": "f81e2e6d66ccd8bb2193107326a102ba416e9039",
+      "match": true
+    },
+    {
+      "name": "LICENSE-CC0.MD",
+      "sha": "94ad1fbd6db91a77e2890ebf92c868a1201308a6",
+      "match": true
+    },
+    {
+      "name": "LICENSE-MIT.MD",
+      "sha": "1edc9340f9ccfba33e466dac3eddc06269b96d35",
+      "match": true
+    },
+    {
+      "name": "MANIFEST.md",
+      "sha": "50c02f496a3546fc90c8da1f42f95b337c1a2748",
+      "match": true
+    },
+    {
+      "name": "mesh2motion-20261222-results.json",
+      "sha": "0767982a4fa6e04ff4b0d6a0905230d6464e3c13",
+      "match": true
+    },
+    {
+      "name": "mesh2motion-20261222-verify.mjs",
+      "sha": "634310f4ee186cd0e7ee68738150d2ceca4adf9d",
+      "match": true
+    },
+    {
+      "name": "phase01-B.md",
+      "sha": "6dee6a7c3f0c73b8fa3900db58b2499aada65be0",
+      "match": true
+    }
+  ]
+}

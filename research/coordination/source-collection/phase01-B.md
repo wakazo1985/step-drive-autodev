@@ -276,3 +276,5 @@
 - 素材の原典・権利・各ハッシュ/尺/用途は [取得台帳](phase01-B/assets/mesh2motion-342da149/MANIFEST.md)。15ファイルはCC0原典を無改変で取得しGit blobを原典と一致確認。原典ライセンスを同梱。
 - 局所検査（Node v24.24.0、既存 meshoptimizer v0.22 reference decoder）：GLB構造、60 compressed buffer viewsの展開、各66 joints・198 channels、時間単調増加・有限値・回転ノルム・全身ボーンチャンネルを確認。実施15、局所合格15、不合格0。詳細 [実行ログ](phase01-B/evidence/mesh2motion-20261222-results.json) と [試験コード](phase01-B/evidence/mesh2motion-20261222-verify.mjs)。Windows/VRM上の実再生0、AI重み取得0、AI推論0。元バイナリのハッシュはデコード前に取得し、メモリ上でのデコード変化を保存ファイルに反映しない。
 - 残件：連打向けの拍刻みと4方向専用ダンス、両足リズム待機、MISS中断→待機→成功復帰の遷移素材/コード、足接地・滑走意図の独立正解、12種×3BPMの実測（今回の移動/待機を独立したダンス振付と水増ししない）、Windows VRM読込/変換/再生、音楽条件付き合法AI重みと推論。次回はopen-vrma等の個別権利/実バイナリ、合法的な学習済み重み、音楽特徴量・独立入力/出力を優先し継続。工程01未合格、他担当・正本・ゲーム本体は変更しない。
+
+- 保存後の再取得照合：main `087b43ea0ce93c6c4ec0e7d1390ba9c7383629fa` の更新対象21/21ファイルを再取得し、GLB15本は原典バイナリ内容およびblob SHAが一致、他6ファイルは保存入力本文が一致。詳細 [再取得照合記録](phase01-B/evidence/mesh2motion-20261222-readback.json)。
