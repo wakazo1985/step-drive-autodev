@@ -1,6 +1,6 @@
 {
-  "stage": "read",
-  "main": "b5b7e7d4c144180163271cf57189364fb9a7f3ba",
+  "stage": "batch-write-input",
+  "initial_main": "b5b7e7d4c144180163271cf57189364fb9a7f3ba",
   "files": [
     {
       "path": "ROADMAP.md",
@@ -13,6 +13,27 @@
       "bytes": 14916
     }
   ],
+  "initial_checkpoint": {
+    "commit": "9fd8b5b2ab821dd75847555e338a549a5b3c03b1",
+    "sha": "3c29bcdb759e03b4df5f6e5b8448aa0a7ea0d6c9",
+    "match": true
+  },
+  "upstream": {
+    "sha": "0a24e66a3b64efbc79365fda981ef9c622ebbd90",
+    "bytes": 1070,
+    "savedSha": "0a24e66a3b64efbc79365fda981ef9c622ebbd90",
+    "match": true
+  },
+  "shell": {
+    "result": {
+      "chunk_id": "8c50b2",
+      "wall_time_seconds": 0.000034973,
+      "exit_code": 0,
+      "original_token_count": 11,
+      "output": "0a24e66a3b64efbc79365fda981ef9c622ebbd90\n"
+    },
+    "match": true
+  },
   "events": [
     {
       "name": "local_text_size",
@@ -37,6 +58,46 @@
       "name": "mcp__codex_apps__github_fetch_file",
       "ms": 424,
       "error": "[{\"type\":\"text\",\"text\":\"GitHub API error 404: {\\\"message\\\":\\\"Not Found\\\",\\\"documentation_url\\\":\\\"https://docs.github.com/rest/repos/contents#get-repository-content\\\",\\\"status\\\":\\\"404\\\"}\"}]"
+    },
+    {
+      "name": "mcp__codex_apps__github_create_file",
+      "ms": 1251,
+      "error": null
+    },
+    {
+      "name": "mcp__codex_apps__github_fetch_file",
+      "ms": 438,
+      "error": null
+    },
+    {
+      "name": "mcp__codex_apps__github_fetch_file",
+      "ms": 375,
+      "error": null
+    },
+    {
+      "name": "mcp__codex_apps__github_fetch_file",
+      "ms": 550,
+      "error": null
+    },
+    {
+      "name": "exec_command",
+      "ms": 235,
+      "error": null
+    },
+    {
+      "name": "mcp__codex_apps__github_fetch",
+      "ms": 505,
+      "error": null
+    },
+    {
+      "name": "mcp__codex_apps__github_fetch_file",
+      "ms": 369,
+      "error": null
     }
+  ],
+  "notes": [
+    "404 on initial file absence expected",
+    "Local TextEncoder error recovered using encodeURIComponent",
+    "Actual tree/commit/write/readback status requires separate verification, not predeclared"
   ]
 }
