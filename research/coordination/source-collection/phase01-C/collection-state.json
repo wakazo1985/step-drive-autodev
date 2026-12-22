@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "role": "C",
+  "baseline_commit": "c10ecd5c8a55bbfc58845d26a9b10ffb78163a12",
+  "baseline_ledger_blob": "9452ee99d46830afdc28371b190e3c694b48716c",
+  "initial_snapshot_note": "GitHubのmain treeから実在パス/SHAを取得した初期索引。個々の実行・権利・機能充足を認定しない。inventoryは収集先内の全ファイルで、state自身を除外する。既存成果を移動・複製しない。",
+  "inventory_count": 94,
+  "queue": [
+    {
+      "id": "C01",
+      "feature": "初代DDR 1998 AC/1999 PS発売版の体験研究",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "両版の根拠照合・原理整理。固有素材は取得/再現しない"
+    },
+    {
+      "id": "C02",
+      "feature": "独自タイトル/トップ/選曲/難易度/設定/リザルト・遷移UI",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "Windows対応の公開UIコード一式・合法素材・サンプル画面"
+    },
+    {
+      "id": "C03",
+      "feature": "プレイUI/HUD・ノーツ/判定/コンボ/ゲージ/MISS演出",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "Aのイベント出力を受ける独立表示。実VFX/依存・実演出試験"
+    },
+    {
+      "id": "C04",
+      "feature": "3Dカメラ/ステージ/背景・照明・観客/カットイン",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "VRoid全身+4レーンの視認性・Phantom Camera/VFX既収集候補を再利用"
+    },
+    {
+      "id": "C05",
+      "feature": "曲プレビュー・演出用音響/BGM/SE・音量",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "権利確認済み実素材、曲/SE分離とA連携"
+    },
+    {
+      "id": "C06",
+      "feature": "チュートリアル・練習・称号・再挑戦・デモ/スタッフロール",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "Windows PCで使える公開コンポーネント/素材・画面遷移"
+    }
+  ],
+  "inventory": [
+    {
+      "path": "evidence/20261218-ddr-source-static-inspection.json",
+      "sha": "5164553e807e0c8b94e4f4414f8b6551c4e740f4",
+      "bytes": 644
+    },
+    {
+      "path": "evidence/20261218-extra-source-manual.json",
+      "sha": "98446be5db10a590a00893a15073d170612836ad",
+      "bytes": 2342
+    },
+    {
+      "path": "evidence/20261218-gamepads-snapshot-test.json",
+      "sha": "5bf6df1d61bae0f5d8bfb9d4f319fcc8df94ec08",
+      "bytes": 1924
+    },
+    {
+      "path": "evidence/pulsegrid-chart-local-20261217.json",
+      "sha": "0d84e205608c43d2e03ed11d5213e4dbf9772a40",
+      "bytes": 5561
+    },
+    {
+      "path": "sources/gamepads-1.2.2/LICENSE",
+      "sha": "d905d9c67b855e2f014235434b343d9e211a3991",
+      "bytes": 1069
+    },
+    {
+      "path": "sources/gamepads-1.2.2/gamepads.js",
+      "sha": "2ef9faa1d3005f9d91ca36c77d954613afb93a87",
+      "bytes": 13099
+    },
+    {
+      "path": "sources/gamepads-1.2.2/package.json",
+      "sha": "bcb80b3bdd707fe65807fe69734d601ef6094388",
+      "bytes": 784
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/LICENSE",
+      "sha": "3c13debd70dbf0e0f0f350db73ea1d53f683a75e",
+      "bytes": 1745
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/README.md",
+      "sha": "e335db9e017914866d7ac1e2b66116e6e77536b2",
+      "bytes": 838
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/SOURCE_MANIFEST.json",
+      "sha": "880f97c0e4dec3903faa71bd7fa4e160f8add4ac",
+      "bytes": 3047
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/Autoload/Events.gd",
+      "sha": "cf537660091f90f67ab61e6cf227769ea5e8ae15",
+      "bytes": 117
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/HitSpawner.gd",
+      "sha": "8f40ef8230c2410100f53c5bda4b251e1f50b972",
+      "bytes": 1312
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/Hits/HitBeat.gd",
+      "sha": "2303dc371e5eed91dd9e5e3f221f33fd583bd246",
+      "bytes": 1920
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/Synchronizer.gd",
+      "sha": "413fc8acb1cfe53c1e56567d368b01e35cfea08a",
+      "bytes": 957
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/Tracks/TrackData.gd",
+      "sha": "f6532798151829d0dc67b10006b75ea76c132532",
+      "bytes": 307
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/UI/TrackFinished/UITrackFinished.gd",
+      "sha": "fb722674767cda2145c4c58b55db2001b7362d6d",
+      "bytes": 287
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/UI/TrackPlaying/UIMetronome.gd",
+      "sha": "d8d6c2a79fde84f9a653f2026eeb3fd700e5fdee",
+      "bytes": 482
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/UI/TrackPlaying/UIScore.gd",
+      "sha": "93b631cfe9c24d55aaafc305fbc1bfe88f8a0878",
+      "bytes": 205
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/UI/TrackPlaying/UITrackPlaying.gd",
+      "sha": "7dd156901af2b310d8eb48b47d82fb0db292a494",
+      "bytes": 152
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/UI/TrackSelector/DragDetector.gd",
+      "sha": "b469d4ee81f75b2a09a26a7a22f9206f3e538968",
+      "bytes": 278
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/UI/TrackSelector/SelectArea.gd",
+      "sha": "61b8128c498503626d17c240441ad35fa118de11",
+      "bytes": 252
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/UI/TrackSelector/TrackTile.gd",
+      "sha": "0f32f2d1d8275d634e44ac4bb07cf3cacedf099e",
+      "bytes": 189
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/UI/TrackSelector/TrackTiles.gd",
+      "sha": "4ac2266f554b4d1ef2f6f7b5960dd1cf76124968",
+      "bytes": 2328
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/UI/TrackSelector/UITrackSelector.gd",
+      "sha": "9c52aa4797790d8002950f0ece566fe0cc9af8a2",
+      "bytes": 645
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGame/VFX/VFXScore.gd",
+      "sha": "bce44960169b78bdcce37014a2778cc1dfa152c3",
+      "bytes": 462
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/RhythmGameDemo.gd",
+      "sha": "f4a53fbca1bf685f9950819213dda15ee2d33658",
+      "bytes": 293
+    },
+    {
+      "path": "sources/gdquest-godot-2d-rhythm-73dbc74/godot/project.godot",
+      "sha": "0aade4a6e9a11daf10a2df7fce840d4900b49921",
+      "bytes": 2149
+    },
+    {
+      "path": "sources/idb-keyval-6.2.1/LICENCE",
+      "sha": "e234988309ac5645fdf88a85156381bbb6820dbe",
+      "bytes": 555
+    },
+    {
+      "path": "sources/idb-keyval-6.2.1/package.json",
+      "sha": "3247c517e6cd9f75469e12cccc7d04a4f984d6e2",
+      "bytes": 2064
+    },
+    {
+      "path": "sources/idb-keyval-6.2.1/src/index.ts",
+      "sha": "8467fbec50ed402e16dcb13157b22f987a690711",
+      "bytes": 7382
+    },
+    {
+      "path": "sources/msdparser-2.0.0/LICENSE.md",
+      "sha": "db8966d9d21dc111c335421194b1ba43535d64bd",
+      "bytes": 1067
+    },
+    {
+      "path": "sources/msdparser-2.0.0/README.md",
+      "sha": "c0d3888e8016c69bb81ed5ec5d9a4d567c5da4ea",
+      "bytes": 1837
+    },
+    {
+      "path": "sources/msdparser-2.0.0/msdparser/__init__.py",
+      "sha": "0c61544289fb00fd9cc8922b066f3f215eaf424b",
+      "bytes": 294
+    },
+    {
+      "path": "sources/msdparser-2.0.0/msdparser/lexer.py",
+      "sha": "0da16fcfc5b2679c1365c7c7f26b73afed0f627d",
+      "bytes": 7133
+    },
+    {
+      "path": "sources/msdparser-2.0.0/msdparser/parameter.py",
+      "sha": "7afec14b576d60a8dc6c8969b47cb0c2fa0e27c2",
+      "bytes": 3149
+    },
+    {
+      "path": "sources/msdparser-2.0.0/msdparser/parser.py",
+      "sha": "a7cd483a41be89cfc23acdf19def35560ac78300",
+      "bytes": 4187
+    },
+    {
+      "path": "sources/msdparser-2.0.0/setup.py",
+      "sha": "408dabd86b3fd19d34c3ae15abc54800a832b4f0",
+      "bytes": 1095
+    },
+    {
+      "path": "sources/phantom-camera-v0.12.1.1/LICENSE",
+      "sha": "da4f560e88f9c05f45805fdedf1ec1d71334edd7",
+      "bytes": 1068
+    },
+    {
+      "path": "sources/phantom-camera-v0.12.1.1/SOURCE_MANIFEST.json",
+      "sha": "5b9e1c14d1e3ca2b756f95363ef1dce91c17bcf1",
+      "bytes": 1567
+    },
+    {
+      "path": "sources/phantom-camera-v0.12.1.1/addons/phantom_camera/plugin.cfg",
+      "sha": "523eec228bb2e17724234cdac62f6ea492abc43b",
+      "bytes": 219
+    },
+    {
+      "path": "sources/phantom-camera-v0.12.1.1/addons/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd",
+      "sha": "a2a18ac97af2aa0d6139b219fc2a160e85176ed8",
+      "bytes": 117072
+    },
+    {
+      "path": "sources/phantom-camera-v0.12.1.1/addons/phantom_camera/scripts/phantom_camera/phantom_camera_tween_director.gd",
+      "sha": "469a35a947146de60eed78478df9331d603627dd",
+      "bytes": 1702
+    },
+    {
+      "path": "sources/phantom-camera-v0.12.1.1/addons/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd",
+      "sha": "7e383cc0cdb286087772c805ead296e2656255aa",
+      "bytes": 52766
+    },
+    {
+      "path": "sources/phantom-camera-v0.12.1.1/addons/phantom_camera/scripts/resources/camera_3d_resource.gd",
+      "sha": "f547675d87ab83d271d1d5f330ef149fc06fa6ef",
+      "bytes": 3556
+    },
+    {
+      "path": "sources/phantom-camera-v0.12.1.1/addons/phantom_camera/scripts/resources/tween_director_resource.gd",
+      "sha": "80872cef240d0c7ea7252f107be22b15a7c554d7",
+      "bytes": 5800
+    },
+    {
+      "path": "sources/phantom-camera-v0.12.1.1/addons/phantom_camera/scripts/resources/tween_resource.gd",
+      "sha": "0a3b46f86531cca4dd210d349bb8929b9b0a1660",
+      "bytes": 2122
+    },
+    {
+      "path": "sources/pulsegrid/LICENSE",
+      "sha": "47b67fff5caaef0baa32a2a43c0f20ccf668ca36",
+      "bytes": 1065
+    },
+    {
+      "path": "sources/pulsegrid/css/style.css",
+      "sha": "d789f1dd47f6c799a2a929ae29be8f9484fc6435",
+      "bytes": 14451
+    },
+    {
+      "path": "sources/pulsegrid/index.html",
+      "sha": "b413aed6a39013f5d9e902c8a5490c893736b6c5",
+      "bytes": 8341
+    },
+    {
+      "path": "sources/pulsegrid/js/audio.js",
+      "sha": "939c49ba5ab32e0d0215dfe1604611874217d870",
+      "bytes": 14887
+    },
+    {
+      "path": "sources/pulsegrid/js/chart.js",
+      "sha": "5ddfed1b151a66566f9d7812c6bab2da33ce7e90",
+      "bytes": 13291
+    },
+    {
+      "path": "sources/pulsegrid/js/game.js",
+      "sha": "890b4685473167603a89988f47be1124713ec719",
+      "bytes": 30248
+    },
+    {
+      "path": "sources/pulsegrid/js/main.js",
+      "sha": "42754ec53caae77fa4bec78885291f04d0d33f3d",
+      "bytes": 15916
+    },
+    {
+      "path": "sources/pulsegrid/js/songs.js",
+      "sha": "40b41fd43fb4b862c1a55a582d9081f189a41b37",
+      "bytes": 16165
+    },
+    {
+      "path": "sources/pulsegrid/js/storage.js",
+      "sha": "a2692f5466b378156850b5a59e74b5aec768132e",
+      "bytes": 2778
+    },
+    {
+      "path": "sources/reeboo-vfx-fddedf65/LICENSE",
+      "sha": "7050d25c27a14e6de3c1b6602fecf376b90f7c60",
+      "bytes": 1068
+    },
+    {
+      "path": "sources/reeboo-vfx-fddedf65/README.md",
+      "sha": "3ccb22deec78e54211ccb6636118ca189195637e",
+      "bytes": 4670
+    },
+    {
+      "path": "sources/reeboo-vfx-fddedf65/addons/reeboo_vfx/effects/hit_spark.tscn",
+      "sha": "1194aab31c958cffc51a0eda8b540de72025385b",
+      "bytes": 9757
+    },
+    {
+      "path": "sources/reeboo-vfx-fddedf65/addons/reeboo_vfx/shaders/vfx_add.gdshader",
+      "sha": "f035f2222ac921a349ad0abfada53f704aad728c",
+      "bytes": 301
+    },
+    {
+      "path": "sources/reeboo-vfx-fddedf65/addons/reeboo_vfx/shaders/vfx_particle.gdshaderinc",
+      "sha": "11a09bdc07f79f964376d69360cdba52a1ab8066",
+      "bytes": 6054
+    },
+    {
+      "path": "sources/reeboo-vfx-fddedf65/addons/reeboo_vfx/textures/noise_soft.png",
+      "sha": "b1eba8d1188d1f36a3c92f8db87157bfc1920b0f",
+      "bytes": 29160
+    },
+    {
+      "path": "sources/reeboo-vfx-fddedf65/addons/reeboo_vfx/vfx_effect.gd",
+      "sha": "6ab29b779fd115629ef99a7532369db4c17389ca",
+      "bytes": 6416
+    },
+    {
+      "path": "sources/reeboo-vfx-fddedf65/import.log",
+      "sha": "ad95143f41c9e6b989ab19161485215d8f89459c",
+      "bytes": 1912
+    },
+    {
+      "path": "sources/reeboo-vfx-fddedf65/probe.gd",
+      "sha": "7c1a6ad0baee049400e64d11c3b31b6f09db4d82",
+      "bytes": 1756
+    },
+    {
+      "path": "sources/reeboo-vfx-fddedf65/probe.log",
+      "sha": "b528a0887ec10868932e9e2a8c3ddf9ae3ca9f63",
+      "bytes": 360
+    },
+    {
+      "path": "sources/reeboo-vfx-fddedf65/project.godot",
+      "sha": "8389afd199157c7b605a049b93c707a5db25c092",
+      "bytes": 130
+    },
+    {
+      "path": "sources/simfile-2.1.1/LICENSE.md",
+      "sha": "0ad58fe28bfcc4da71e50f7c950a3494e51786c1",
+      "bytes": 1068
+    },
+    {
+      "path": "sources/simfile-2.1.1/setup.py",
+      "sha": "2d9932eef77672fa999a8b6e35cd1e17d4e76b04",
+      "bytes": 1602
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/__init__.py",
+      "sha": "431cd2193f68010f4c69fe9b532319db83d46565",
+      "bytes": 9246
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/_private/dedent.py",
+      "sha": "1cd141377f4b44eb6dc62598707bb3ece9ecb6da",
+      "bytes": 124
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/_private/extensions.py",
+      "sha": "19d3c16de74b4854be69aae0feab13b237eb50fe",
+      "bytes": 475
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/_private/generic.py",
+      "sha": "b2f5cdf16f40ff8f4ab141ce757ff7ce263558fe",
+      "bytes": 344
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/_private/nativeosfs.py",
+      "sha": "bca568fa08af2b6ae1b18006644721bed4391151",
+      "bytes": 3588
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/_private/path.py",
+      "sha": "359fdede5524752ecd35de14c7bfb14e35825668",
+      "bytes": 802
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/_private/property.py",
+      "sha": "890e52da15e75b926aebb3f2f83d745d9cc17906",
+      "bytes": 745
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/_private/serializable.py",
+      "sha": "5e99ce47d1f355160695d29ca3453c494b9952cb",
+      "bytes": 501
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/assets.py",
+      "sha": "c9d88acd0df5d7d2c1fa36be1157ec57c2dad186",
+      "bytes": 5702
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/base.py",
+      "sha": "1a5c65a55da03a45c8d7791c482289ad3459a084",
+      "bytes": 7208
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/dir.py",
+      "sha": "dfc59449d577db0e20080ae8fa2cfaf13b933974",
+      "bytes": 6392
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/sm.py",
+      "sha": "75962d411283aabb55084142628bf0b6130675fd",
+      "bytes": 7389
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/ssc.py",
+      "sha": "400e4e692f786caa940a74962da50175c422de63",
+      "bytes": 7656
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/timing/__init__.py",
+      "sha": "12fda98b0c5a1483579cfe50bb47e48d7ebbcf66",
+      "bytes": 6441
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/timing/_private/timingsource.py",
+      "sha": "09f7e9b151bc34597c4bdf7b830521beafa1fc20",
+      "bytes": 1075
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/timing/engine.py",
+      "sha": "319340a758f9cd6f55e04d3245a97eba6aaf5f8e",
+      "bytes": 12153
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/timing/tests/helpers.py",
+      "sha": "29fda46ab83c85828f073cc0a48bb302009e58a8",
+      "bytes": 1622
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/timing/tests/test_engine.py",
+      "sha": "65d9925054ecd4695d0e4d427eebac5c6f49ddd6",
+      "bytes": 10023
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/timing/tests/test_module.py",
+      "sha": "d5096b889014dfe12e7a5b6e91961bbf8b18516d",
+      "bytes": 6973
+    },
+    {
+      "path": "sources/simfile-2.1.1/simfile/types.py",
+      "sha": "401a5c9cf539ee323219afa22a06aedeb9e39a48",
+      "bytes": 444
+    },
+    {
+      "path": "sources/srgl-d6daef16/LICENSE",
+      "sha": "bbea71a7c9301755bebad9dc528d099fd463a2a2",
+      "bytes": 1072
+    },
+    {
+      "path": "sources/srgl-d6daef16/addons/SRGL/audio/SongPlayer.cs",
+      "sha": "7890ee53abbcf91e6724ad9e1a05a5badaeb6a96",
+      "bytes": 5030
+    },
+    {
+      "path": "sources/srgl-d6daef16/addons/SRGL/judgement/JudgementQueue.cs",
+      "sha": "b8da5a574eda68b9821b683401d1db064b5750f0",
+      "bytes": 5859
+    },
+    {
+      "path": "sources/srgl-d6daef16/addons/SRGL/judgement/TimingWindow.cs",
+      "sha": "bb0997a12a95bb50be8533924afea015b76511f4",
+      "bytes": 2680
+    },
+    {
+      "path": "sources/srgl-d6daef16/addons/SRGL/standard/LongNoteJudgementStrategy.cs",
+      "sha": "70d99b2eb37d78d8a1aef1a0089ca16335107cc3",
+      "bytes": 3294
+    },
+    {
+      "path": "sources/srgl-d6daef16/addons/SRGL/standard/TapNoteJudgementStrategy.cs",
+      "sha": "ffbffa86699130ca56946021304f0e219eaf4b85",
+      "bytes": 1731
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "schema_version": 1,
+  "role": "B",
+  "baseline_commit": "c10ecd5c8a55bbfc58845d26a9b10ffb78163a12",
+  "baseline_ledger_blob": "2aadff428877289582bf851727151bb3fb1cf1a8",
+  "initial_snapshot_note": "GitHubのmain treeから実在パス/SHAを取得した初期索引。個々の実行・権利・機能充足を認定しない。inventoryは収集先内の全ファイルで、state自身を除外する。既存成果を移動・複製しない。",
+  "inventory_count": 78,
+  "queue": [
+    {
+      "id": "B01",
+      "feature": "不足モーションを複数本一括確保",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "17本既保存、方向別専用振付・両足拍待機・連打・コンボ・中断復帰・遷移不足"
+    },
+    {
+      "id": "B02",
+      "feature": "合法AIモデル重みと楽曲条件付き推論一式",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "正規重み/固定依存/入力出力・Windows実行未確認。B01と並行して優先"
+    },
+    {
+      "id": "B03",
+      "feature": "Windows VRM0/1/VRMA表示・モデル差替・リターゲット",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "Godot-VRM欠落依存・VRMA stub、UniVRM候補不適合項目を解消"
+    },
+    {
+      "id": "B04",
+      "feature": "支持脚・足接地・IK・自然な状態遷移・骨格差",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "Dの独立正解を参照、実VRM局所再生"
+    },
+    {
+      "id": "B05",
+      "feature": "表情・髪衣装・MToon・負荷/抜け・姿勢維持",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "VRMモデル差、Windowsネイティブ描画条件"
+    }
+  ],
+  "inventory": [
+    {
+      "path": "assets/ekza-models/LICENSES.md",
+      "sha": "03187c78f9a763325503d442a188ae5b10ab57a1",
+      "bytes": 14849
+    },
+    {
+      "path": "assets/ekza-models/polybot.vrm",
+      "sha": "2deddcea06c79c14c55763999d20e1191607504c",
+      "bytes": 997048
+    },
+    {
+      "path": "assets/ekza-ual/LICENSE.md",
+      "sha": "43c49c49122bd55eacbb710b4964b658e620c2e8",
+      "bytes": 715
+    },
+    {
+      "path": "assets/ekza-ual/dance.vrma",
+      "sha": "80432fb9357bcd8c8c5f5210469b3d0d425d3724",
+      "bytes": 29216
+    },
+    {
+      "path": "assets/ekza-ual/idle.vrma",
+      "sha": "1ccb494b0fbe8880fcd5e200108f45856f2c42be",
+      "bytes": 76084
+    },
+    {
+      "path": "assets/mesh2motion-342da149/LICENSE-CC0.MD",
+      "sha": "94ad1fbd6db91a77e2890ebf92c868a1201308a6",
+      "bytes": 294
+    },
+    {
+      "path": "assets/mesh2motion-342da149/LICENSE-MIT.MD",
+      "sha": "1edc9340f9ccfba33e466dac3eddc06269b96d35",
+      "bytes": 1120
+    },
+    {
+      "path": "assets/mesh2motion-342da149/MANIFEST.md",
+      "sha": "50c02f496a3546fc90c8da1f42f95b337c1a2748",
+      "bytes": 4921
+    },
+    {
+      "path": "assets/mesh2motion-342da149/dance-arm-pump.glb",
+      "sha": "ed063c2299786ff8e8cad89a1ea5de9b3a31fc18",
+      "bytes": 63360
+    },
+    {
+      "path": "assets/mesh2motion-342da149/dance-body-roll.glb",
+      "sha": "bb6c3a6d0a45e13dd17e4e4543832b277a7c208e",
+      "bytes": 94392
+    },
+    {
+      "path": "assets/mesh2motion-342da149/dance-charleston.glb",
+      "sha": "cebd6a68a16a53fca7654e33e54c06b13a7cd1ae",
+      "bytes": 63876
+    },
+    {
+      "path": "assets/mesh2motion-342da149/dance-reach-hip.glb",
+      "sha": "b37c36137a0320c46aef1b0edd498e97188f5d96",
+      "bytes": 74376
+    },
+    {
+      "path": "assets/mesh2motion-342da149/dance-simple.glb",
+      "sha": "8ad06eb158315badf7582e1ab3d3a8b51bd003cd",
+      "bytes": 60148
+    },
+    {
+      "path": "assets/mesh2motion-342da149/idle-shakeoff.glb",
+      "sha": "1ef7453ecdee800aa9625453a58318d9231f218f",
+      "bytes": 62420
+    },
+    {
+      "path": "assets/mesh2motion-342da149/idle-subtle.glb",
+      "sha": "0a163dc71ec71ec94f7efc461d27b631480f564f",
+      "bytes": 60440
+    },
+    {
+      "path": "assets/mesh2motion-342da149/jump-land.glb",
+      "sha": "f81e2e6d66ccd8bb2193107326a102ba416e9039",
+      "bytes": 65496
+    },
+    {
+      "path": "assets/mesh2motion-342da149/jump-start.glb",
+      "sha": "03af0dc204899e564593f45cba0dfd38e44fc775",
+      "bytes": 65416
+    },
+    {
+      "path": "assets/mesh2motion-342da149/jumping-jacks.glb",
+      "sha": "6ff683ec6ba61e7bebf8cfd1cc93a71d6b81a1fe",
+      "bytes": 60172
+    },
+    {
+      "path": "assets/mesh2motion-342da149/moonwalk.glb",
+      "sha": "2b46ad567cacaefb1ebc61b189b413da4cfb08f5",
+      "bytes": 60020
+    },
+    {
+      "path": "assets/mesh2motion-342da149/strafe-left.glb",
+      "sha": "e7d6be68ff6e22ace3b172dec6ee46fb01015d1f",
+      "bytes": 60008
+    },
+    {
+      "path": "assets/mesh2motion-342da149/strafe-right.glb",
+      "sha": "7e4a2e42f21d79e56d1214b119a54c0cc328e9c2",
+      "bytes": 59876
+    },
+    {
+      "path": "assets/mesh2motion-342da149/walk-backwards.glb",
+      "sha": "9665be8cb78a283cc1c9fc8da22e1617a134bfea",
+      "bytes": 60316
+    },
+    {
+      "path": "assets/mesh2motion-342da149/walk.glb",
+      "sha": "4133b908b2d684e11bfb4f31ec9c2bbb612d3b0f",
+      "bytes": 62692
+    },
+    {
+      "path": "evidence/20261218-extra-source-manual.json",
+      "sha": "292a8db00bb1e07de8a8eb5b72d01071303ce8c5",
+      "bytes": 6842
+    },
+    {
+      "path": "evidence/mesh2motion-20261222-readback.json",
+      "sha": "ce78ccbaabba7f35794a2a209dbd8f84f1c1b496",
+      "bytes": 2913
+    },
+    {
+      "path": "evidence/mesh2motion-20261222-results.json",
+      "sha": "0767982a4fa6e04ff4b0d6a0905230d6464e3c13",
+      "bytes": 20098
+    },
+    {
+      "path": "evidence/mesh2motion-20261222-verify.mjs",
+      "sha": "634310f4ee186cd0e7ee68738150d2ceca4adf9d",
+      "bytes": 3553
+    },
+    {
+      "path": "evidence/meshoptimizer-v0.22-reference-tests.json",
+      "sha": "65b90c3a22b27104d1c58398bfd701e98981821b",
+      "bytes": 1594
+    },
+    {
+      "path": "evidence/polybot-truth-20261218.json",
+      "sha": "03738b2b9df8a59c6d0e1658d14715007274a7fe",
+      "bytes": 1020
+    },
+    {
+      "path": "evidence/three-r180-interruption-20261217.json",
+      "sha": "43b150ebe4de70eaeaf7a9adbe7f8391bb3206d4",
+      "bytes": 1865
+    },
+    {
+      "path": "evidence/three-r180-warp-reversal-20261218.json",
+      "sha": "de375e31466c4affe22aa03d38c8f19e57613870",
+      "bytes": 1639
+    },
+    {
+      "path": "fixtures/polybot-truth.json",
+      "sha": "321fa895fc39a0dec77b44c2caf04665d40e483b",
+      "bytes": 45612
+    },
+    {
+      "path": "sources/godot-vrm-e15199f98006/LICENSE",
+      "sha": "cb069513d91663ea991745a1f7df52a0317d3229",
+      "bytes": 1391
+    },
+    {
+      "path": "sources/godot-vrm-e15199f98006/addons/vrm/1.0/VRMC_vrm.gd",
+      "sha": "868caa9b92c5364ad529c620655d78852a3b69cb",
+      "bytes": 50598
+    },
+    {
+      "path": "sources/godot-vrm-e15199f98006/addons/vrm/1.0/VRMC_vrm_animation.gd",
+      "sha": "c730cb01a14695a1abf080136a7cb789bf0b9169",
+      "bytes": 42
+    },
+    {
+      "path": "sources/godot-vrm-e15199f98006/addons/vrm/README.md",
+      "sha": "ba8efdb4bec7e9dd631190705d1f69d4f624a3f2",
+      "bytes": 5338
+    },
+    {
+      "path": "sources/meshoptimizer-v0.22/LICENSE.md",
+      "sha": "ef9f5919f276b66eaa15586ccfba96c3924f2416",
+      "bytes": 1079
+    },
+    {
+      "path": "sources/meshoptimizer-v0.22/js/meshopt_decoder.js",
+      "sha": "f8318d979dd01d1d31aeac04771e50769d67c7d5",
+      "bytes": 25234
+    },
+    {
+      "path": "sources/meshoptimizer-v0.22/js/meshopt_decoder.test.js",
+      "sha": "87658b45ed7df6153bb17dc165b0aec85459ff7b",
+      "bytes": 10915
+    },
+    {
+      "path": "sources/meshoptimizer-v0.22/js/meshopt_decoder_reference.js",
+      "sha": "c09cc9467740f53530a9397776fde794f280cacb",
+      "bytes": 9379
+    },
+    {
+      "path": "sources/three-r180/LICENSE",
+      "sha": "cf781430404b0ae0ba7d8dea3457a3515dd7c9b9",
+      "bytes": 1081
+    },
+    {
+      "path": "sources/three-r180/build/three.core.js",
+      "sha": "7dcd0fbcbc04b8d9a20ecb96c1ce344cb55150d5",
+      "bytes": 1403455
+    },
+    {
+      "path": "sources/three-r180/examples/webgl_animation_skinning_morph.html",
+      "sha": "33e79413a1b5ad4d4287ec6d18ff39c780bd2629",
+      "bytes": 6279
+    },
+    {
+      "path": "sources/three-r180/package.json",
+      "sha": "fb4fe9d2224cffaf922f006cbff4b4adda87ecf5",
+      "bytes": 4635
+    },
+    {
+      "path": "sources/three-r180/src/animation/AnimationAction.js",
+      "sha": "3a1b6de872a0aaf17b2c06d817e74fef9036eee8",
+      "bytes": 19559
+    },
+    {
+      "path": "sources/three-r180/src/animation/AnimationMixer.js",
+      "sha": "6451e06ea8ae00d7b5e026b414e83f7c1b216b45",
+      "bytes": 19474
+    },
+    {
+      "path": "sources/three-r180/test/unit/src/animation/AnimationAction.tests.js",
+      "sha": "1d65e997c0afa6c8c009c2ef7ae58438f495fea7",
+      "bytes": 21906
+    },
+    {
+      "path": "sources/three-r180/test/unit/src/animation/AnimationMixer.tests.js",
+      "sha": "09bb04d5de1d6804af223a998629ee54f69011a6",
+      "bytes": 3428
+    },
+    {
+      "path": "sources/three-vrm-3.4.2-springbone/LICENSE",
+      "sha": "22ac028717596cee5fc705bb3158864f1317afe8",
+      "bytes": 1072
+    },
+    {
+      "path": "sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/package.json",
+      "sha": "fd67277eaa9e21b1b87cdb425acac0f682c163bc",
+      "bytes": 2109
+    },
+    {
+      "path": "sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/VRMSpringBoneColliderGroup.ts",
+      "sha": "270f3a866f577014e0ecae064c0b22a222c991ed",
+      "bytes": 321
+    },
+    {
+      "path": "sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/VRMSpringBoneJoint.ts",
+      "sha": "be274d0b082d722c6a3a748092df86a833532f49",
+      "bytes": 11592
+    },
+    {
+      "path": "sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/VRMSpringBoneJointSettings.ts",
+      "sha": "d326e89500c71244a62b640b4c67ac7a284a9b13",
+      "bytes": 268
+    },
+    {
+      "path": "sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/VRMSpringBoneManager.ts",
+      "sha": "2c0c76058fee0d067238197943e47713b5458bd7",
+      "bytes": 7656
+    },
+    {
+      "path": "sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/Matrix4InverseCache.ts",
+      "sha": "5e444bc5af3fcd25f04f110effe2733cbd01e858",
+      "bytes": 1485
+    },
+    {
+      "path": "sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/lowestCommonAncestor.ts",
+      "sha": "600cf5d4f3ddcedeea62d479ef2c9ea19b535021",
+      "bytes": 700
+    },
+    {
+      "path": "sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/mat4InvertCompat.ts",
+      "sha": "a68f5b2621d5dc2e9d985657c37c1cceabf2d4ff",
+      "bytes": 530
+    },
+    {
+      "path": "sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/traverseAncestorsFromRoot.ts",
+      "sha": "c95b6447e901ccffefcf34d0419d6bd7e9a638ac",
+      "bytes": 395
+    },
+    {
+      "path": "sources/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/traverseChildrenUntilConditionMet.ts",
+      "sha": "6b347e1f328638e251efc583ee6acbf7739eea51",
+      "bytes": 660
+    },
+    {
+      "path": "sources/unity-standalone-file-browser-04a5d49ed254/Assets/StandaloneFileBrowser/IStandaloneFileBrowser.cs",
+      "sha": "19c089de8af4c69757ca0e3aee79a0487cf8e19a",
+      "bytes": 768
+    },
+    {
+      "path": "sources/unity-standalone-file-browser-04a5d49ed254/Assets/StandaloneFileBrowser/Plugins/Ookii.Dialogs.dll.meta",
+      "sha": "13e560df688aece2538ab3d03b190d1dcc456b00",
+      "bytes": 2725
+    },
+    {
+      "path": "sources/unity-standalone-file-browser-04a5d49ed254/Assets/StandaloneFileBrowser/Plugins/System.Windows.Forms.dll.meta",
+      "sha": "f757441dc5a05a210bf28384f690749ff0c2aa96",
+      "bytes": 2725
+    },
+    {
+      "path": "sources/unity-standalone-file-browser-04a5d49ed254/Assets/StandaloneFileBrowser/Sample/BasicSample.cs",
+      "sha": "77e427f5b9389aaea128bd3e9defb7a0acc0ef9f",
+      "bytes": 4385
+    },
+    {
+      "path": "sources/unity-standalone-file-browser-04a5d49ed254/Assets/StandaloneFileBrowser/StandaloneFileBrowser.cs",
+      "sha": "ac2ca5f10e226632cbdd26ef938e9974f4d618b1",
+      "bytes": 7781
+    },
+    {
+      "path": "sources/unity-standalone-file-browser-04a5d49ed254/Assets/StandaloneFileBrowser/StandaloneFileBrowserWindows.cs",
+      "sha": "2bdb8c2189f640d552011df7e1acf16e1bc05881",
+      "bytes": 5345
+    },
+    {
+      "path": "sources/unity-standalone-file-browser-04a5d49ed254/LICENSE.txt",
+      "sha": "5f7ca9ed1cd2188c34d0585661d115e60980f9a0",
+      "bytes": 1072
+    },
+    {
+      "path": "sources/unity-standalone-file-browser-04a5d49ed254/README.md",
+      "sha": "fad3d1d25db32072ac2905476a703f46a647665b",
+      "bytes": 2594
+    },
+    {
+      "path": "sources/univrm-0.131.4/LICENSE.txt",
+      "sha": "f0e7895df8f8107b6e17b44d3b86bb9aefb55666",
+      "bytes": 1134
+    },
+    {
+      "path": "sources/univrm-0.131.4/Packages/UniGLTF/LICENSE.md",
+      "sha": "3299d454ffe57e9d71e9774daa31da2a7b90fc7a",
+      "bytes": 1065
+    },
+    {
+      "path": "sources/univrm-0.131.4/Packages/UniGLTF/package.json",
+      "sha": "e4520228ee1d9ade13c17c23a53643692f2b170c",
+      "bytes": 623
+    },
+    {
+      "path": "sources/univrm-0.131.4/Packages/VRM/LICENSE.md",
+      "sha": "7a9585e4b9052e1800b6a418f7e0f55a2fddd0dd",
+      "bytes": 1101
+    },
+    {
+      "path": "sources/univrm-0.131.4/Packages/VRM/package.json",
+      "sha": "0731f121bf8be03093acf00c9c57681665716556",
+      "bytes": 984
+    },
+    {
+      "path": "sources/univrm-v0.131.4/Assets/VRM10_Samples/SimpleVrma/SimpleVrma.cs",
+      "sha": "dcd4660e0fee09b38a3ef6a65069e6c50f3eeeac",
+      "bytes": 1699
+    },
+    {
+      "path": "sources/univrm-v0.131.4/Assets/VRM10_Samples/URPSample/Runtime/FileDialogForWindows.cs",
+      "sha": "ebb0f9f04a622bcb8edb751b4de11522084d54e5",
+      "bytes": 4336
+    },
+    {
+      "path": "sources/univrm-v0.131.4/Assets/VRM10_Samples/URPSample/Runtime/UrpSampleUI.cs",
+      "sha": "b952b47866b09c4256cddf1e081efefee0dce048",
+      "bytes": 1644
+    },
+    {
+      "path": "sources/univrm-v0.131.4/LICENSE.txt",
+      "sha": "f0e7895df8f8107b6e17b44d3b86bb9aefb55666",
+      "bytes": 1134
+    },
+    {
+      "path": "sources/univrm-v0.131.4/Packages/UniGLTF/package.json",
+      "sha": "e4520228ee1d9ade13c17c23a53643692f2b170c",
+      "bytes": 623
+    },
+    {
+      "path": "sources/univrm-v0.131.4/Packages/VRM10/package.json",
+      "sha": "540bebbf226b646545de6ab4ec3f61a7daff856b",
+      "bytes": 826
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "role": "D",
+  "baseline_commit": "c10ecd5c8a55bbfc58845d26a9b10ffb78163a12",
+  "baseline_ledger_blob": "5a81ec3a7da3b246c9533e40e9963cf9d7b7bd5e",
+  "initial_snapshot_note": "GitHubのmain treeから実在パス/SHAを取得した初期索引。個々の実行・権利・機能充足を認定しない。inventoryは収集先内の全ファイルで、state自身を除外する。既存成果を移動・複製しない。",
+  "inventory_count": 35,
+  "queue": [
+    {
+      "id": "D01",
+      "feature": "左右支持脚・足接地・滑走意図の独立データ",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "GroundLink前処理・既存実測資料を照合。実ラベルと再現入力を優先、未確認を正解としない"
+    },
+    {
+      "id": "D02",
+      "feature": "独立判定/得点/コンボ・同時押し/連打/hold fixture",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "既存osu!mania試験を参照、STEP DRIVEの仕様に適合する独立正解"
+    },
+    {
+      "id": "D03",
+      "feature": "任意曲自動譜面・AI生成・音画同期の独立評価",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "未知曲/BPM変化/イントロ無音/低信頼度/異常入力の正解"
+    },
+    {
+      "id": "D04",
+      "feature": "Windowsネイティブ性能・入力音声遅延・GPU/VRM負荷",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "WASAPI候補不足依存、Windows実機測定面の不足解消"
+    },
+    {
+      "id": "D05",
+      "feature": "Windows配布/ランタイム/権利/クリーン環境検査",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "公開・依存・容量・権利/クレジット・再現手順"
+    }
+  ],
+  "inventory": [
+    {
+      "path": "evidence/2026-12-17-audio-node-access.md",
+      "sha": "ddbf1c785f035474fa0d7a9ec7fc5c8efd678ddf",
+      "bytes": 1112
+    },
+    {
+      "path": "evidence/2026-12-17-audio-partial-node.md",
+      "sha": "3116fadb9c67cf411d505963a72a3120c77ed3ab",
+      "bytes": 1764
+    },
+    {
+      "path": "evidence/20261218-extra-source-manual.json",
+      "sha": "507229719b4f79d82b90c037e8cd0687b5080a18",
+      "bytes": 2481
+    },
+    {
+      "path": "evidence/20261218-opensim-bilateral-grf-audit.json",
+      "sha": "a53b0b49feda8e8e4360a5a871a9b20b4ea20f2a",
+      "bytes": 13550
+    },
+    {
+      "path": "fixtures/osu-mania-hold-input-14.json",
+      "sha": "9a79d49e23923b5de64391499d35504fc1eac6eb",
+      "bytes": 6858
+    },
+    {
+      "path": "fixtures/osu-mania-sudden-death.json",
+      "sha": "d4d823aec35050ae004a9a8a97dd3d9d9ee7b663",
+      "bytes": 1165
+    },
+    {
+      "path": "sources/audio-latency-test/LICENSE",
+      "sha": "74359db725520c50cb201d077eaf434bfee2d490",
+      "bytes": 1064
+    },
+    {
+      "path": "sources/audio-latency-test/README.md",
+      "sha": "602058f2d66d55393d21d6339a428ee52664b515",
+      "bytes": 6287
+    },
+    {
+      "path": "sources/audio-latency-test/package.json",
+      "sha": "764137e51d25d8973be9566862a6b46b94ea6f69",
+      "bytes": 845
+    },
+    {
+      "path": "sources/audio-latency-test/src/audio-latency-test.d.ts",
+      "sha": "0f371bcf583f6b18f9ff9adf251215c388eefa64",
+      "bytes": 2253
+    },
+    {
+      "path": "sources/audio-latency-test/src/audio-latency-test.js",
+      "sha": "0f3362ecc879d46f913abccb671df1acc583910d",
+      "bytes": 17543
+    },
+    {
+      "path": "sources/audio-latency-test/test/core.test.mjs",
+      "sha": "32495617b743b2a96797a5e641cb561842c7b508",
+      "bytes": 4791
+    },
+    {
+      "path": "sources/groundlink/GRF/scripts/Process_Raw_Forces.ipynb",
+      "sha": "906473de48eafb7a0c9e3e421288f84e60f071bf",
+      "bytes": 4874
+    },
+    {
+      "path": "sources/groundlink/GRF/scripts/data_processing_utility.py",
+      "sha": "0eaabf77ed070caf09afd6e4d8d0d5313e7f83e8",
+      "bytes": 2174
+    },
+    {
+      "path": "sources/groundlink/GRF/scripts/process_force.py",
+      "sha": "11beeea51e6222ed38f62716a011aca43625b86e",
+      "bytes": 10899
+    },
+    {
+      "path": "sources/groundlink/LICENSE",
+      "sha": "23d86dfa954a0aa6ff0584e59d8eaad8e37d83c7",
+      "bytes": 1069
+    },
+    {
+      "path": "sources/osu-mania/LICENCE",
+      "sha": "9ffcc70c132b8f05cbbc199ca2af257600b40ee3",
+      "bytes": 1092
+    },
+    {
+      "path": "sources/osu-mania/osu.Game.Rulesets.Mania.Tests/ManiaScoreProcessorTest.cs",
+      "sha": "1516aaf058582509906022135c75e9b0807bf46f",
+      "bytes": 1787
+    },
+    {
+      "path": "sources/osu-mania/osu.Game.Rulesets.Mania.Tests/Mods/TestSceneManiaModSuddenDeath.cs",
+      "sha": "15c49ab0a06674a219311659bb3e9bbd8903826a",
+      "bytes": 2318
+    },
+    {
+      "path": "sources/osu-mania/osu.Game.Rulesets.Mania.Tests/TestSceneHoldNoteInput.cs",
+      "sha": "d0b5174748c14ef8c19e665a76d2b57393ab87e8",
+      "bytes": 21449
+    },
+    {
+      "path": "sources/osu-mania/osu.Game.Rulesets.Mania.Tests/TestSceneLegacyReplayPlayback.cs",
+      "sha": "f95c0c186f1dad2ddef2e31758dee137981099b7",
+      "bytes": 38235
+    },
+    {
+      "path": "sources/osu-mania/osu.Game.Rulesets.Mania.Tests/osu.Game.Rulesets.Mania.Tests.csproj",
+      "sha": "9c42f72a90865d99a0ef52a9aa5b5d7483cf1b01",
+      "bytes": 708
+    },
+    {
+      "path": "sources/osu-mania/osu.Game.Rulesets.Mania/Scoring/ManiaHitWindows.cs",
+      "sha": "abff91926a1d0a048303a2b623c1ee88b7cc6eea",
+      "bytes": 7045
+    },
+    {
+      "path": "sources/osu-mania/osu.Game.Rulesets.Mania/Scoring/ManiaScoreProcessor.cs",
+      "sha": "dfd6ed6dd2456ebf3b680f321cb18be4f61c7dcd",
+      "bytes": 3663
+    },
+    {
+      "path": "sources/osu-mania/osu.Game/Beatmaps/IBeatmapDifficultyInfo.cs",
+      "sha": "0875a60d751041867496e2e2aa5486c596fac726",
+      "bytes": 7887
+    },
+    {
+      "path": "sources/osu-mania/osu.Game/Rulesets/Scoring/HitResult.cs",
+      "sha": "46c0371d9f9aca8a172fa4dfdbe68f615606cce5",
+      "bytes": 15390
+    },
+    {
+      "path": "sources/osu-mania/osu.Game/Rulesets/Scoring/HitWindows.cs",
+      "sha": "f4d1fe1e1435f034f10899b1acd048d32b0ba84f",
+      "bytes": 5196
+    },
+    {
+      "path": "sources/osu-mania/osu.Game/Rulesets/Scoring/ScoreProcessor.cs",
+      "sha": "0dbb5b2000db82934a749b7d92c24ce4edfbae2a",
+      "bytes": 24137
+    },
+    {
+      "path": "sources/osu-mania/osu.TestProject.props",
+      "sha": "7e87bc54149c5733be5250256b3f376f5741968e",
+      "bytes": 527
+    },
+    {
+      "path": "sources/three-r180-stats/LICENSE",
+      "sha": "cf781430404b0ae0ba7d8dea3457a3515dd7c9b9",
+      "bytes": 1081
+    },
+    {
+      "path": "sources/three-r180-stats/examples/jsm/libs/stats.module.js",
+      "sha": "0d372ba2603efa8f8b61d7c69ab8bb7ef7093a7b",
+      "bytes": 3514
+    },
+    {
+      "path": "sources/three-r180-stats/stats.js-LICENSE",
+      "sha": "d3f2e9b7b9f15ce2ac38dc66a431023ee9371238",
+      "bytes": 1082
+    },
+    {
+      "path": "sources/xj-audio-latency/ImprovedLatencyMeasurer.cs",
+      "sha": "ffe2110d65fde44c6383387777dfa38c8e3d593e",
+      "bytes": 16292
+    },
+    {
+      "path": "sources/xj-audio-latency/LICENSE",
+      "sha": "0faade3730a36d3ebef98c8e303c4982c3166910",
+      "bytes": 1063
+    },
+    {
+      "path": "sources/xj-audio-latency/XJAudioLatencyTester.csproj",
+      "sha": "c5406d25944389fb3e78dafb6c8ac0671aaec211",
+      "bytes": 2689
+    }
+  ]
+}

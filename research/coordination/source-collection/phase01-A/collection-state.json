@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "role": "A",
+  "baseline_commit": "c10ecd5c8a55bbfc58845d26a9b10ffb78163a12",
+  "baseline_ledger_blob": "4a68186f7d80197ad7526e6edfd072bf05d76f72",
+  "initial_snapshot_note": "GitHubのmain treeから実在パス/SHAを取得した初期索引。個々の実行・権利・機能充足を認定しない。inventoryは収集先内の全ファイルで、state自身を除外する。既存成果を移動・複製しない。",
+  "inventory_count": 90,
+  "queue": [
+    {
+      "id": "A01",
+      "feature": "Windowsネイティブ音楽時計・ゲームエンジン・入力・ビルド",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "Godot既収集候補・Linux局所試験あり。Windows実機、キー/パッド、破損音源の処理は未確証"
+    },
+    {
+      "id": "A02",
+      "feature": "4レーン判定・ホールド・同時押し・得点・精度",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "CのSRGL/GDQuest/simfile等を共有参照。欠落依存・ホールド途中離上・複数入力・局所試験を優先"
+    },
+    {
+      "id": "A03",
+      "feature": "任意楽曲デコード・BPM/拍/オンセット/構造・5難易度自動生成",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "3合法曲×15譜面、未知曲実生成・曲ID連携が不足。最優先で未取得コード一式と入力出力を収集"
+    },
+    {
+      "id": "A04",
+      "feature": "音源/譜面/振付同期・曲ID・ローカル保存・再読込",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "共通音楽時刻、イベント/中断/再開・生成物の永続化を収集"
+    },
+    {
+      "id": "A05",
+      "feature": "画面遷移・B/Cイベント結合・設定・結果",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "Cの画面演出を参照し機能連携だけ補う"
+    },
+    {
+      "id": "A06",
+      "feature": "02/03/04詳細ロードマップ・各担当成果対応表",
+      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
+      "next": "実取得/実測を根拠に詳細化、未確定項目明記"
+    }
+  ],
+  "inventory": [
+    {
+      "path": "evidence/20261218-extra-source-manual.json",
+      "sha": "db7456c5a94edd82a651ee65b8fb1b5b37ca6731",
+      "bytes": 2939
+    },
+    {
+      "path": "evidence/20261218-fsm-local.json",
+      "sha": "28c5af82d7c539be74bc75df27e6197cb96ab4fb",
+      "bytes": 1095
+    },
+    {
+      "path": "evidence/20261218-godot-native-audio-fixtures/broken.wav",
+      "sha": "1e8a04d3ee2b3a89274cd226cf3935617817264b",
+      "bytes": 13
+    },
+    {
+      "path": "evidence/20261218-godot-native-audio-fixtures/input.mp3",
+      "sha": "49c4d7a15f07cb0af47ac79ee5e8f9e265380a20",
+      "bytes": 16526
+    },
+    {
+      "path": "evidence/20261218-godot-native-audio-fixtures/input.ogg",
+      "sha": "6a36e161d92cf776107612a0e8d28c732fadfecb",
+      "bytes": 6964
+    },
+    {
+      "path": "evidence/20261218-godot-native-audio-fixtures/input.wav",
+      "sha": "22ce1070c8394c0b498458ffa7ccc9aeb6310efd",
+      "bytes": 176478
+    },
+    {
+      "path": "evidence/20261218-godot-native-audio-fixtures/unsupported.ogg",
+      "sha": "8516dd9f5140de28d8b0403736256231b6ac5d30",
+      "bytes": 18228
+    },
+    {
+      "path": "evidence/20261218-godot-native-audio-readback.json",
+      "sha": "d8a852cdb6d78fe595ce80dce0688c772ce81eab",
+      "bytes": 16130
+    },
+    {
+      "path": "evidence/20261218-godot-native-audio-reproduce.sh",
+      "sha": "694071ff9c94aa9e2b49cecec2fc82453e4886f6",
+      "bytes": 806
+    },
+    {
+      "path": "evidence/20261218-godot-native-audio-test.gd",
+      "sha": "650b5035ef92455ac565d340635c3a643e7cfca5",
+      "bytes": 2799
+    },
+    {
+      "path": "evidence/20261218-godot-native-audio.json",
+      "sha": "28e3a4e369145bfe5b220494a708044374be2bf7",
+      "bytes": 3354
+    },
+    {
+      "path": "evidence/20261218-godot-native-audio.log",
+      "sha": "f9f02de4b8542a873fe2f7e5f956fad33659bbdd",
+      "bytes": 3726
+    },
+    {
+      "path": "evidence/20261218-mitt-local.json",
+      "sha": "9090055f6778bea34a7e860b124596507bb5af2a",
+      "bytes": 3606
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/LICENSE.md",
+      "sha": "05519693673e35cc80bba699e69af3de1d9886d7",
+      "bytes": 1134
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/SOURCE_MANIFEST.json",
+      "sha": "46a323a0eea4b0bf4af1ba446e4f1ab04c90ce9e",
+      "bytes": 5152
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/README.md",
+      "sha": "d0d7c9df5c1d9529a188e4156bbb8c95d0f57f05",
+      "bytes": 619
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/conductor.gd",
+      "sha": "c703fa106731f25f984bb3aab95b93038fa499ca",
+      "bytes": 5305
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/conductor.gd.uid",
+      "sha": "d597f5a7bfe9708ae641434c2e9fc5d1c20bb997",
+      "bytes": 20
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/metronome.gd",
+      "sha": "bde6b5a359974db4265e843b68b3f5e4ebbdf2d2",
+      "bytes": 778
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/metronome.gd.uid",
+      "sha": "222a78fe922667b62979d7a3ef3c40712ac06e04",
+      "bytes": 20
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/note_manager.gd",
+      "sha": "a658aa2585d011d2bc36582d9ddfd28f6b6939df",
+      "bytes": 4420
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/note_manager.gd.uid",
+      "sha": "4b341530020b6e28636e4a67c3fa689dd294e1d8",
+      "bytes": 20
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/play_stats.gd",
+      "sha": "46a48e88ee345cb6f79b07794b48ec7d5a516a82",
+      "bytes": 515
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/game_state/play_stats.gd.uid",
+      "sha": "a573378e2ff683d00ddcaf3384ac402ab4ba6d5e",
+      "bytes": 20
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/globals/enums.gd",
+      "sha": "a8964819334c221559dcd140103e577d75a63b23",
+      "bytes": 148
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/globals/enums.gd.uid",
+      "sha": "72ff4414bbd6e9edcb9e3d995b2ce10353b1c9db",
+      "bytes": 20
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/globals/global_settings.gd",
+      "sha": "71d941e537a3eb205cc0e6e7685b0dda5139241f",
+      "bytes": 443
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/globals/global_settings.gd.uid",
+      "sha": "ee9c4456fe5333142547c5dc36a33bd49da08fa2",
+      "bytes": 20
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/globals/one_euro_filter.gd",
+      "sha": "a8b865dea154d12d358fd0fec0f721ff385e8e0e",
+      "bytes": 1310
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/globals/one_euro_filter.gd.uid",
+      "sha": "252abbbfa05f21de1c55f3c0adb6a80c9a80579d",
+      "bytes": 20
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/objects/guide/guide.gd",
+      "sha": "2b8033cff020b0b478afedc7566c6025e21a13ed",
+      "bytes": 349
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/objects/guide/guide.gd.uid",
+      "sha": "080a968d3475c51892ebfdcf5ecb9d567073d9e7",
+      "bytes": 20
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/objects/guide/guide.tscn",
+      "sha": "fb5d7429f0b21dc356a776ac3683aa2b90fe8566",
+      "bytes": 381
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/objects/note/note.gd",
+      "sha": "aac8449d38c8b0d65c1ecdea33131ecb5e8e8a00",
+      "bytes": 1927
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/objects/note/note.gd.uid",
+      "sha": "d7db7aefa0a5dcd55c4bcf94bf3916e4994cd5dd",
+      "bytes": 19
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/objects/note/note.tscn",
+      "sha": "a5ad586f48b854284fd472165245c14d4c661722",
+      "bytes": 445
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/project.godot",
+      "sha": "2bdca97bb37f7594a9906fad8628db16e1162508",
+      "bytes": 2779
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/scenes/main/main.gd",
+      "sha": "602f177166a66da0873937b77fe730cbcb81e5a1",
+      "bytes": 7502
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/scenes/main/main.gd.uid",
+      "sha": "801884673e527b5f57a2b16344f44ea2e275fc69",
+      "bytes": 20
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/scenes/main/main.tscn",
+      "sha": "2c15480b61745d15b5d36e387794c1b640c78030",
+      "bytes": 10012
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/scenes/main/pause_handler.gd",
+      "sha": "791474457f1760ece0fb5bec5b1f0c875e912f30",
+      "bytes": 275
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/audio/rhythm_game/scenes/main/pause_handler.gd.uid",
+      "sha": "1358245b8fd611adf3ae0c42b4eec0423608d619",
+      "bytes": 19
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/loading/runtime_save_load/README.md",
+      "sha": "44b4b6f98d3d1e6fa69e205509832ce13cd9adfd",
+      "bytes": 1815
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/loading/runtime_save_load/project.godot",
+      "sha": "cd112235cb58e64cd5efcef39e4d1cbafae46c69",
+      "bytes": 1229
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/loading/runtime_save_load/runtime_save_load.gd",
+      "sha": "f904e12724acc2eda3867777fbf398df857c6e05",
+      "bytes": 10749
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/loading/runtime_save_load/runtime_save_load.gd.uid",
+      "sha": "9538aa2690eaa5ed975ca5011254daa1e2b56668",
+      "bytes": 20
+    },
+    {
+      "path": "sources/godot-demo-projects-4.7-6ad6167/loading/runtime_save_load/runtime_save_load.tscn",
+      "sha": "322951c43ef9fa6efff79d21f8ba49ed42a22365",
+      "bytes": 8564
+    },
+    {
+      "path": "sources/howler-2.2.4/LICENSE.md",
+      "sha": "29686f511f6fbe01c49365d7cea7469180fe89b3",
+      "bytes": 1088
+    },
+    {
+      "path": "sources/howler-2.2.4/dist/howler.core.min.js",
+      "sha": "3901ac4fa38d37aedbf65b836dab7cdeb0bd6f31",
+      "bytes": 26924
+    },
+    {
+      "path": "sources/howler-2.2.4/dist/howler.js",
+      "sha": "bb5a463ec7e0724df30d2ecc539612396ef7297c",
+      "bytes": 107970
+    },
+    {
+      "path": "sources/howler-2.2.4/package.json",
+      "sha": "82ea2c02f3077bb9a48bbe7b2470c8b7a6dbee3c",
+      "bytes": 1931
+    },
+    {
+      "path": "sources/howler-2.2.4/src/howler.core.js",
+      "sha": "5198bdfcd09ee0cf8ae7135c9e455cc493873fc3",
+      "bytes": 82687
+    },
+    {
+      "path": "sources/howler-2.2.4/src/plugins/howler.spatial.js",
+      "sha": "6ae0fdcd8fcc4031d7d49e805540888da05a72e4",
+      "bytes": 25281
+    },
+    {
+      "path": "sources/howler-2.2.4/tests/core.html5audio.html",
+      "sha": "ecf3ae6737c98a1e1d8b60d6a5105117df1f7b3b",
+      "bytes": 445
+    },
+    {
+      "path": "sources/howler-2.2.4/tests/core.webaudio.html",
+      "sha": "7c16bae63424d3bb8e9cf0c42d8536ae118b5ae1",
+      "bytes": 415
+    },
+    {
+      "path": "sources/howler-2.2.4/tests/js/core.html5audio.js",
+      "sha": "cd546ef7d358a57503b7171b0f085540132143ce",
+      "bytes": 4909
+    },
+    {
+      "path": "sources/howler-2.2.4/tests/js/core.webaudio.js",
+      "sha": "f669031015d1adc4566ed8dd9a4dc5744ecb5f44",
+      "bytes": 5028
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/LICENSE",
+      "sha": "b01dd40697c1d7e1b941c6681f179093e1087b09",
+      "bytes": 1110
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/lib/state-machine.js",
+      "sha": "b8b9e379a7890021cfc34c34d367ea86daa961f4",
+      "bytes": 20517
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/package-lock.json",
+      "sha": "b860621903eb80af925ffabc2f2ba681b779e5e8",
+      "bytes": 207823
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/package.json",
+      "sha": "7eee8a9df35838ac57b39eb1109a48ffd764bfc3",
+      "bytes": 1259
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/src/app.js",
+      "sha": "786e7f70bce596a2ebd034dd8b76cc5849efa16f",
+      "bytes": 3598
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/src/config.js",
+      "sha": "21601df6894893f9168d053b75e72b5eb46dac91",
+      "bytes": 4896
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/src/jsm.js",
+      "sha": "f83c8dec6bc238873d2b8c9f6f766549e1718e94",
+      "bytes": 5928
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/src/plugin.js",
+      "sha": "491e25acd1489b4c6f48d90a512c55c0c9c93a77",
+      "bytes": 1093
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/src/plugin/history.js",
+      "sha": "46799c0a7ee6d26100ccfeec438e905aedf7b17d",
+      "bytes": 2212
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/src/plugin/visualize.js",
+      "sha": "0bee32b7fee85119618c0ba09e4efb27d4ed57b0",
+      "bytes": 4902
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/src/util/camelize.js",
+      "sha": "b2645fd6a159c1377757333edd023688ed6b9681",
+      "bytes": 974
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/src/util/exception.js",
+      "sha": "cf62304863fa6db1acb844f17958eb39d22c40ef",
+      "bytes": 224
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/src/util/mixin.js",
+      "sha": "330664b0acb6663d5500029ee8fcaf2f078c809a",
+      "bytes": 279
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/test/helpers/lifecycle_logger.js",
+      "sha": "fc9eb3400c216c6ebdbd00782e852d0f2d3237a0",
+      "bytes": 588
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/test/lifecycle.js",
+      "sha": "347ebf42c6efce3c1df0628658333807612001ba",
+      "bytes": 47057
+    },
+    {
+      "path": "sources/javascript-state-machine-3.1.0/test/transitions.js",
+      "sha": "942a3b41e220763668a425967e958dcb73d7267b",
+      "bytes": 12027
+    },
+    {
+      "path": "sources/mitt-3.0.1/LICENSE",
+      "sha": "84c52fe2cf2c2b2bd658d4cbde20aade62584cf2",
+      "bytes": 1069
+    },
+    {
+      "path": "sources/mitt-3.0.1/package.json",
+      "sha": "e51397cb4104da5424936208509d2aa0dc73313f",
+      "bytes": 2313
+    },
+    {
+      "path": "sources/mitt-3.0.1/src/index.ts",
+      "sha": "17672aa17604b0251ee139dd9deb56b4aa18b397",
+      "bytes": 3723
+    },
+    {
+      "path": "sources/mitt-3.0.1/test/index_test.ts",
+      "sha": "31c94957bac21f9db937f4cd0ab90ff8987bed20",
+      "bytes": 5310
+    },
+    {
+      "path": "sources/mitt-3.0.1/tsconfig.json",
+      "sha": "6d1b988879e9f21984a5ff72becfe566e1eb0a3c",
+      "bytes": 240
+    },
+    {
+      "path": "sources/screenfull-6.0.2/index.d.ts",
+      "sha": "413270db0649da08b3353af64bb5be68cfd6e443",
+      "bytes": 4706
+    },
+    {
+      "path": "sources/screenfull-6.0.2/index.js",
+      "sha": "d4f47df2983639dbcfca66c137e89da76fd39cf7",
+      "bytes": 3515
+    },
+    {
+      "path": "sources/screenfull-6.0.2/license",
+      "sha": "fa7ceba3eb4a9657a9db7f3ffca4e4e97a9019de",
+      "bytes": 1117
+    },
+    {
+      "path": "sources/screenfull-6.0.2/package.json",
+      "sha": "b0205a0481535631a012cc1e4af6679824f794ce",
+      "bytes": 772
+    },
+    {
+      "path": "sources/tweenjs-25.0.0/LICENSE",
+      "sha": "0de4f0b667617bcd4a7619c1a0c6b29a8d229442",
+      "bytes": 1166
+    },
+    {
+      "path": "sources/tweenjs-25.0.0/package.json",
+      "sha": "f5d7db1b24b1898b6131a9aefd45f4bdbc06c7e0",
+      "bytes": 2122
+    },
+    {
+      "path": "sources/tweenjs-25.0.0/src/Easing.ts",
+      "sha": "e9ed93bc12d3d66a9e4e0bf59dfda00507aab840",
+      "bytes": 5887
+    },
+    {
+      "path": "sources/tweenjs-25.0.0/src/Group.ts",
+      "sha": "1fbae2a79544cdb0354cfb906a04434457c96027",
+      "bytes": 2706
+    },
+    {
+      "path": "sources/tweenjs-25.0.0/src/Interpolation.ts",
+      "sha": "d1b801e5b70663c659ea98876716aa2775c0147b",
+      "bytes": 2138
+    },
+    {
+      "path": "sources/tweenjs-25.0.0/src/Now.ts",
+      "sha": "9b51feeb42f9f34d88f0e0b74ccdf79a5e3ec307",
+      "bytes": 64
+    },
+    {
+      "path": "sources/tweenjs-25.0.0/src/Sequence.ts",
+      "sha": "a66c6aab34f55d6fae0cee3da90cc07bb08e123e",
+      "bytes": 138
+    },
+    {
+      "path": "sources/tweenjs-25.0.0/src/Tween.ts",
+      "sha": "fed7745ea3163cf5ae9c5509026e8db89b29d756",
+      "bytes": 16664
+    }
+  ]
+}
