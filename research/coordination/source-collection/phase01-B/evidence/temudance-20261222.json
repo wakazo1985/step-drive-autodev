@@ -1,0 +1,195 @@
+{
+  "upstream": "https://github.com/surrey-nlp/TeMuDance/tree/b278116ff8cf9b96ba8459ea0d97ceb06730e20e",
+  "source_files": [
+    {
+      "path": "LICENSE",
+      "blob": "0a24e66a3b64efbc79365fda981ef9c622ebbd90"
+    },
+    {
+      "path": "README.md",
+      "blob": "4ea982f05289f41803dd879bea8e87e649c96ac9"
+    },
+    {
+      "path": "dance_pipeline/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "dance_pipeline/conditions.py",
+      "blob": "01432de603c3940f04ce16d1f479cd402902b262"
+    },
+    {
+      "path": "dance_pipeline/files.py",
+      "blob": "832d30e2992d515ebd93be749463f4574b519d99"
+    },
+    {
+      "path": "dance_pipeline/generate.py",
+      "blob": "298358ec50c5ff5cfc0f93e930ecb3626b788e3e"
+    },
+    {
+      "path": "dance_pipeline/music_ddim.py",
+      "blob": "208bf12874b44d1b39413f80220199c3603a765c"
+    },
+    {
+      "path": "dance_pipeline/networks/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "dance_pipeline/networks/alignment.py",
+      "blob": "b697703e5a2ab313e0566a7bb3d4aaf81d27286f"
+    },
+    {
+      "path": "dance_pipeline/networks/control.py",
+      "blob": "950d33eb163a5705f63c16078db7599a8db8b175"
+    },
+    {
+      "path": "dance_pipeline/networks/motion.py",
+      "blob": "04ef38d8ada1257c3196c7191fe6c30d86b4fecb"
+    },
+    {
+      "path": "dance_pipeline/networks/music_backbone.py",
+      "blob": "cab6948da56edf609e16b4ca9fcd36cee0e8ab94"
+    },
+    {
+      "path": "dance_pipeline/networks/network.py",
+      "blob": "b508dace6d6f22ae3c457c6a8bd4583e68bb401c"
+    },
+    {
+      "path": "dance_pipeline/networks/prior.py",
+      "blob": "0b1e1b1c08373444d3e02862944f84e3d64d3af8"
+    },
+    {
+      "path": "dance_pipeline/networks/rotary.py",
+      "blob": "7f9410d04bfce12cfd7a19c7a8de9ebbf9ce4540"
+    },
+    {
+      "path": "dance_pipeline/networks/temporal.py",
+      "blob": "0caa17a60016d8cb94749b625ae571990242df3c"
+    },
+    {
+      "path": "dance_pipeline/networks/text.py",
+      "blob": "ea9ac2a043f5ef2afc918def40d5c6627df1af0b"
+    },
+    {
+      "path": "dance_pipeline/networks/three_part.py",
+      "blob": "0d94bc978230a631364be3f261b44bd914e52878"
+    },
+    {
+      "path": "dance_pipeline/networks/utils.py",
+      "blob": "dbc24da98f4d560373d1dff5502b693646bd8972"
+    },
+    {
+      "path": "dance_pipeline/preprocessing/LICENSE-HumanML3D",
+      "blob": "f8ed64ecca86dab2870d0032491ff038a9ac8b68"
+    },
+    {
+      "path": "dance_pipeline/preprocessing/README.md",
+      "blob": "9e4452cace12eb79b8456fe5553cd47fd2926756"
+    },
+    {
+      "path": "dance_pipeline/preprocessing/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "dance_pipeline/preprocessing/motion_representation_319.py",
+      "blob": "763c256c2ac7978f7706cbb1f3f9ccbf99990062"
+    },
+    {
+      "path": "dance_pipeline/preprocessing/music_wav.py",
+      "blob": "4f7f3cf5763342edb905bb7fc332c92c7c5961d7"
+    },
+    {
+      "path": "dance_pipeline/release.json",
+      "blob": "74e12b480a89e863d829a9f246bd2bd12e81f5d5"
+    },
+    {
+      "path": "dance_pipeline/requirements.txt",
+      "blob": "21b61bb672e4aac24e37e5dfac5dfc2b6ab81cbf"
+    },
+    {
+      "path": "dance_pipeline/runtime.py",
+      "blob": "b4c4090b635b71089967fa6eec95d06106e7af74"
+    },
+    {
+      "path": "dance_pipeline/sampling.py",
+      "blob": "8b8b0a33f32943376f08328aa6e8c94380ac9341"
+    }
+  ],
+  "source_blob_checks": 28,
+  "python_syntax_checks": 22,
+  "local_runs": [
+    {
+      "source_blob_checks": 5,
+      "python_syntax_checks": 3,
+      "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+      "torch_installed": false
+    },
+    {
+      "source_blob_checks": 5,
+      "python_syntax_checks": 5,
+      "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+      "torch_installed": false
+    },
+    {
+      "source_blob_checks": 5,
+      "python_syntax_checks": 5,
+      "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+      "torch_installed": false
+    },
+    {
+      "source_blob_checks": 5,
+      "python_syntax_checks": 4,
+      "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+      "torch_installed": false
+    },
+    {
+      "source_blob_checks": 5,
+      "python_syntax_checks": 3,
+      "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+      "torch_installed": false
+    },
+    {
+      "source_blob_checks": 3,
+      "python_syntax_checks": 2,
+      "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+      "torch_installed": false
+    }
+  ],
+  "checkpoint_manifest": {
+    "music": {
+      "filename": "Music.pt",
+      "sha256": "cb54d04b1cd0f58b6f109f6f74f9acf5017b89df8d0e2bf7a0366b9115a2543c",
+      "source_sha256": "b222f0d8e13b824e6f912fa57736d5d36673206ec2c2c9a8e9874b577ec904ea",
+      "bytes": 211541887,
+      "training_step_or_epoch": 1300,
+      "tensors": 447,
+      "url": "https://drive.google.com/open?id=1J-pyrZtXQJeiSKpNtUxR4LzhQtchWDJ_"
+    },
+    "alignment": {
+      "filename": "Alignment.pt",
+      "sha256": "34cd86908559f0c8ff99a6e1fe1b436fdb4e6acfa56c4d552ab9c3561a5a07fb",
+      "source_sha256": "1298e6bd3c5e7d00dc2fdda411b8c0be1cdcb9c1adfb4bdbdd9f377273163b99",
+      "bytes": 400380763,
+      "training_step_or_epoch": 5500,
+      "tensors": 476,
+      "url": "https://drive.google.com/open?id=1yDYkl70v3JOwpFiyDruuWUt0-0gEFcj1"
+    },
+    "controlnet": {
+      "filename": "Controlnet.pt",
+      "sha256": "67c3a781abe51d639fead391b36c24900a055db32eb480600a18df2ab592da25",
+      "source_sha256": "2594163343d7a63dc926cf453ade0158ee1deee0821e69802647b4ca57fe3113",
+      "bytes": 159867737,
+      "training_step_or_epoch": 2750,
+      "tensors": 288,
+      "url": "https://drive.google.com/open?id=1buAdiIj2Cn-2J9CGGLKJNHUfWwbzRxfW"
+    }
+  },
+  "checkpoint_actual_downloads": 0,
+  "real_inferences": 0,
+  "windows_runs": 0,
+  "limitations": [
+    "MIT source only; no checkpoint-specific terms confirmed",
+    "FineDance data non-commercial scientific research; trained model permission not inferred",
+    "Python 3.9 requested, local syntax only Python 3.12; torch missing",
+    "four-second windows, no long-sequence or runtime interruption demonstrated"
+  ]
+}

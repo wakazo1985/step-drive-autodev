@@ -278,3 +278,12 @@
 - 残件：連打向けの拍刻みと4方向専用ダンス、両足リズム待機、MISS中断→待機→成功復帰の遷移素材/コード、足接地・滑走意図の独立正解、12種×3BPMの実測（今回の移動/待機を独立したダンス振付と水増ししない）、Windows VRM読込/変換/再生、音楽条件付き合法AI重みと推論。次回はopen-vrma等の個別権利/実バイナリ、合法的な学習済み重み、音楽特徴量・独立入力/出力を優先し継続。工程01未合格、他担当・正本・ゲーム本体は変更しない。
 
 - 保存後の再取得照合：main `087b43ea0ce93c6c4ec0e7d1390ba9c7383629fa` の更新対象21/21ファイルを再取得し、GLB15本は原典バイナリ内容およびblob SHAが一致、他6ファイルは保存入力本文が一致。詳細 [再取得照合記録](phase01-B/evidence/mesh2motion-20261222-readback.json)。
+
+
+## 2026-12-22｜01-B 音楽・動作指示型AI生成 TeMuDance 固定版の推論ソース収集
+- 最新main 0e9c09d0e5aeb7ba100c5480f482f80851679cc5、正本とA/C/D台帳を確認。既存17モーションは固定素材として保持し、AI生成と区別。
+- 原典 https://github.com/surrey-nlp/TeMuDance/tree/b278116ff8cf9b96ba8459ea0d97ceb06730e20e 、論文 https://arxiv.org/abs/2604.17005 、大学記録 https://openresearch.surrey.ac.uk/esploro/outputs/conferenceProceeding/TeMuDance-Contrastive-Alignment-Based-Textual-Control-for/991203727302346 、DOI https://doi.org/10.1145/3767308.3835954 。MITソースの推論入口、モデル、拡散サンプラー、音楽入力特徴、重み検証、依存定義、許諾文の28原典を無改変保存。保存先 phase01-B/sources/temudance-b278116f/。
+- 入力：4秒WAV、15360Hz、61440 samples、120 frames/30fps、705音楽特徴＋512ジャンル特徴。出力319 dims＝4接地＋3 root＋52×6回転。音楽単独/動作テキスト指定（区間start/end）を生成、CPU/CUDA指定、SHA256照合・weights_onlyロード。固定モーション再生ではない。曲全体のシームレス生成・VRMリターゲット・MISS中断/復帰は未検証。SMPL-X/PyTorch3Dは3D関節復元で追加必要。
+- release.jsonの上流公称重みサイズ：Music.pt 211541887 bytes、Alignment.pt 400380763 bytes、Controlnet.pt 159867737 bytes。3件のSHA256/URLは上流manifest原文を保存。重み固有の商用/再配布条件は確認できず、学習元FineDance https://github.com/li-ronghui/FineDance/blob/main/LICENSE は非商用研究限定。コードMITから重み許諾を推定しない。HumanML3D・SMPL-X・外部エンコーダの利用条件は個別確認必須。MusicInfuserは映像生成で骨格出力候補から除外、旧EDGEとの比較ではTeMuDanceには時間区間指定が実在するが採用保留。
+- 局所実検査：Python 3.12.16 AST 構文22/22、Git blob SHA1の独立計算28/28一致。公開推論指定Python 3.9、PyTorch 2.8.0、numpy 1.23.5、librosa 0.11.0 等。実行環境torch未導入、重み本体0、推論0、Windows実機0。出力サンプル未取得。検査結果 [JSON](phase01-B/evidence/temudance-20261222.json)。
+- Aへの引継ぎ：権利が明示されたモデルで音楽入力差分・同一seed比較・指定区間の意図一致・4秒窓間の連続性を検証し、52関節のVRM変換と接地/滑り独立正解を用意する。重み未許諾のためTeMuDanceを製品採用しない。工程01未合格、ゲーム本体/設定変更なし。
