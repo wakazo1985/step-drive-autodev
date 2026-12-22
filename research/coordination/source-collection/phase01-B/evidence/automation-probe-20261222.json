@@ -1,0 +1,42 @@
+{
+  "stage": "read",
+  "main": "b5b7e7d4c144180163271cf57189364fb9a7f3ba",
+  "files": [
+    {
+      "path": "ROADMAP.md",
+      "sha": "a5b51b9bf3451a931edee83c9e7b8c2da57763bc",
+      "bytes": 35153
+    },
+    {
+      "path": "research/coordination/source-collection/phase01-B/collection-state.json",
+      "sha": "1f5b99a5118c5d9de5ffbec53f0a45f9a9a48796",
+      "bytes": 14916
+    }
+  ],
+  "events": [
+    {
+      "name": "local_text_size",
+      "error": "ReferenceError: TextEncoder is not defined; corrected by UTF-8 length calculation"
+    },
+    {
+      "name": "mcp__codex_apps__github_fetch",
+      "ms": 469,
+      "error": null
+    },
+    {
+      "name": "mcp__codex_apps__github_fetch_file",
+      "ms": 413,
+      "error": null
+    },
+    {
+      "name": "mcp__codex_apps__github_fetch_file",
+      "ms": 395,
+      "error": null
+    },
+    {
+      "name": "mcp__codex_apps__github_fetch_file",
+      "ms": 424,
+      "error": "[{\"type\":\"text\",\"text\":\"GitHub API error 404: {\\\"message\\\":\\\"Not Found\\\",\\\"documentation_url\\\":\\\"https://docs.github.com/rest/repos/contents#get-repository-content\\\",\\\"status\\\":\\\"404\\\"}\"}]"
+    }
+  ]
+}
