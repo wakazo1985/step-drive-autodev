@@ -267,3 +267,12 @@
 - 静的検査（保存ソースの原典一致確認後、文字列条件6件）：Windows Player分岐=PASS；Win32 OS標準DLL=PASS；VRM0.x許容=PASS；再読込・表示=PASS；選択取消時に既存モデル維持=FAIL；正しい *.vrm フィルタ=FAIL。合格4/6。Unity Editor限定だった前回の不足に対し、Windows Player分岐からWin32 Comdlg32.dllを直接利用する同版実コードを確保した。SFB固有の追加DLLは不要。ただし、選択取消前に既存モデルを破棄すること、拡張子指定 "vrm" と "*" + ext により "*vrm" となること、256文字バッファ、複数選択フラグ・単一戻り値は制作前の検証/修正対象。実機確認なし。VRM表示/差替えの実動作合格とは扱わない。
 - Aへの引継ぎ：02で両候補のうちUniVRM同版の実ファイルを優先して検証し、03ではVRM0/1、選択取消、非VRM、破損VRM、長い/日本語パス、連続差替え、Mono/IL2CPPビルドの試験を行い、04で同梱条件を確認する。エンジン採用は未決定。既存SimpleVrma.csのEditor限定分岐は未変更。
 - 今回：新規実ファイル10件、原典と保存後の内容・blob照合10/10。Windows実機試験0、AIモデル重み/推論/新規モーション取得0。工程01未合格。次は音楽条件付きAIモデル・実重みと権利、VRM/VRMA実動作検証、足接地・遷移の不足収集。
+
+
+## 2026-12-22｜01-B 即時実行：モーション実バイナリ15本取得・圧縮展開検査
+
+- 正本/既存台帳を main 8f88bdf75463fdb64d758e20147026e18132bc4b から確認。phase01-B に既存モーション実体2本（dance.vrma / idle.vrma）、polybot.vrmはモデルのためモーション数に含めない。
+- Mesh2Motion 固定版 `342da14956893dab0d2a4687588c2ce09f423e01` の未保存ダンス5本を優先取得し、さらにmoonwalk・jumping-jacks・方向別4本・待機/復帰候補2本・ジャンプ開始/着地2本を取得。合計15本・973008 bytes、個別SHA256重複なし。既存VRMA2本を含め保存対象モーション実体17本（GLB 15、VRMA 2）。ダンス種別の内訳はGLBダンス5＋moonwalk1＋既存dance.vrma1、両足jumping-jacks1、移動4、待機idle-subtle1＋既存idle.vrma1、復帰候補idle-shakeoff1、ジャンプ開始/着地2。いずれも見た目/接地/支持脚の独立正解は未判定。
+- 素材の原典・権利・各ハッシュ/尺/用途は [取得台帳](phase01-B/assets/mesh2motion-342da149/MANIFEST.md)。15ファイルはCC0原典を無改変で取得しGit blobを原典と一致確認。原典ライセンスを同梱。
+- 局所検査（Node v24.24.0、既存 meshoptimizer v0.22 reference decoder）：GLB構造、60 compressed buffer viewsの展開、各66 joints・198 channels、時間単調増加・有限値・回転ノルム・全身ボーンチャンネルを確認。実施15、局所合格15、不合格0。詳細 [実行ログ](phase01-B/evidence/mesh2motion-20261222-results.json) と [試験コード](phase01-B/evidence/mesh2motion-20261222-verify.mjs)。Windows/VRM上の実再生0、AI重み取得0、AI推論0。元バイナリのハッシュはデコード前に取得し、メモリ上でのデコード変化を保存ファイルに反映しない。
+- 残件：連打向けの拍刻みと4方向専用ダンス、両足リズム待機、MISS中断→待機→成功復帰の遷移素材/コード、足接地・滑走意図の独立正解、12種×3BPMの実測（今回の移動/待機を独立したダンス振付と水増ししない）、Windows VRM読込/変換/再生、音楽条件付き合法AI重みと推論。次回はopen-vrma等の個別権利/実バイナリ、合法的な学習済み重み、音楽特徴量・独立入力/出力を優先し継続。工程01未合格、他担当・正本・ゲーム本体は変更しない。
