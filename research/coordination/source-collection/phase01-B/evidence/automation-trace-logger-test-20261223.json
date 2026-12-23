@@ -18,10 +18,73 @@
         "end_line": 1
       },
       "start_utc": "2026-12-23T01:10:49.110Z",
+      "state": "success",
+      "end_utc": "2026-12-23T01:10:51.365Z",
+      "elapsed_ms": 444,
+      "result": {
+        "sha": "a5b51b9bf3451a931edee83c9e7b8c2da57763bc",
+        "lines": 1,
+        "display_url": "https://github.com/wakazo1985/step-drive-autodev/blob/main/ROADMAP.md"
+      }
+    },
+    {
+      "sequence": 2,
+      "kind": "checkpoint",
+      "tool": "mcp__codex_apps__github_create_file",
+      "args": {
+        "repo": "wakazo1985/step-drive-autodev",
+        "branch": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/automation-trace-logger-test-20261223.json",
+        "prior_blob_sha": null,
+        "content_bytes": 1882
+      },
+      "start_utc": "2026-12-23T01:10:49.111Z",
+      "state": "success",
+      "end_utc": "2026-12-23T01:10:50.502Z",
+      "elapsed_ms": 1391,
+      "result": {
+        "commit_sha": "cc2616a6d59f967ab0a159bd2654a77f88c4ec33"
+      }
+    },
+    {
+      "sequence": 3,
+      "kind": "checkpoint_readback",
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/automation-trace-logger-test-20261223.json"
+      },
+      "start_utc": "2026-12-23T01:10:50.502Z",
+      "state": "success",
+      "end_utc": "2026-12-23T01:10:50.921Z",
+      "elapsed_ms": 419,
+      "result": {
+        "sha": "159c91b84a030cdcf2782e6642a25832d7fd644b",
+        "body_match": true
+      }
+    },
+    {
+      "sequence": 4,
+      "kind": "work",
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/__trace_test_nonexistent_20261223__.json"
+      },
+      "start_utc": "2026-12-23T01:10:51.365Z",
       "state": "started"
     }
   ],
-  "checkpoint_results": [],
+  "checkpoint_results": [
+    {
+      "label": "start-read",
+      "sha": "159c91b84a030cdcf2782e6642a25832d7fd644b",
+      "match": true,
+      "commit_sha": "cc2616a6d59f967ab0a159bd2654a77f88c4ec33"
+    }
+  ],
   "limitations": [
     "B task remains paused; this test does not exercise its scheduled runtime.",
     "A scheduler kill before a checkpoint response is persisted can only be located from the last saved started/plan record.",
