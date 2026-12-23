@@ -4,14 +4,81 @@
   "task_id": "6b20be5450f48191b03f2f9ab27ada4a",
   "started_at": "2026-12-23T01:22:25.982Z",
   "path": "research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-22-25-982Z-inline.json",
-  "events": [],
+  "events": [
+    {
+      "n": 1,
+      "tool": "mcp__codex_apps__github_create_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "branch": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-22-25-982Z-inline.json",
+        "message": "[skip ci] B inline run trace bootstrap",
+        "content_bytes": 508
+      },
+      "start": "2026-12-23T01:22:25.982Z",
+      "status": "success",
+      "end": "2026-12-23T01:22:27.960Z",
+      "ms": 1978,
+      "result": {
+        "sha": "40b69a7d5773500910f98a89aab08e4eb2950163",
+        "success": null,
+        "content_bytes": null
+      }
+    },
+    {
+      "n": 2,
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-22-25-982Z-inline.json"
+      },
+      "start": "2026-12-23T01:22:27.960Z",
+      "status": "success",
+      "end": "2026-12-23T01:22:28.382Z",
+      "ms": 422,
+      "result": {
+        "sha": "549b9193d5ed9d7c5ef0bdcf0f509aab602b10ab",
+        "success": null,
+        "content_bytes": 508
+      }
+    },
+    {
+      "n": 3,
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "c4738f001df254be1b1bd33e76c1e7b65a732b49",
+        "path": "research/coordination/source-collection/phase01-B/evidence/phase01-b-execution-gate.mjs"
+      },
+      "start": "2026-12-23T01:22:28.382Z",
+      "status": "success",
+      "end": "2026-12-23T01:22:28.757Z",
+      "ms": 375,
+      "result": {
+        "sha": "307103bbaf9737d44edb46590fe22d72b83472da",
+        "success": null,
+        "content_bytes": 5717
+      }
+    }
+  ],
   "state": "running",
   "gate": {
+    "schema": 1,
     "status": "running",
-    "stage": "bootstrap",
-    "planned": [
-      "fetch fixed gate",
-      "read main and B state"
-    ]
+    "started_at": "2026-12-23T01:22:28.758Z",
+    "stage_order": [
+      "read",
+      "select",
+      "acquire",
+      "test",
+      "save",
+      "readback"
+    ],
+    "events": [],
+    "results": {},
+    "last_success": null,
+    "stage": null,
+    "termination_reason": null
   }
 }
