@@ -1243,12 +1243,463 @@
         "success": null,
         "content_chars": null
       }
+    },
+    {
+      "tool": "mcp__codex_apps__github_update_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "branch": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-37-43-903Z-manual-B01.json",
+        "message": "[skip ci] B01 diagnostic trace save-start",
+        "sha": "d9bc9439cddd2cfc1a3eca88d26ccc4908fe7462",
+        "content_length": 61449
+      },
+      "start": "2026-12-23T01:38:49.540Z",
+      "status": "success",
+      "ms": 1606,
+      "end": "2026-12-23T01:38:51.146Z",
+      "result": {
+        "sha": "c8417ce9ff0ae36c861ab15d93f50bcaa0bb13c9",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-37-43-903Z-manual-B01.json"
+      },
+      "start": "2026-12-23T01:38:51.146Z",
+      "status": "success",
+      "ms": 538,
+      "end": "2026-12-23T01:38:51.684Z",
+      "result": {
+        "sha": "faca7b44b8309743288a7d93c4f7e1916ab986ee",
+        "success": null,
+        "content_chars": 61449
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch",
+      "args": {
+        "url": "https://api.github.com/repos/wakazo1985/step-drive-autodev/commits/main"
+      },
+      "start": "2026-12-23T01:38:51.684Z",
+      "status": "success",
+      "ms": 579,
+      "end": "2026-12-23T01:38:52.263Z",
+      "result": {
+        "sha": null,
+        "success": null,
+        "content_chars": 64338
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch",
+      "args": {
+        "url": "https://api.github.com/repos/wakazo1985/step-drive-autodev/git/trees/79bd3567e74383edb0b465fab673cf0ed01cb885?recursive=1"
+      },
+      "start": "2026-12-23T01:38:52.263Z",
+      "status": "success",
+      "ms": 528,
+      "end": "2026-12-23T01:38:52.791Z",
+      "result": {
+        "sha": null,
+        "success": null,
+        "content_chars": 185368
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "c8417ce9ff0ae36c861ab15d93f50bcaa0bb13c9",
+        "path": "research/coordination/source-collection/phase01-B/collection-state.json"
+      },
+      "start": "2026-12-23T01:38:52.791Z",
+      "status": "success",
+      "ms": 1574,
+      "end": "2026-12-23T01:38:54.365Z",
+      "result": {
+        "sha": "267b4f4e285dfde937f4b8380828cc5bd4e273e0",
+        "success": null,
+        "content_chars": 21466
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "c8417ce9ff0ae36c861ab15d93f50bcaa0bb13c9",
+        "path": "research/coordination/source-collection/phase01-B.md"
+      },
+      "start": "2026-12-23T01:38:54.365Z",
+      "status": "success",
+      "ms": 402,
+      "end": "2026-12-23T01:38:54.767Z",
+      "result": {
+        "sha": "235b70aff7804811bd85e590eb055f800c3fd6b8",
+        "success": null,
+        "content_chars": 61872
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 13248
+      },
+      "start": "2026-12-23T01:38:54.768Z",
+      "status": "success",
+      "ms": 1024,
+      "end": "2026-12-23T01:38:55.792Z",
+      "result": {
+        "sha": "99201529aa794a4fcb2a58696bebe9a5418dddd1",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 68392
+      },
+      "start": "2026-12-23T01:38:55.792Z",
+      "status": "success",
+      "ms": 908,
+      "end": "2026-12-23T01:38:56.700Z",
+      "result": {
+        "sha": "a993007a00a50a9f239f2c2a94ca9e54e21fed96",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 17324
+      },
+      "start": "2026-12-23T01:38:56.701Z",
+      "status": "success",
+      "ms": 614,
+      "end": "2026-12-23T01:38:57.315Z",
+      "result": {
+        "sha": "fa82b73a6b2bcf66c5f9b40d60024b2335f84452",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_tree",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "base_tree_sha": "79bd3567e74383edb0b465fab673cf0ed01cb885",
+        "tree_elements": [
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_03.bvh",
+            "sha": "e650043206ba63dcdbf0161669940e0b0bd43607",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_04.bvh",
+            "sha": "d17ad1ffec8981a75c04fedd21f5d533d667dc86",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_05.bvh",
+            "sha": "4950b1223ac2b032c343800b0d07da12a35be0fa",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_02.bvh",
+            "sha": "24d2c6f184f2f3251a3a950f1cbe5e0ff93f08f9",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_06.bvh",
+            "sha": "46983152132696d3dd7c1498de59fa2bf521fce1",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_09.bvh",
+            "sha": "6b3f8ed3492c0bd60066bdbb4016ddc3a7b5392f",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_08.bvh",
+            "sha": "d0b4a9903aee9af8fff13987419c743b52573ac1",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_07.bvh",
+            "sha": "42faf5ea978e58a41a262bdea89dfb18de78e5ca",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_11.bvh",
+            "sha": "adc98725f4ab25b8ec2cb58400e6637b60f3114b",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_12.bvh",
+            "sha": "5e767f44814ebc4db9d3297298b75c2a933e8d5c",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_10.bvh",
+            "sha": "2a86160d7df26ac75f5af2fb23222f7f9e3202cd",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_13.bvh",
+            "sha": "8af76c3c8b6c87e806415c13fec75b66fd8d0334",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_16.bvh",
+            "sha": "d30861a594e1b0e9ad3c9fc1ae1ee2d08eab9b19",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_14.bvh",
+            "sha": "160bb7689108e7a904c0a0f8e2c7987bb5a5cefa",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_15.bvh",
+            "sha": "3a60cb0251e80f7d33b936a325e786856f4fdd2c",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_17.bvh",
+            "sha": "44dfd4e80106727a4da21f02104a3e0e9ee6a4ed",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_20.bvh",
+            "sha": "eac69ec64413edfbfaeac2d211dd5014613fa5f1",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_19.bvh",
+            "sha": "0362e5aa0d5866d422d58da8e567636c35a179fd",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_09.bvh",
+            "sha": "6adf8b6d093ce749eab104c22342b2a0fc5854bd",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_18.bvh",
+            "sha": "f452797f6f82f0362b92bfc403e078fc8cb5683a",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_12.bvh",
+            "sha": "ece118e5e22d6d262c2b20d67adadd28f4946bef",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_11.bvh",
+            "sha": "d083c907849a058109aedeffdf87ddd98df5e470",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_10.bvh",
+            "sha": "0ed6f18e148f662ba59e18b47f8c5a4a72f56bb8",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_13.bvh",
+            "sha": "b4608222f59598c531d56aa9f0ef6db7819042f1",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_17.bvh",
+            "sha": "c7c39990dc4a6edff11dd7e6c4bbfe24530d5423",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_14.bvh",
+            "sha": "8e45a48c28f70af6fd3fa92efe77383a84f5de18",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_22.bvh",
+            "sha": "384966c794b5f67b676c6ff708c8886e14a53dc8",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_16.bvh",
+            "sha": "bd1522db07ecc9c12db4a80ddc110ea98d5464e8",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/055/55_01.bvh",
+            "sha": "f07941862552c8f50d7765e7d1451ffdb72d2a75",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/060/60_05.bvh",
+            "sha": "c6e4c646b42eb31ef619932f31919ffe622f4b5e",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/060/60_10.bvh",
+            "sha": "65922f57161e24876a6a18ba9d226e619f187965",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/055/55_02.bvh",
+            "sha": "4872180d44a5b79b8639a76d577297ef2ddd068f",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/061/61_10.bvh",
+            "sha": "a665329514bd03dea6155616283b086d8b3e460c",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/061/61_05.bvh",
+            "sha": "15b4a3d5ba44af0b5f256acc942fe4f93cf33b8a",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/READMEFIRST.txt",
+            "sha": "99201529aa794a4fcb2a58696bebe9a5418dddd1",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/cmu-mocap-index-text.txt",
+            "sha": "a993007a00a50a9f239f2c2a94ca9e54e21fed96",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/MANIFEST.json",
+            "sha": "fa82b73a6b2bcf66c5f9b40d60024b2335f84452",
+            "content_length": null
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/collection-state.json",
+            "sha": null,
+            "content_length": 26985
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B.md",
+            "sha": null,
+            "content_length": 62530
+          }
+        ]
+      },
+      "start": "2026-12-23T01:38:57.316Z",
+      "status": "success",
+      "ms": 2933,
+      "end": "2026-12-23T01:39:00.249Z",
+      "result": {
+        "sha": "e5f6963522fc6213293b29343efead1965219bab",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_commit",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "parent_sha": "c8417ce9ff0ae36c861ab15d93f50bcaa0bb13c9",
+        "tree_sha": "e5f6963522fc6213293b29343efead1965219bab",
+        "message": "[skip ci] 01-B01 collect verified CMU dance BVH motion files in one batch"
+      },
+      "start": "2026-12-23T01:39:00.249Z",
+      "status": "success",
+      "ms": 561,
+      "end": "2026-12-23T01:39:00.810Z",
+      "result": {
+        "sha": "f12458f8861feb2d28590620dfe01729e7757f40",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_update_ref",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "branch_name": "main",
+        "sha": "f12458f8861feb2d28590620dfe01729e7757f40",
+        "expected_sha": "c8417ce9ff0ae36c861ab15d93f50bcaa0bb13c9",
+        "force": false
+      },
+      "start": "2026-12-23T01:39:00.810Z",
+      "status": "success",
+      "ms": 1620,
+      "end": "2026-12-23T01:39:02.430Z",
+      "result": {
+        "sha": null,
+        "success": true,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch",
+      "args": {
+        "url": "https://api.github.com/repos/wakazo1985/step-drive-autodev/git/trees/main?recursive=1"
+      },
+      "start": "2026-12-23T01:39:02.430Z",
+      "status": "success",
+      "ms": 542,
+      "end": "2026-12-23T01:39:02.972Z",
+      "result": {
+        "sha": null,
+        "success": null,
+        "content_chars": 199050
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "main",
+        "path": "research/coordination/source-collection/phase01-B/collection-state.json"
+      },
+      "start": "2026-12-23T01:39:02.973Z",
+      "status": "success",
+      "ms": 429,
+      "end": "2026-12-23T01:39:03.402Z",
+      "result": {
+        "sha": "4a536d01b9d4dc53204f45ed54c56c9c143644eb",
+        "success": null,
+        "content_chars": 26985
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "main",
+        "path": "research/coordination/source-collection/phase01-B.md"
+      },
+      "start": "2026-12-23T01:39:03.402Z",
+      "status": "success",
+      "ms": 484,
+      "end": "2026-12-23T01:39:03.886Z",
+      "result": {
+        "sha": "45c55e598136862a8669a163303382d679c9d2dc",
+        "success": null,
+        "content_chars": 62530
+      }
     }
   ],
-  "state": "running",
+  "state": "passed",
   "selected_count": 34,
   "upstream_commit": "09a07f54f3bbb58797325f009282d0b2048a2871",
-  "stage": "save-start",
+  "stage": "terminal",
   "plan": [
     {
       "path": "data/005/05_02.bvh",
@@ -1903,5 +2354,15 @@
         "description": "salsa dance"
       }
     ]
+  },
+  "end": "2026-12-23T01:39:03.886Z",
+  "termination_reason": "Actual motion batch persisted and verified from main",
+  "result": {
+    "commit": "f12458f8861feb2d28590620dfe01729e7757f40",
+    "files": 34,
+    "bytes": 28805079,
+    "sha_size_matches": 34,
+    "doc_matches": 3,
+    "failed": []
   }
 }
