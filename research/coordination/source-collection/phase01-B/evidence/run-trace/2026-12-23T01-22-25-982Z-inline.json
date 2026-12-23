@@ -1105,9 +1105,48 @@
         "success": null,
         "content_bytes": 44829
       }
+    },
+    {
+      "n": 59,
+      "tool": "mcp__codex_apps__github_update_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "branch": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-22-25-982Z-inline.json",
+        "message": "[skip ci] B inline run trace readback",
+        "sha": "fbaca1ebeca1116429cca8790d7edf9a84c8a1c0",
+        "content_bytes": 46253
+      },
+      "start": "2026-12-23T01:23:07.781Z",
+      "status": "success",
+      "end": "2026-12-23T01:23:09.533Z",
+      "ms": 1752,
+      "result": {
+        "sha": "3fb58fe9c65d728ce8eff8d31c0854ef1021dd20",
+        "success": null,
+        "content_bytes": null
+      }
+    },
+    {
+      "n": 60,
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-22-25-982Z-inline.json"
+      },
+      "start": "2026-12-23T01:23:09.534Z",
+      "status": "success",
+      "end": "2026-12-23T01:23:09.991Z",
+      "ms": 456,
+      "result": {
+        "sha": "71a622c76cae2038c4ed0e883f9a96973b9ca174",
+        "success": null,
+        "content_bytes": 46253
+      }
     }
   ],
-  "state": "running",
+  "state": "passed",
   "gate": {
     "schema": 1,
     "status": "passed",
@@ -1336,6 +1375,8 @@
     "last_success": "readback",
     "stage": "readback",
     "termination_reason": "All six required stages executed, verified and read back",
-    "ended_at": "2026-12-23T01:23:07.780Z"
-  }
+    "ended_at": "2026-12-23T01:23:07.780Z",
+    "last_verified_checkpoint": "71a622c76cae2038c4ed0e883f9a96973b9ca174"
+  },
+  "termination_reason": "All six required stages executed, verified and read back"
 }
