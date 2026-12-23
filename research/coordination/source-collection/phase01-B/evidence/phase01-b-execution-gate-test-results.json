@@ -1,0 +1,170 @@
+{
+  "type": "local_control_flow_tests_with_mocked_stage_evidence_and_checkpoint",
+  "total": 12,
+  "passed": 12,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "all-six-stages-pass",
+      "passed": true,
+      "called": [
+        "read",
+        "select",
+        "acquire",
+        "test",
+        "save",
+        "readback"
+      ],
+      "checkpoint_count": 14,
+      "status": "passed",
+      "termination_reason": "All six required stages executed, verified and read back",
+      "last_success": "readback"
+    },
+    {
+      "name": "search-only-zero-files",
+      "passed": true,
+      "called": [
+        "read",
+        "select",
+        "acquire"
+      ],
+      "checkpoint_count": 7,
+      "status": "blocked",
+      "termination_reason": "acquire: search-only / zero acquired files",
+      "last_success": "select"
+    },
+    {
+      "name": "missing-handler",
+      "passed": true,
+      "called": [
+        "read",
+        "select"
+      ],
+      "checkpoint_count": 7,
+      "status": "blocked",
+      "termination_reason": "acquire: handler not executed",
+      "last_success": "select"
+    },
+    {
+      "name": "upstream-error-original",
+      "passed": true,
+      "called": [
+        "read",
+        "select",
+        "acquire"
+      ],
+      "checkpoint_count": 7,
+      "status": "blocked",
+      "termination_reason": "GitHub API error 404: Not Found",
+      "last_success": "select"
+    },
+    {
+      "name": "unlicensed-source",
+      "passed": true,
+      "called": [
+        "read",
+        "select"
+      ],
+      "checkpoint_count": 5,
+      "status": "blocked",
+      "termination_reason": "select: redistribution rights not verified",
+      "last_success": "read"
+    },
+    {
+      "name": "already-existing-source",
+      "passed": true,
+      "called": [
+        "read",
+        "select",
+        "acquire"
+      ],
+      "checkpoint_count": 7,
+      "status": "blocked",
+      "termination_reason": "acquire: missing verified new bytes/SHA: research/coordination/source-collection/phase01-B/sources/test/input.py",
+      "last_success": "select"
+    },
+    {
+      "name": "test-failed",
+      "passed": true,
+      "called": [
+        "read",
+        "select",
+        "acquire",
+        "test"
+      ],
+      "checkpoint_count": 9,
+      "status": "blocked",
+      "termination_reason": "test: failed; preserve failure evidence, never claim PASS",
+      "last_success": "acquire"
+    },
+    {
+      "name": "no-main-update",
+      "passed": true,
+      "called": [
+        "read",
+        "select",
+        "acquire",
+        "test",
+        "save"
+      ],
+      "checkpoint_count": 11,
+      "status": "blocked",
+      "termination_reason": "save: main update not confirmed",
+      "last_success": "test"
+    },
+    {
+      "name": "readback-mismatch",
+      "passed": true,
+      "called": [
+        "read",
+        "select",
+        "acquire",
+        "test",
+        "save",
+        "readback"
+      ],
+      "checkpoint_count": 13,
+      "status": "blocked",
+      "termination_reason": "readback: blob mismatch research/coordination/source-collection/phase01-B/sources/test/input.py",
+      "last_success": "save"
+    },
+    {
+      "name": "outside-B-path",
+      "passed": true,
+      "called": [
+        "read",
+        "select",
+        "acquire"
+      ],
+      "checkpoint_count": 7,
+      "status": "blocked",
+      "termination_reason": "acquire: path out of B scope: ROADMAP.md",
+      "last_success": "select"
+    },
+    {
+      "name": "checkpoint-start-failed",
+      "passed": true,
+      "called": [],
+      "checkpoint_count": 3,
+      "status": "blocked",
+      "termination_reason": "checkpoint: save/readback not verified",
+      "last_success": null
+    },
+    {
+      "name": "terminal-checkpoint-failed",
+      "passed": true,
+      "called": [
+        "read",
+        "select",
+        "acquire",
+        "test",
+        "save",
+        "readback"
+      ],
+      "checkpoint_count": 15,
+      "status": "blocked",
+      "termination_reason": "checkpoint: save/readback not verified",
+      "last_success": "readback"
+    }
+  ]
+}
