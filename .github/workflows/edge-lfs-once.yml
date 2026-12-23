@@ -1,0 +1,70 @@
+name: STEP DRIVE EDGE LFS one-time collection
+on:
+  workflow_dispatch:
+    inputs:
+      free_lfs_confirmed:
+        description: 'Confirm Git LFS budget is $0 with overage blocked'
+        type: boolean
+        required: true
+        default: false
+permissions:
+  contents: write
+jobs:
+  collect:
+    if: github.repository == 'wakazo1985/step-drive-autodev' && github.ref == 'refs/heads/main' && inputs.free_lfs_confirmed == true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      EDGE_PATH: research/coordination/source-collection/phase01-B/sources/edge-aistpp-4d8440e/model.safetensors
+      EDGE_URL: https://huggingface.co/ZeyuLing/Motius-EDGE-AISTPP/resolve/4d8440edeb35c6330c7a3997183fb2033f4cddf7/model.safetensors
+      EDGE_SHA256: c2da726c0e8132bfc68bbb70fc66cac3dc3eb9f7d5e7cb60997c5104027ad64f
+      EDGE_BYTES: '197896484'
+      GIT_LFS_SKIP_SMUDGE: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          fetch-depth: 1
+          lfs: false
+          persist-credentials: true
+      - name: Acquire exact published weights and validate before upload
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -e "$EDGE_PATH"
+          test -d "$(dirname "$EDGE_PATH")"
+          git lfs version
+          git lfs install --local
+          curl --fail --location --retry 2 --max-time 300 "$EDGE_URL" -o "$EDGE_PATH"
+          test "$(stat -c%s "$EDGE_PATH")" = "$EDGE_BYTES"
+          printf '%s  %s\n' "$EDGE_SHA256" "$EDGE_PATH" | sha256sum --check
+          git lfs track "$EDGE_PATH"
+          git add .gitattributes "$EDGE_PATH"
+          printf 'version https://git-lfs.github.com/spec/v1\noid sha256:%s\nsize %s\n' "$EDGE_SHA256" "$EDGE_BYTES" > "$RUNNER_TEMP/expected-pointer"
+          git show ":$EDGE_PATH" > "$RUNNER_TEMP/actual-pointer"
+          cmp "$RUNNER_TEMP/expected-pointer" "$RUNNER_TEMP/actual-pointer"
+          git lfs fsck --objects
+          test "$(git diff --cached --name-only | wc -l)" = 2
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Collect verified EDGE weights via Git LFS'
+          git lfs fsck --objects
+      - name: Upload only the verified model, then publish pointer
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD^)"
+          git lfs push --object-id origin "$EDGE_SHA256"
+          git push origin HEAD:refs/heads/main
+      - name: Fetch independently from remote and verify exact bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 origin main
+          test "$(git rev-parse FETCH_HEAD)" = "$(git rev-parse HEAD)"
+          git show "FETCH_HEAD:$EDGE_PATH" | cmp - "$RUNNER_TEMP/expected-pointer"
+          git -c lfs.storage="$RUNNER_TEMP/verify-lfs" lfs fetch origin FETCH_HEAD --include="$EDGE_PATH" --exclude=""
+          object="$RUNNER_TEMP/verify-lfs/objects/${EDGE_SHA256:0:2}/${EDGE_SHA256:2:2}/$EDGE_SHA256"
+          test "$(stat -c%s "$object")" = "$EDGE_BYTES"
+          printf '%s  %s\n' "$EDGE_SHA256" "$object" | sha256sum --check
+          printf 'Verified remote LFS object: %s bytes, SHA256=%s\n' "$EDGE_BYTES" "$EDGE_SHA256"
