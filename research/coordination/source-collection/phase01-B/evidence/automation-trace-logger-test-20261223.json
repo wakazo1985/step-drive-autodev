@@ -4,7 +4,7 @@
   "target": "wakazo1985/step-drive-autodev",
   "branch": "main",
   "started_at": "2026-12-23T01:10:49.110Z",
-  "state": "running",
+  "state": "finished",
   "events": [
     {
       "sequence": 1,
@@ -74,7 +74,53 @@
         "path": "research/coordination/source-collection/phase01-B/evidence/__trace_test_nonexistent_20261223__.json"
       },
       "start_utc": "2026-12-23T01:10:51.365Z",
-      "state": "started"
+      "state": "error",
+      "end_utc": "2026-12-23T01:10:53.472Z",
+      "elapsed_ms": 370,
+      "error_original": [
+        {
+          "type": "text",
+          "text": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "kind": "checkpoint",
+      "tool": "mcp__codex_apps__github_update_file",
+      "args": {
+        "repo": "wakazo1985/step-drive-autodev",
+        "branch": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/automation-trace-logger-test-20261223.json",
+        "prior_blob_sha": "159c91b84a030cdcf2782e6642a25832d7fd644b",
+        "content_bytes": 3993
+      },
+      "start_utc": "2026-12-23T01:10:51.365Z",
+      "state": "success",
+      "end_utc": "2026-12-23T01:10:52.633Z",
+      "elapsed_ms": 1268,
+      "result": {
+        "commit_sha": "4e3fe13ee1af7ff00a559cab9c25339b8f3861a7",
+        "content_sha": "434b66e5affbcf1ad778bf207ad713e33b360edf"
+      }
+    },
+    {
+      "sequence": 6,
+      "kind": "checkpoint_readback",
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/automation-trace-logger-test-20261223.json"
+      },
+      "start_utc": "2026-12-23T01:10:52.633Z",
+      "state": "success",
+      "end_utc": "2026-12-23T01:10:53.102Z",
+      "elapsed_ms": 469,
+      "result": {
+        "sha": "434b66e5affbcf1ad778bf207ad713e33b360edf",
+        "body_match": true
+      }
     }
   ],
   "checkpoint_results": [
@@ -83,6 +129,12 @@
       "sha": "159c91b84a030cdcf2782e6642a25832d7fd644b",
       "match": true,
       "commit_sha": "cc2616a6d59f967ab0a159bd2654a77f88c4ec33"
+    },
+    {
+      "label": "read-success-next-read-start",
+      "sha": "434b66e5affbcf1ad778bf207ad713e33b360edf",
+      "match": true,
+      "commit_sha": "4e3fe13ee1af7ff00a559cab9c25339b8f3861a7"
     }
   ],
   "limitations": [
@@ -94,5 +146,17 @@
     "begin": "function begin(name,args,kind=\"work\"){\n const evt={sequence:log.events.length+1,kind,tool:name,args,start_utc:now(),state:\"started\"};log.events.push(evt);return evt;\n}",
     "finish": "async function finish(evt,fn,format){\n const t=Date.now();try{const r=await fn();const v=unwrap(r);evt.end_utc=now();evt.elapsed_ms=Date.now()-t;evt.state=r.isError||v.isError||v.status===\"ERROR\"?\"error\":\"success\";if(evt.state===\"error\")evt.error_original=r.content??v;else evt.result=format?format(v):v;return {ok:evt.state===\"success\",v,r};}catch(e){evt.end_utc=now();evt.elapsed_ms=Date.now()-t;evt.state=\"error\";evt.error_original=String(e);return {ok:false};}\n}",
     "usage": "begin actual work event, checkpoint the state, then finish with the actual tool invocation. A persisted started event without completion denotes an unresolved interruption, not a known error."
+  },
+  "termination_reason": "Both planned calls were executed; positive read succeeded and deliberate missing-path call returned a real error.",
+  "test_results": {
+    "success_recorded": true,
+    "error_recorded": true,
+    "error_original": [
+      {
+        "type": "text",
+        "text": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      }
+    ],
+    "read_before_call_verified": true
   }
 }
