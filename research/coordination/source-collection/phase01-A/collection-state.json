@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "role": "A",
-  "baseline_commit": "c10ecd5c8a55bbfc58845d26a9b10ffb78163a12",
+  "baseline_commit": "d7346f1f854a11374c1ec07b64c52ec50fe6c17d",
   "baseline_ledger_blob": "4a68186f7d80197ad7526e6edfd072bf05d76f72",
   "initial_snapshot_note": "GitHubのmain treeから実在パス/SHAを取得した初期索引。個々の実行・権利・機能充足を認定しない。inventoryは収集先内の全ファイルで、state自身を除外する。既存成果を移動・複製しない。",
-  "inventory_count": 90,
+  "inventory_count": 76,
   "queue": [
     {
       "id": "A01",
@@ -280,56 +280,6 @@
       "bytes": 8564
     },
     {
-      "path": "sources/howler-2.2.4/LICENSE.md",
-      "sha": "29686f511f6fbe01c49365d7cea7469180fe89b3",
-      "bytes": 1088
-    },
-    {
-      "path": "sources/howler-2.2.4/dist/howler.core.min.js",
-      "sha": "3901ac4fa38d37aedbf65b836dab7cdeb0bd6f31",
-      "bytes": 26924
-    },
-    {
-      "path": "sources/howler-2.2.4/dist/howler.js",
-      "sha": "bb5a463ec7e0724df30d2ecc539612396ef7297c",
-      "bytes": 107970
-    },
-    {
-      "path": "sources/howler-2.2.4/package.json",
-      "sha": "82ea2c02f3077bb9a48bbe7b2470c8b7a6dbee3c",
-      "bytes": 1931
-    },
-    {
-      "path": "sources/howler-2.2.4/src/howler.core.js",
-      "sha": "5198bdfcd09ee0cf8ae7135c9e455cc493873fc3",
-      "bytes": 82687
-    },
-    {
-      "path": "sources/howler-2.2.4/src/plugins/howler.spatial.js",
-      "sha": "6ae0fdcd8fcc4031d7d49e805540888da05a72e4",
-      "bytes": 25281
-    },
-    {
-      "path": "sources/howler-2.2.4/tests/core.html5audio.html",
-      "sha": "ecf3ae6737c98a1e1d8b60d6a5105117df1f7b3b",
-      "bytes": 445
-    },
-    {
-      "path": "sources/howler-2.2.4/tests/core.webaudio.html",
-      "sha": "7c16bae63424d3bb8e9cf0c42d8536ae118b5ae1",
-      "bytes": 415
-    },
-    {
-      "path": "sources/howler-2.2.4/tests/js/core.html5audio.js",
-      "sha": "cd546ef7d358a57503b7171b0f085540132143ce",
-      "bytes": 4909
-    },
-    {
-      "path": "sources/howler-2.2.4/tests/js/core.webaudio.js",
-      "sha": "f669031015d1adc4566ed8dd9a4dc5744ecb5f44",
-      "bytes": 5028
-    },
-    {
       "path": "sources/javascript-state-machine-3.1.0/LICENSE",
       "sha": "b01dd40697c1d7e1b941c6681f179093e1087b09",
       "bytes": 1110
@@ -435,26 +385,6 @@
       "bytes": 240
     },
     {
-      "path": "sources/screenfull-6.0.2/index.d.ts",
-      "sha": "413270db0649da08b3353af64bb5be68cfd6e443",
-      "bytes": 4706
-    },
-    {
-      "path": "sources/screenfull-6.0.2/index.js",
-      "sha": "d4f47df2983639dbcfca66c137e89da76fd39cf7",
-      "bytes": 3515
-    },
-    {
-      "path": "sources/screenfull-6.0.2/license",
-      "sha": "fa7ceba3eb4a9657a9db7f3ffca4e4e97a9019de",
-      "bytes": 1117
-    },
-    {
-      "path": "sources/screenfull-6.0.2/package.json",
-      "sha": "b0205a0481535631a012cc1e4af6679824f794ce",
-      "bytes": 772
-    },
-    {
       "path": "sources/tweenjs-25.0.0/LICENSE",
       "sha": "0de4f0b667617bcd4a7619c1a0c6b29a8d229442",
       "bytes": 1166
@@ -494,5 +424,14 @@
       "sha": "fed7745ea3163cf5ae9c5509026e8db89b29d756",
       "bytes": 16664
     }
-  ]
+  ],
+  "cleanup": {
+    "date": "2026-12-23",
+    "before_commit": "d7346f1f854a11374c1ec07b64c52ec50fe6c17d",
+    "removed_files": 14,
+    "removed_bytes": 266788,
+    "reason": "Howler（Web Audio/HTML5）・Screenfull（DOM Fullscreen API）。Windowsネイティブの音声・画面管理にそのまま使えない。",
+    "manifest": "../CLEANUP_20261223.md",
+    "note": "inventory reflects retained current files; state itself excluded. All evidence/fixtures retained. No feature approved by cleanup. Deleted files in history only."
+  }
 }

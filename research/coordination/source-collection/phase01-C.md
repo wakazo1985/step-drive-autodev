@@ -222,3 +222,9 @@
 - Hit Sparkの直接/間接参照を解決（効果シーン、制御GDScript、加算シェーダ、共通include、256×256グレースケールPNG）。粒子5層・照明1灯・既定0.8秒の一時演出。成功時の合図やコンボ区切りの候補、DDR固有デザインは複製しない。曲時刻から演出を発火する別の連携は未取得；音楽同期・MISS・HUD視認性・カメラ・多重発火負荷は未検証。
 - Linux x86_64 Godot 4.8.stable.official.6b1d9928d で headless import exit 0、局所試験 exit 0、10/10（シーンロード、5粒子層、1灯、one-shot、0.8s、2x時0.4s、再発火の古い完了無効化、完了1回、自動解放、stop解放）。試験用project.godot/probe.gd/probe.log/import.logは原典保存先内に隔離。実GPU表示・Windows実機/エクスポート・ポーズのタイマー/照明Tween競合は未確認。実機動作合格ではない。READMEの他2演出/デモ/画像は収集範囲外。
 - Aへの共有台帳（直接受領未確認）。エンジン/演出採用は未決定。残：Windows GPU表示、画面同期、曲3×5生成・SE取得、未取得の各画面/配布素材。工程01未合格、ゲーム本体・設定変更なし。
+
+
+## 2026-12-23｜ABCD共通不要データ削除（担当C）
+- 整理前main: `d7346f1f854a11374c1ec07b64c52ec50fe6c17d`。ユーザー指示により旧ブラウザ専用・制作候補外の10ファイル（66439 bytes）を現行treeから除去対象とした。Gamepads.js（navigator.getGamepads）・idb-keyval（IndexedDB）・PulseGridのHTML/CSS/DOM画面起動/LocalStorage部分。4レーンロジック、chart.js、楽曲生成依存のsongs.js/audio.js、game.jsは保持。
+- 新規取得・実行試験・機能合格は0。実コードのうちPC用候補/移植可能な算法、権利資料、実素材、evidence/fixturesは保持。過去の旧パス/検査証拠は整理前commitを参照。削除対象を現行制作候補・取得数として数えない。詳しくは [共通削除記録](CLEANUP_20261223.md)。
+- 担当stateのinventoryを実体に照合して更新。保留・未取得・試験条件は従前どおり。自動実行設定・正本・ゲーム本体は変更なし。

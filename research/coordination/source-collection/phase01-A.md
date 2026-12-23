@@ -291,3 +291,9 @@
 - A～D引継ぎ（最新main台帳及び当該実ファイルtree参照）：B: Godot-VRM 4件 MIT、VRMAの実体はstub（静的2/3）。UniVRM v0.131.4 4件 MIT、静的3/4（Playerファイル選択FAIL）、VRMA/VRM実表示・AI重み未検証。既存CC0 dance.vrma/idle.vrma 2件とpolybot姿勢fixtureは再利用候補、支持足正解ではない。C: Godot3 GDQuestソース/Phantom Camera Godot4候補、SRGL Godot4.6 .NET 6ファイル MIT（hold離上・再押下なし、実行0）、Gamepads.js 模擬入力5/7（切断・再接続2FAIL）。D: osu!mania hold fixture構造14/14（上流実行0）、GroundLink 4件 MIT 前処理のみ実測データなし、XJAudioLatencyTester 3件 MIT、.NET Framework 4.8/NAudio 2.2.1・WASAPI/WinMM、Windows物理測定0。全担当の報告を再確認し、局所試験/静的/実機を区別。CのSRGLをA受領済とする。
 - 残件：Windowsビルド/実行、VRM0/1表示・VRMA・合法AI重み/任意曲推論と左右接地、ローカル入力4方式、実音源3曲・SE、BPM/拍/オンセット/曲構造解析、5難易度実自動生成15譜面、可変BPM/同時押し/hold/曲終了/採点、曲IDによる音源・譜面・AI振付・永続保存の実装候補と独立入力、画面演出/全身カメラ、独立実測・配布権利。工程01未合格、02〜04は計画追記のみ。ゲーム本体・自動実行設定・モデル・思考レベル変更なし。
 
+
+
+## 2026-12-23｜ABCD共通不要データ削除（担当A）
+- 整理前main: `d7346f1f854a11374c1ec07b64c52ec50fe6c17d`。ユーザー指示により旧ブラウザ専用・制作候補外の14ファイル（266788 bytes）を現行treeから除去対象とした。Howler（Web Audio/HTML5）・Screenfull（DOM Fullscreen API）。Windowsネイティブの音声・画面管理にそのまま使えない。
+- 新規取得・実行試験・機能合格は0。実コードのうちPC用候補/移植可能な算法、権利資料、実素材、evidence/fixturesは保持。過去の旧パス/検査証拠は整理前commitを参照。削除対象を現行制作候補・取得数として数えない。詳しくは [共通削除記録](CLEANUP_20261223.md)。
+- 担当stateのinventoryを実体に照合して更新。保留・未取得・試験条件は従前どおり。自動実行設定・正本・ゲーム本体は変更なし。

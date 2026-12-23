@@ -18,7 +18,7 @@ Windows PC版の工程01。ゲーム本体制作前。**候補の収集と採用
 
 ## 制作候補から分離（参考用。実行・製品同梱しない）
 
-- [reference/web/](reference/web/)：Three.js r180 8件、three-vrm Spring Bone 11件。旧ブラウザ案の技術・失敗例を保存。Windows PCでの適用が未実証なので直接採用しない。
+- 旧ブラウザ参考19件を現行mainから削除（[旧固定版](https://github.com/wakazo1985/step-drive-autodev/tree/d7346f1f854a11374c1ec07b64c52ec50fe6c17d/research/coordination/source-collection/phase01-B/reference/web)、[共通削除記録](../CLEANUP_20261223.md)）。遷移/揺れの過去試験・失敗ログは保持。
 - [reference/ai-blocked/](reference/ai-blocked/)：TeMuDance 28件。MITの実コードは保存するが、学習済み重み・利用許諾未確認のためAIモデル取得済み/製品採用と数えない。
 - 同一SHAでも別ライブラリの必須初期化ファイルやライセンスは削除しない。クリップは別テイクも保持。
 
@@ -29,8 +29,8 @@ Windows PC版の工程01。ゲーム本体制作前。**候補の収集と採用
 | 整理前 | 現在 |
 |---|---|
 | `sources/univrm-0.131.4/` | [`sources/univrm-v0.131.4/`](sources/univrm-v0.131.4/) |
-| `sources/three-r180/` | [`reference/web/three-r180/`](reference/web/three-r180/) |
-| `sources/three-vrm-3.4.2-springbone/` | [`reference/web/three-vrm-3.4.2-springbone/`](reference/web/three-vrm-3.4.2-springbone/) |
+| `sources/three-r180/` | [履歴参照](https://github.com/wakazo1985/step-drive-autodev/tree/d7346f1f854a11374c1ec07b64c52ec50fe6c17d/research/coordination/source-collection/phase01-B/reference/web/three-r180) |
+| `sources/three-vrm-3.4.2-springbone/` | [履歴参照](https://github.com/wakazo1985/step-drive-autodev/tree/d7346f1f854a11374c1ec07b64c52ec50fe6c17d/research/coordination/source-collection/phase01-B/reference/web/three-vrm-3.4.2-springbone) |
 | `sources/temudance-b278116f/` | [`reference/ai-blocked/temudance-b278116f/`](reference/ai-blocked/temudance-b278116f/) |
 
 UniVRMは旧フォルダ5件を原典固定commit `efd20f62f1bf0ac3fcc34de1e497324c5197d146` と5/5照合。完全一致の2件を重複除去、固有3件を無改変で統合。別製品の同一内容ファイルはそれぞれの依存・許諾を保つ。
@@ -38,3 +38,5 @@ UniVRMは旧フォルダ5件を原典固定commit `efd20f62f1bf0ac3fcc34de1e4973
 実ファイルのSHA/bytes・未取得／残件：[collection-state.json](collection-state.json)。取得の履歴：[phase01-B.md](../phase01-B.md)。
 
 工程01未合格。次は新規ダンス実素材・AI重み追加、音響フロントエンド、固定依存/Windows推論・VRMリターゲット検証。
+
+2026-12-23 共通整理：旧Web参考19件のみ現行treeから除去。実モーション51本、AI候補、未確定モデル代替、ネイティブVRM候補、検証証拠は維持。

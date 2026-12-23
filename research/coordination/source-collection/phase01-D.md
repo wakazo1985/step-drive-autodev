@@ -210,3 +210,9 @@
 - 反証： https://github.com/gavv/signal-estimator/tree/faf66d02c7512dbef9388e2e84ea0d9f9385db62 はMITだが `CMakeLists.txt` が AlsaReader/AlsaWriter をビルドしLinux ALSA向け。Windowsネイティブ用途にはそのまま採用不可。Windows向け比較資料 https://learn.microsoft.com/en-us/windows-hardware/drivers/audio/low-latency-audio と https://github.com/ppy/osu-framework/issues/705 はドライバ/共有・排他モードや物理ループバックで結果が変わる事例。https://github.com/anethema/AudioLatency は公開コードでもライセンス未指定のため複製しない。 https://github.com/naudio/NAudio はWindows WASAPI実装の依存候補。以上は独立比較であり今回の実機測定値ではない。
 - 調査と取得：日本語「接地 支持脚 滑走 意図」、英語「Windows WASAPI latency cross correlation」、英語「foot contact dance annotated dataset」、失敗・Issue例を検索。実ソース取得・保存3件、上流動作試験0件、Windows実機計測0件。静的機能/依存確認は実行と区別。`FindLatencyByCrossCorrelation` の判定と得点がSTEP DRIVEに移植できるとの主張はしない。数値閾値未確定。
 - 独立左右支持脚・意図的滑走の正解データはいまだ未確保。次はGroundLink実測ファイルまたは権利明示の歩行/ダンス対データから左右荷重・時刻・骨格を取得し、滑走意図の人手ラベルの有無を照合する。Windows音声候補は残るC#ファイル/依存取得、局所テスト、実音声/ビデオ同期の物理測定を継続する。工程01未合格・02以降未実施。
+
+
+## 2026-12-23｜ABCD共通不要データ削除（担当D）
+- 整理前main: `d7346f1f854a11374c1ec07b64c52ec50fe6c17d`。ユーザー指示により旧ブラウザ専用・制作候補外の3ファイル（5677 bytes）を現行treeから除去対象とした。Three.js StatsのDOM/Canvas性能表示用コード。Windowsアプリの独立測定には直接利用できない。純DSPの遅延測定・独立テスト・床反力/正解データ・WASAPI候補は保持。
+- 新規取得・実行試験・機能合格は0。実コードのうちPC用候補/移植可能な算法、権利資料、実素材、evidence/fixturesは保持。過去の旧パス/検査証拠は整理前commitを参照。削除対象を現行制作候補・取得数として数えない。詳しくは [共通削除記録](CLEANUP_20261223.md)。
+- 担当stateのinventoryを実体に照合して更新。保留・未取得・試験条件は従前どおり。自動実行設定・正本・ゲーム本体は変更なし。

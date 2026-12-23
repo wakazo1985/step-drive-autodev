@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "role": "B",
-  "baseline_commit": "c10ecd5c8a55bbfc58845d26a9b10ffb78163a12",
-  "baseline_ledger_blob": "2aadff428877289582bf851727151bb3fb1cf1a8",
+  "baseline_commit": "d7346f1f854a11374c1ec07b64c52ec50fe6c17d",
+  "baseline_ledger_blob": "6135183e832c4c0a77cab4cefca7bfd2a7af4079",
   "initial_snapshot_note": "GitHubのmain treeから実在パス/SHAを取得した初期索引。個々の実行・権利・機能充足を認定しない。inventoryは収集先内の全ファイルで、state自身を除外する。既存成果を移動・複製しない。",
-  "inventory_count": 194,
+  "inventory_count": 175,
   "queue": [
     {
       "id": "B01",
@@ -38,6 +38,21 @@
     }
   ],
   "inventory": [
+    {
+      "path": "README.md",
+      "sha": "c48e9ade5bb5fa03a54ba7d50a33019722382dd3",
+      "bytes": 4450
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/MANIFEST.json",
+      "sha": "fa82b73a6b2bcf66c5f9b40d60024b2335f84452",
+      "bytes": 17324
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/READMEFIRST.txt",
+      "sha": "99201529aa794a4fcb2a58696bebe9a5418dddd1",
+      "bytes": 13248
+    },
     {
       "path": "assets/cmu-bvh-09a07f54/cmu-mocap-index-text.txt",
       "sha": "a993007a00a50a9f239f2c2a94ca9e54e21fed96",
@@ -214,16 +229,6 @@
       "bytes": 917938
     },
     {
-      "path": "assets/cmu-bvh-09a07f54/MANIFEST.json",
-      "sha": "fa82b73a6b2bcf66c5f9b40d60024b2335f84452",
-      "bytes": 17324
-    },
-    {
-      "path": "assets/cmu-bvh-09a07f54/READMEFIRST.txt",
-      "sha": "99201529aa794a4fcb2a58696bebe9a5418dddd1",
-      "bytes": 13248
-    },
-    {
       "path": "assets/ekza-models/LICENSES.md",
       "sha": "03187c78f9a763325503d442a188ae5b10ab57a1",
       "bytes": 14849
@@ -232,6 +237,11 @@
       "path": "assets/ekza-models/polybot.vrm",
       "sha": "2deddcea06c79c14c55763999d20e1191607504c",
       "bytes": 997048
+    },
+    {
+      "path": "assets/ekza-ual/LICENSE.md",
+      "sha": "43c49c49122bd55eacbb710b4964b658e620c2e8",
+      "bytes": 715
     },
     {
       "path": "assets/ekza-ual/dance.vrma",
@@ -244,9 +254,19 @@
       "bytes": 76084
     },
     {
-      "path": "assets/ekza-ual/LICENSE.md",
-      "sha": "43c49c49122bd55eacbb710b4964b658e620c2e8",
-      "bytes": 715
+      "path": "assets/mesh2motion-342da149/LICENSE-CC0.MD",
+      "sha": "94ad1fbd6db91a77e2890ebf92c868a1201308a6",
+      "bytes": 294
+    },
+    {
+      "path": "assets/mesh2motion-342da149/LICENSE-MIT.MD",
+      "sha": "1edc9340f9ccfba33e466dac3eddc06269b96d35",
+      "bytes": 1120
+    },
+    {
+      "path": "assets/mesh2motion-342da149/MANIFEST.md",
+      "sha": "50c02f496a3546fc90c8da1f42f95b337c1a2748",
+      "bytes": 4921
     },
     {
       "path": "assets/mesh2motion-342da149/dance-arm-pump.glb",
@@ -297,21 +317,6 @@
       "path": "assets/mesh2motion-342da149/jumping-jacks.glb",
       "sha": "6ff683ec6ba61e7bebf8cfd1cc93a71d6b81a1fe",
       "bytes": 60172
-    },
-    {
-      "path": "assets/mesh2motion-342da149/LICENSE-CC0.MD",
-      "sha": "94ad1fbd6db91a77e2890ebf92c868a1201308a6",
-      "bytes": 294
-    },
-    {
-      "path": "assets/mesh2motion-342da149/LICENSE-MIT.MD",
-      "sha": "1edc9340f9ccfba33e466dac3eddc06269b96d35",
-      "bytes": 1120
-    },
-    {
-      "path": "assets/mesh2motion-342da149/MANIFEST.md",
-      "sha": "50c02f496a3546fc90c8da1f42f95b337c1a2748",
-      "bytes": 4921
     },
     {
       "path": "assets/mesh2motion-342da149/moonwalk.glb",
@@ -434,9 +439,14 @@
       "bytes": 45612
     },
     {
-      "path": "README.md",
-      "sha": "6c5a569ad08233600edc29a8bec0613af4223ba4",
-      "bytes": 3885
+      "path": "reference/ai-blocked/temudance-b278116f/LICENSE",
+      "sha": "0a24e66a3b64efbc79365fda981ef9c622ebbd90",
+      "bytes": 1070
+    },
+    {
+      "path": "reference/ai-blocked/temudance-b278116f/README.md",
+      "sha": "4ea982f05289f41803dd879bea8e87e649c96ac9",
+      "bytes": 4012
     },
     {
       "path": "reference/ai-blocked/temudance-b278116f/dance_pipeline/__init__.py",
@@ -524,14 +534,19 @@
       "bytes": 3097
     },
     {
-      "path": "reference/ai-blocked/temudance-b278116f/dance_pipeline/preprocessing/__init__.py",
-      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
-      "bytes": 0
-    },
-    {
       "path": "reference/ai-blocked/temudance-b278116f/dance_pipeline/preprocessing/LICENSE-HumanML3D",
       "sha": "f8ed64ecca86dab2870d0032491ff038a9ac8b68",
       "bytes": 1066
+    },
+    {
+      "path": "reference/ai-blocked/temudance-b278116f/dance_pipeline/preprocessing/README.md",
+      "sha": "9e4452cace12eb79b8456fe5553cd47fd2926756",
+      "bytes": 3681
+    },
+    {
+      "path": "reference/ai-blocked/temudance-b278116f/dance_pipeline/preprocessing/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0
     },
     {
       "path": "reference/ai-blocked/temudance-b278116f/dance_pipeline/preprocessing/motion_representation_319.py",
@@ -542,11 +557,6 @@
       "path": "reference/ai-blocked/temudance-b278116f/dance_pipeline/preprocessing/music_wav.py",
       "sha": "4f7f3cf5763342edb905bb7fc332c92c7c5961d7",
       "bytes": 1993
-    },
-    {
-      "path": "reference/ai-blocked/temudance-b278116f/dance_pipeline/preprocessing/README.md",
-      "sha": "9e4452cace12eb79b8456fe5553cd47fd2926756",
-      "bytes": 3681
     },
     {
       "path": "reference/ai-blocked/temudance-b278116f/dance_pipeline/release.json",
@@ -569,109 +579,34 @@
       "bytes": 4461
     },
     {
-      "path": "reference/ai-blocked/temudance-b278116f/LICENSE",
-      "sha": "0a24e66a3b64efbc79365fda981ef9c622ebbd90",
-      "bytes": 1070
+      "path": "sources/edge-17c34286/EDGE.py",
+      "sha": "6df951adfaa576a45258dccb63042272077cf241",
+      "bytes": 10262
     },
     {
-      "path": "reference/ai-blocked/temudance-b278116f/README.md",
-      "sha": "4ea982f05289f41803dd879bea8e87e649c96ac9",
-      "bytes": 4012
+      "path": "sources/edge-17c34286/LICENSE",
+      "sha": "014d80e977ac74da1ac2f34462436ab1d9a92533",
+      "bytes": 1071
     },
     {
-      "path": "reference/web/three-r180/build/three.core.js",
-      "sha": "7dcd0fbcbc04b8d9a20ecb96c1ce344cb55150d5",
-      "bytes": 1403455
+      "path": "sources/edge-17c34286/README.md",
+      "sha": "fd2f2e39794213e999e548370c7f489f0b00f588",
+      "bytes": 5879
     },
     {
-      "path": "reference/web/three-r180/examples/webgl_animation_skinning_morph.html",
-      "sha": "33e79413a1b5ad4d4287ec6d18ff39c780bd2629",
-      "bytes": 6279
+      "path": "sources/edge-17c34286/SMPL-to-FBX/Convert.py",
+      "sha": "fda3a11232d47c670c28c29313c2ae17ba22677f",
+      "bytes": 1702
     },
     {
-      "path": "reference/web/three-r180/LICENSE",
-      "sha": "cf781430404b0ae0ba7d8dea3457a3515dd7c9b9",
-      "bytes": 1081
+      "path": "sources/edge-17c34286/SMPL-to-FBX/FbxReadWriter.py",
+      "sha": "fbadc261e1e8b12b297db2326da3027ba1d0eba0",
+      "bytes": 5708
     },
     {
-      "path": "reference/web/three-r180/package.json",
-      "sha": "fb4fe9d2224cffaf922f006cbff4b4adda87ecf5",
-      "bytes": 4635
-    },
-    {
-      "path": "reference/web/three-r180/src/animation/AnimationAction.js",
-      "sha": "3a1b6de872a0aaf17b2c06d817e74fef9036eee8",
-      "bytes": 19559
-    },
-    {
-      "path": "reference/web/three-r180/src/animation/AnimationMixer.js",
-      "sha": "6451e06ea8ae00d7b5e026b414e83f7c1b216b45",
-      "bytes": 19474
-    },
-    {
-      "path": "reference/web/three-r180/test/unit/src/animation/AnimationAction.tests.js",
-      "sha": "1d65e997c0afa6c8c009c2ef7ae58438f495fea7",
-      "bytes": 21906
-    },
-    {
-      "path": "reference/web/three-r180/test/unit/src/animation/AnimationMixer.tests.js",
-      "sha": "09bb04d5de1d6804af223a998629ee54f69011a6",
-      "bytes": 3428
-    },
-    {
-      "path": "reference/web/three-vrm-3.4.2-springbone/LICENSE",
-      "sha": "22ac028717596cee5fc705bb3158864f1317afe8",
-      "bytes": 1072
-    },
-    {
-      "path": "reference/web/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/package.json",
-      "sha": "fd67277eaa9e21b1b87cdb425acac0f682c163bc",
-      "bytes": 2109
-    },
-    {
-      "path": "reference/web/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/lowestCommonAncestor.ts",
-      "sha": "600cf5d4f3ddcedeea62d479ef2c9ea19b535021",
-      "bytes": 700
-    },
-    {
-      "path": "reference/web/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/mat4InvertCompat.ts",
-      "sha": "a68f5b2621d5dc2e9d985657c37c1cceabf2d4ff",
-      "bytes": 530
-    },
-    {
-      "path": "reference/web/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/Matrix4InverseCache.ts",
-      "sha": "5e444bc5af3fcd25f04f110effe2733cbd01e858",
-      "bytes": 1485
-    },
-    {
-      "path": "reference/web/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/traverseAncestorsFromRoot.ts",
-      "sha": "c95b6447e901ccffefcf34d0419d6bd7e9a638ac",
-      "bytes": 395
-    },
-    {
-      "path": "reference/web/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/utils/traverseChildrenUntilConditionMet.ts",
-      "sha": "6b347e1f328638e251efc583ee6acbf7739eea51",
-      "bytes": 660
-    },
-    {
-      "path": "reference/web/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/VRMSpringBoneColliderGroup.ts",
-      "sha": "270f3a866f577014e0ecae064c0b22a222c991ed",
-      "bytes": 321
-    },
-    {
-      "path": "reference/web/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/VRMSpringBoneJoint.ts",
-      "sha": "be274d0b082d722c6a3a748092df86a833532f49",
-      "bytes": 11592
-    },
-    {
-      "path": "reference/web/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/VRMSpringBoneJointSettings.ts",
-      "sha": "d326e89500c71244a62b640b4c67ac7a284a9b13",
-      "bytes": 268
-    },
-    {
-      "path": "reference/web/three-vrm-3.4.2-springbone/packages/three-vrm-springbone/src/VRMSpringBoneManager.ts",
-      "sha": "2c0c76058fee0d067238197943e47713b5458bd7",
-      "bytes": 7656
+      "path": "sources/edge-17c34286/SMPL-to-FBX/SmplObject.py",
+      "sha": "abb98a10d2fefbe6ba3bb0c8faac5cda85fdd61f",
+      "bytes": 1387
     },
     {
       "path": "sources/edge-17c34286/args.py",
@@ -749,11 +684,6 @@
       "bytes": 399
     },
     {
-      "path": "sources/edge-17c34286/EDGE.py",
-      "sha": "6df951adfaa576a45258dccb63042272077cf241",
-      "bytes": 10262
-    },
-    {
       "path": "sources/edge-17c34286/eval/__init__.py",
       "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
       "bytes": 0
@@ -762,11 +692,6 @@
       "path": "sources/edge-17c34286/eval/eval_pfc.py",
       "sha": "acce16af71775bc7b694b8ad9bf624adb6b5f34e",
       "bytes": 2049
-    },
-    {
-      "path": "sources/edge-17c34286/LICENSE",
-      "sha": "014d80e977ac74da1ac2f34462436ab1d9a92533",
-      "bytes": 1071
     },
     {
       "path": "sources/edge-17c34286/model/adan.py",
@@ -794,26 +719,6 @@
       "bytes": 3097
     },
     {
-      "path": "sources/edge-17c34286/README.md",
-      "sha": "fd2f2e39794213e999e548370c7f489f0b00f588",
-      "bytes": 5879
-    },
-    {
-      "path": "sources/edge-17c34286/SMPL-to-FBX/Convert.py",
-      "sha": "fda3a11232d47c670c28c29313c2ae17ba22677f",
-      "bytes": 1702
-    },
-    {
-      "path": "sources/edge-17c34286/SMPL-to-FBX/FbxReadWriter.py",
-      "sha": "fbadc261e1e8b12b297db2326da3027ba1d0eba0",
-      "bytes": 5708
-    },
-    {
-      "path": "sources/edge-17c34286/SMPL-to-FBX/SmplObject.py",
-      "sha": "abb98a10d2fefbe6ba3bb0c8faac5cda85fdd61f",
-      "bytes": 1387
-    },
-    {
       "path": "sources/edge-17c34286/test.py",
       "sha": "dfd96da961f6acd46db8eca5f335aba5fd9719a2",
       "bytes": 4893
@@ -834,6 +739,16 @@
       "bytes": 343
     },
     {
+      "path": "sources/edge-aistpp-4d8440e/LICENSE",
+      "sha": "014d80e977ac74da1ac2f34462436ab1d9a92533",
+      "bytes": 1071
+    },
+    {
+      "path": "sources/edge-aistpp-4d8440e/README.md",
+      "sha": "1f3f94f61823278f70894f008bc6c94469e121d8",
+      "bytes": 8023
+    },
+    {
       "path": "sources/edge-aistpp-4d8440e/conversion_report.json",
       "sha": "701d3bed5f79b3971628def9e76b9320bde9c319",
       "bytes": 410
@@ -849,34 +764,9 @@
       "bytes": 1201
     },
     {
-      "path": "sources/edge-aistpp-4d8440e/LICENSE",
-      "sha": "014d80e977ac74da1ac2f34462436ab1d9a92533",
-      "bytes": 1071
-    },
-    {
       "path": "sources/edge-aistpp-4d8440e/model_index.json",
       "sha": "f940659a765f8433c9577c2e067c04855f5ec137",
       "bytes": 596
-    },
-    {
-      "path": "sources/edge-aistpp-4d8440e/README.md",
-      "sha": "1f3f94f61823278f70894f008bc6c94469e121d8",
-      "bytes": 8023
-    },
-    {
-      "path": "sources/godot-vrm-e15199f98006/addons/vrm/1.0/VRMC_vrm_animation.gd",
-      "sha": "c730cb01a14695a1abf080136a7cb789bf0b9169",
-      "bytes": 42
-    },
-    {
-      "path": "sources/godot-vrm-e15199f98006/addons/vrm/1.0/VRMC_vrm.gd",
-      "sha": "868caa9b92c5364ad529c620655d78852a3b69cb",
-      "bytes": 50598
-    },
-    {
-      "path": "sources/godot-vrm-e15199f98006/addons/vrm/README.md",
-      "sha": "ba8efdb4bec7e9dd631190705d1f69d4f624a3f2",
-      "bytes": 5338
     },
     {
       "path": "sources/godot-vrm-e15199f98006/LICENSE",
@@ -884,9 +774,24 @@
       "bytes": 1391
     },
     {
-      "path": "sources/meshoptimizer-v0.22/js/meshopt_decoder_reference.js",
-      "sha": "c09cc9467740f53530a9397776fde794f280cacb",
-      "bytes": 9379
+      "path": "sources/godot-vrm-e15199f98006/addons/vrm/1.0/VRMC_vrm.gd",
+      "sha": "868caa9b92c5364ad529c620655d78852a3b69cb",
+      "bytes": 50598
+    },
+    {
+      "path": "sources/godot-vrm-e15199f98006/addons/vrm/1.0/VRMC_vrm_animation.gd",
+      "sha": "c730cb01a14695a1abf080136a7cb789bf0b9169",
+      "bytes": 42
+    },
+    {
+      "path": "sources/godot-vrm-e15199f98006/addons/vrm/README.md",
+      "sha": "ba8efdb4bec7e9dd631190705d1f69d4f624a3f2",
+      "bytes": 5338
+    },
+    {
+      "path": "sources/meshoptimizer-v0.22/LICENSE.md",
+      "sha": "ef9f5919f276b66eaa15586ccfba96c3924f2416",
+      "bytes": 1079
     },
     {
       "path": "sources/meshoptimizer-v0.22/js/meshopt_decoder.js",
@@ -899,9 +804,9 @@
       "bytes": 10915
     },
     {
-      "path": "sources/meshoptimizer-v0.22/LICENSE.md",
-      "sha": "ef9f5919f276b66eaa15586ccfba96c3924f2416",
-      "bytes": 1079
+      "path": "sources/meshoptimizer-v0.22/js/meshopt_decoder_reference.js",
+      "sha": "c09cc9467740f53530a9397776fde794f280cacb",
+      "bytes": 9379
     },
     {
       "path": "sources/unity-standalone-file-browser-04a5d49ed254/Assets/StandaloneFileBrowser/IStandaloneFileBrowser.cs",
@@ -984,11 +889,6 @@
       "bytes": 984
     },
     {
-      "path": "sources/univrm-v0.131.4/Packages/VRM10/package.json",
-      "sha": "540bebbf226b646545de6ab4ec3f61a7daff856b",
-      "bytes": 826
-    },
-    {
       "path": "sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/IVrm10Animation.cs",
       "sha": "cf60b537de3465e09ba15d05d28b2e4cf075c43d",
       "bytes": 443
@@ -1007,6 +907,11 @@
       "path": "sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10TPose.cs",
       "sha": "ae744dd11db75f7826081c85774b2ecbcddcf30c",
       "bytes": 1785
+    },
+    {
+      "path": "sources/univrm-v0.131.4/Packages/VRM10/package.json",
+      "sha": "540bebbf226b646545de6ab4ec3f61a7daff856b",
+      "bytes": 826
     }
   ],
   "last_collection": {
@@ -1036,8 +941,10 @@
       "approval": "not adopted, Windows runtime unverified"
     },
     "reference_only": {
-      "web_sources": 19,
-      "ai_blocked_sources": 28
+      "web_sources": 0,
+      "ai_blocked_sources": 28,
+      "historical_web_sources": 19,
+      "web_history_commit": "d7346f1f854a11374c1ec07b64c52ec50fe6c17d"
     },
     "verification": {
       "evidence_files": 18,
@@ -1086,7 +993,8 @@
       "checked": 69,
       "errors": [],
       "old_univrm_path_references_excluding_inventory": 0,
-      "history_retained": true
+      "history_retained": true,
+      "note": "Previous organization audit is historical, prior to cleanup; see CLEANUP_20261223.md."
     },
     "upstream_univrm_matches": [
       {
@@ -1122,5 +1030,14 @@
     ],
     "readme": "README.md",
     "remaining": "B01/B02 priority unchanged; no new acquisition or runtime test in organization operation"
+  },
+  "cleanup": {
+    "date": "2026-12-23",
+    "before_commit": "d7346f1f854a11374c1ec07b64c52ec50fe6c17d",
+    "removed_files": 19,
+    "removed_bytes": 1506605,
+    "reason": "既に参考専用へ分離済みのThree.js/three-vrmブラウザ依存スナップショット。ゲーム制作候補ではない。遷移・Spring Boneの調査結果は既存台帳と検査ログで保持。",
+    "manifest": "../CLEANUP_20261223.md",
+    "note": "inventory reflects retained current files; state itself excluded. All evidence/fixtures retained. No feature approved by cleanup. Deleted files in history only."
   }
 }

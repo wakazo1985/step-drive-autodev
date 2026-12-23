@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "role": "D",
-  "baseline_commit": "c10ecd5c8a55bbfc58845d26a9b10ffb78163a12",
+  "baseline_commit": "d7346f1f854a11374c1ec07b64c52ec50fe6c17d",
   "baseline_ledger_blob": "5a81ec3a7da3b246c9533e40e9963cf9d7b7bd5e",
   "initial_snapshot_note": "GitHubのmain treeから実在パス/SHAを取得した初期索引。個々の実行・権利・機能充足を認定しない。inventoryは収集先内の全ファイルで、state自身を除外する。既存成果を移動・複製しない。",
-  "inventory_count": 35,
+  "inventory_count": 32,
   "queue": [
     {
       "id": "D01",
@@ -184,21 +184,6 @@
       "bytes": 527
     },
     {
-      "path": "sources/three-r180-stats/LICENSE",
-      "sha": "cf781430404b0ae0ba7d8dea3457a3515dd7c9b9",
-      "bytes": 1081
-    },
-    {
-      "path": "sources/three-r180-stats/examples/jsm/libs/stats.module.js",
-      "sha": "0d372ba2603efa8f8b61d7c69ab8bb7ef7093a7b",
-      "bytes": 3514
-    },
-    {
-      "path": "sources/three-r180-stats/stats.js-LICENSE",
-      "sha": "d3f2e9b7b9f15ce2ac38dc66a431023ee9371238",
-      "bytes": 1082
-    },
-    {
       "path": "sources/xj-audio-latency/ImprovedLatencyMeasurer.cs",
       "sha": "ffe2110d65fde44c6383387777dfa38c8e3d593e",
       "bytes": 16292
@@ -213,5 +198,14 @@
       "sha": "c5406d25944389fb3e78dafb6c8ac0671aaec211",
       "bytes": 2689
     }
-  ]
+  ],
+  "cleanup": {
+    "date": "2026-12-23",
+    "before_commit": "d7346f1f854a11374c1ec07b64c52ec50fe6c17d",
+    "removed_files": 3,
+    "removed_bytes": 5677,
+    "reason": "Three.js StatsのDOM/Canvas性能表示用コード。Windowsアプリの独立測定には直接利用できない。純DSPの遅延測定・独立テスト・床反力/正解データ・WASAPI候補は保持。",
+    "manifest": "../CLEANUP_20261223.md",
+    "note": "inventory reflects retained current files; state itself excluded. All evidence/fixtures retained. No feature approved by cleanup. Deleted files in history only."
+  }
 }
