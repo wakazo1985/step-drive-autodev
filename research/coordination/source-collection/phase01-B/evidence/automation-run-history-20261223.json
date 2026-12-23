@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "record_type": "retrospective_available_run_records_not_original_tool_trace",
+  "target": {
+    "repo": "wakazo1985/step-drive-autodev",
+    "branch": "main",
+    "automation_id": "6b20be5450f48191b03f2f9ab27ada4a"
+  },
+  "recorded_at_jst": "2026-12-23",
+  "automation_state": {
+    "is_enabled": false,
+    "schedule_status": "paused",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "ultra"
+  },
+  "run_details": {
+    "last_run": {
+      "id": "f1497827-dad4-832a-b32c-b98c0627e310",
+      "recorded_status": "completed",
+      "scheduled_for": "2026-12-23T00:15:00Z",
+      "started_at": "2026-12-23T00:18:22.110475Z",
+      "completed_at": "2026-12-23T00:18:35.509983Z",
+      "chat_ref": {
+        "type": "chatgpt",
+        "id": "6b20cc8b-3c8c-83ee-8451-4da445ab9ce4"
+      }
+    },
+    "latest_result": {
+      "run_id": "f1497827-dad4-832a-b32c-b98c0627e310",
+      "created_at": "2026-12-23T00:18:34.435393Z",
+      "scheduled_for": "2026-12-23T00:15:00Z",
+      "completed_at": "2026-12-23T00:18:35.509983Z",
+      "content_text": "申し訳ありません。今回も実ファイルの取得・GitHubへの保存を完了できていません。\n\n**2026年12月23日｜工程01・担当B**\n\n今回の新規調査では、CC0で公開されているVRMAモーション77本の一括配布先を確認しました。\n\n[VRMAモーション77本セット（10.8MB）](https://booth.pm/ja/items/9262554)\n\n商用利用可能と明記されていますが、収録動作の内訳、既存素材との重複、骨格、接地品質は未検証です。<Cite ref=\"turn200176search3\"/>\n\n| 実行項目 | 結果 |\n|---|---|\n| 外部検索 | 成功 |\n| 一括保存用APIの仕様取得 | 3種類成功 |\n| 最新main・正本・管理ファイル取得 | 未実施 |\n| 新規取得機能 | 0件 |\n| 実コード・素材・依存保存 | 各0件 |\n| 局所試験・PASS・FAIL | 各0件 |\n| 重複回避数 | 未集計 |\n| 新規コミット | 0件 |\n| 保存後照合 | 0件 |\n\n**収集作業の実質的な進展はありません。** GitHubの書き込み処理が未実行であり、障害を示すエラーも取得していません。B01～B05の残件は未解消です。\n\n[GitHub・担当B保存先](https://github.com/wakazo1985/step-drive-autodev/tree/main/research/coordination/source-collection/phase01-B)\n\n設定変更なし。工程01未完了です。",
+      "content_truncated": false,
+      "chat_ref": {
+        "type": "chatgpt",
+        "id": "6b20cc8b-3c8c-83ee-8451-4da445ab9ce4"
+      },
+      "is_unread": true,
+      "requires_user_action": false,
+      "is_failure_message": false
+    },
+    "run_history": {
+      "runs": [
+        {
+          "id": "f1497827-dad4-832a-b32c-b98c0627e310",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-23T00:15:00Z",
+          "started_at": "2026-12-23T00:18:22.110475Z",
+          "completed_at": "2026-12-23T00:18:35.509983Z"
+        },
+        {
+          "id": "0139ab24-e258-8321-8eb1-6727b6912a60",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T23:15:00Z",
+          "started_at": "2026-12-22T23:14:30.951769Z",
+          "completed_at": "2026-12-22T23:14:43.422052Z"
+        },
+        {
+          "id": "3c6811e0-f158-832a-a6e7-f398370f10b8",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T22:15:00Z",
+          "started_at": "2026-12-22T22:11:51.680273Z",
+          "completed_at": "2026-12-22T22:12:09.659207Z"
+        },
+        {
+          "id": "fbfb680c-7ac0-8333-9147-8a410b370dba",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T21:15:00Z",
+          "started_at": "2026-12-22T21:12:02.623962Z",
+          "completed_at": "2026-12-22T21:12:21.074159Z"
+        },
+        {
+          "id": "3b138fdd-34cc-8328-b1a5-74ec0d9b6354",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T20:15:00Z",
+          "started_at": "2026-12-22T20:15:47.043237Z",
+          "completed_at": "2026-12-22T20:15:57.591132Z"
+        },
+        {
+          "id": "775ebf2e-5cd0-832f-ab6b-28f3bce09dd7",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T19:15:00Z",
+          "started_at": "2026-12-22T19:12:14.020430Z",
+          "completed_at": "2026-12-22T19:12:25.627235Z"
+        },
+        {
+          "id": "bc1f82e8-1864-8324-bec5-75da30c37d47",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T18:15:00Z",
+          "started_at": "2026-12-22T18:12:24.093430Z",
+          "completed_at": "2026-12-22T18:12:43.313234Z"
+        },
+        {
+          "id": "7f1fc66f-af20-832d-b838-7d70c930b4eb",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T17:15:00Z",
+          "started_at": "2026-12-22T17:14:52.549656Z",
+          "completed_at": "2026-12-22T17:15:04.148329Z"
+        },
+        {
+          "id": "d64e609e-82f8-8322-af41-3b13e6fb0d37",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T16:15:00Z",
+          "started_at": "2026-12-22T16:18:57.779971Z",
+          "completed_at": "2026-12-22T16:19:12.183362Z"
+        },
+        {
+          "id": "f12f60bb-fce0-832b-b025-16d68b550a67",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T15:15:00Z",
+          "started_at": "2026-12-22T15:14:27.898984Z",
+          "completed_at": "2026-12-22T15:14:45.791720Z"
+        },
+        {
+          "id": "a279d335-c918-8320-9234-585ffc234726",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T14:15:00Z",
+          "started_at": "2026-12-22T14:12:52.331203Z",
+          "completed_at": "2026-12-22T14:13:04.440861Z"
+        },
+        {
+          "id": "56e1d231-5360-8329-9467-d49c5a8e1753",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T13:15:00Z",
+          "started_at": "2026-12-22T13:15:24.504986Z",
+          "completed_at": "2026-12-22T13:15:38.730349Z"
+        },
+        {
+          "id": "776db4e9-0ef4-8332-a42d-3225593d9374",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T12:15:00Z",
+          "started_at": "2026-12-22T12:18:55.411936Z",
+          "completed_at": "2026-12-22T12:19:03.892343Z"
+        },
+        {
+          "id": "a439534a-e504-8330-a8dc-4f5a64b6d5eb",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T10:15:00Z",
+          "started_at": "2026-12-22T10:16:08.394832Z",
+          "completed_at": "2026-12-22T10:16:22.080319Z"
+        },
+        {
+          "id": "09c173a4-4fec-8323-b308-e841e726a617",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T09:15:00Z",
+          "started_at": "2026-12-22T09:18:09.035520Z",
+          "completed_at": "2026-12-22T09:18:32.264931Z"
+        },
+        {
+          "id": "c65b4d27-7c68-832c-995c-23253e9a1df2",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-22T08:15:00Z",
+          "started_at": "2026-12-22T08:13:39.822297Z",
+          "completed_at": "2026-12-22T08:13:58.424354Z"
+        },
+        {
+          "id": "29aca6cd-31c4-8323-bb66-f96eb0a8a54d",
+          "recorded_status": "no_update",
+          "scheduled_for": "2026-12-18T04:15:00Z",
+          "started_at": "2026-12-18T04:12:14.071724Z",
+          "completed_at": "2026-12-18T04:12:15.628970Z"
+        },
+        {
+          "id": "c510ae01-d7e0-832c-86df-f6973a2c8413",
+          "recorded_status": "no_update",
+          "scheduled_for": "2026-12-18T03:15:00Z",
+          "started_at": "2026-12-18T03:17:51.245125Z",
+          "completed_at": "2026-12-18T03:17:52.849033Z"
+        },
+        {
+          "id": "8d908878-63cc-8321-8d59-2871bf9ca0d6",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-18T02:15:00Z",
+          "started_at": "2026-12-18T02:13:16.558632Z",
+          "completed_at": "2026-12-18T02:14:26.880635Z"
+        },
+        {
+          "id": "763c83a2-710c-832a-a6bd-acb06140b9f3",
+          "recorded_status": "no_update",
+          "scheduled_for": "2026-12-18T01:15:00Z",
+          "started_at": "2026-12-18T01:18:40.875787Z",
+          "completed_at": "2026-12-18T01:18:42.559004Z"
+        },
+        {
+          "id": "b5992a2a-6958-8333-a0b5-4fb4c3746545",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-18T00:15:00Z",
+          "started_at": "2026-12-18T00:15:37.115929Z",
+          "completed_at": "2026-12-18T00:16:35.350588Z"
+        },
+        {
+          "id": "2052df1c-5ca4-832a-8484-ca11fdb0491e",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-17T23:15:00Z",
+          "started_at": "2026-12-17T23:12:42.496892Z",
+          "completed_at": "2026-12-17T23:13:12.749032Z"
+        },
+        {
+          "id": "e244cc4c-f590-8333-b25b-6b0fd1c11cbe",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-17T22:15:00Z",
+          "started_at": "2026-12-17T22:13:34.388909Z",
+          "completed_at": "2026-12-17T22:13:58.830072Z"
+        },
+        {
+          "id": "9c592796-bd1c-8328-91b3-640b97511a92",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-17T21:15:00Z",
+          "started_at": "2026-12-17T21:20:02.394692Z",
+          "completed_at": "2026-12-17T21:21:27.319554Z"
+        },
+        {
+          "id": "e8cf1b90-27f0-8331-a2c7-d4defa037f11",
+          "recorded_status": "no_update",
+          "scheduled_for": "2026-12-17T20:15:00Z",
+          "started_at": "2026-12-17T20:12:55.499289Z",
+          "completed_at": "2026-12-17T20:12:57.343817Z"
+        }
+      ],
+      "has_more": true
+    },
+    "delivery_status": "unknown"
+  },
+  "github_snapshot": {
+    "tree_sha": "2a3146413d40a66cdbf927db7d1d7fd3d38b9484",
+    "tree_entries": 587,
+    "truncated": false,
+    "previous_diagnostic_path": "research/coordination/source-collection/phase01-B/evidence/automation-probe-20261222.json",
+    "previous_diagnostic_blob_sha": "23432c124cdfecfabc50ef6e2bb5bc5f5b64465f",
+    "reports_directory_entries": 0
+  },
+  "recovery_checks": [
+    {
+      "route": "automation run metadata",
+      "result": "25 retained run records and latest final result; no per-tool trace or termination reason field"
+    },
+    {
+      "route": "workspace file search",
+      "result": "exit 0; no filenames containing log, trace, probe or diagnos within depth 4"
+    },
+    {
+      "route": "prior conversation search for exact latest run ID and chat ID",
+      "result": "No conversations matched the query."
+    },
+    {
+      "route": "GitHub main recursive tree",
+      "result": "complete 587-entry tree; no report directory files; previous separate diagnostic artifact exists"
+    }
+  ],
+  "missing": {
+    "actual_B_tool_call_names_and_arguments": "not_recovered",
+    "per_tool_timestamps_and_results": "not_recovered",
+    "original_error_message": "not_recovered",
+    "internal_termination_reason": "not_recovered"
+  },
+  "limitations": [
+    "Original logs were not recovered; this JSON is not a substitute for them.",
+    "No root cause established.",
+    "B was not restarted; settings and existing files not modified."
+  ]
+}
