@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "execution_mode": "automations_run_now_inline_current_conversation_not_scheduled_backend",
+  "task_id": "6b20be5450f48191b03f2f9ab27ada4a",
+  "started_at": "2026-12-23T01:22:25.982Z",
+  "path": "research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-22-25-982Z-inline.json",
+  "events": [],
+  "state": "running",
+  "gate": {
+    "status": "running",
+    "stage": "bootstrap",
+    "planned": [
+      "fetch fixed gate",
+      "read main and B state"
+    ]
+  }
+}
