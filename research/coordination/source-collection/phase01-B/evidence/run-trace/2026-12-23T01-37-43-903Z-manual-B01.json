@@ -1,9 +1,283 @@
 {
   "mode": "manual_B01_collection_B_task_paused",
   "started_at": "2026-12-23T01:37:43.903Z",
-  "events": [],
+  "events": [
+    {
+      "tool": "mcp__codex_apps__github_create_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "branch": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-37-43-903Z-manual-B01.json",
+        "message": "[skip ci] B01 diagnostic trace start",
+        "content_length": 243
+      },
+      "start": "2026-12-23T01:37:43.903Z",
+      "status": "success",
+      "ms": 1465,
+      "end": "2026-12-23T01:37:45.368Z",
+      "result": {
+        "sha": "eebc281d003c09d72fad789d9d2d49ce6cf27195",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-37-43-903Z-manual-B01.json"
+      },
+      "start": "2026-12-23T01:37:45.368Z",
+      "status": "success",
+      "ms": 370,
+      "end": "2026-12-23T01:37:45.738Z",
+      "result": {
+        "sha": "953427509b50c3634ad8f455bd40b376ea720521",
+        "success": null,
+        "content_chars": 243
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch",
+      "args": {
+        "url": "https://api.github.com/repos/wakazo1985/step-drive-autodev/commits/main"
+      },
+      "start": "2026-12-23T01:37:45.739Z",
+      "status": "success",
+      "ms": 481,
+      "end": "2026-12-23T01:37:46.220Z",
+      "result": {
+        "sha": null,
+        "success": null,
+        "content_chars": 4682
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch",
+      "args": {
+        "url": "https://api.github.com/repos/wakazo1985/step-drive-autodev/git/trees/f1fa63c6781c79975d6b0cd9d6291f76a61201ee?recursive=1"
+      },
+      "start": "2026-12-23T01:37:46.220Z",
+      "status": "success",
+      "ms": 478,
+      "end": "2026-12-23T01:37:46.698Z",
+      "result": {
+        "sha": null,
+        "success": null,
+        "content_chars": 185366
+      }
+    }
+  ],
   "state": "running",
   "selected_count": 34,
   "upstream_commit": "09a07f54f3bbb58797325f009282d0b2048a2871",
-  "stage": "start"
+  "stage": "acquire-start",
+  "plan": [
+    {
+      "path": "data/005/05_02.bvh",
+      "sha": "24d2c6f184f2f3251a3a950f1cbe5e0ff93f08f9",
+      "size": 856244,
+      "description": "dance - expressive arms, pirouette"
+    },
+    {
+      "path": "data/005/05_03.bvh",
+      "sha": "e650043206ba63dcdbf0161669940e0b0bd43607",
+      "size": 334600,
+      "description": "dance - sideways arabesque, turn step, folding arms"
+    },
+    {
+      "path": "data/005/05_04.bvh",
+      "sha": "d17ad1ffec8981a75c04fedd21f5d533d667dc86",
+      "size": 916152,
+      "description": "dance - sideways arabesque, folding arms, bending back"
+    },
+    {
+      "path": "data/005/05_05.bvh",
+      "sha": "4950b1223ac2b032c343800b0d07da12a35be0fa",
+      "size": 703748,
+      "description": "dance - quasi-cou-de-pied, raised leg above hip-height, jete en tourant"
+    },
+    {
+      "path": "data/005/05_06.bvh",
+      "sha": "46983152132696d3dd7c1498de59fa2bf521fce1",
+      "size": 683612,
+      "description": "dance - cartwheel-like start, pirouettes, jete"
+    },
+    {
+      "path": "data/005/05_07.bvh",
+      "sha": "42faf5ea978e58a41a262bdea89dfb18de78e5ca",
+      "size": 907669,
+      "description": "dance - small jetes, attitude/arabesque, shifted-axis pirouette, turn"
+    },
+    {
+      "path": "data/005/05_08.bvh",
+      "sha": "d0b4a9903aee9af8fff13987419c743b52573ac1",
+      "size": 556163,
+      "description": "dance - rond de jambe in the air, jete, turn"
+    },
+    {
+      "path": "data/005/05_09.bvh",
+      "sha": "6b3f8ed3492c0bd60066bdbb4016ddc3a7b5392f",
+      "size": 870391,
+      "description": "dance - glissade devant, glissade derriere, attitude/arabesque"
+    },
+    {
+      "path": "data/005/05_10.bvh",
+      "sha": "2a86160d7df26ac75f5af2fb23222f7f9e3202cd",
+      "size": 623648,
+      "description": "dance - glissade devant, glissade derriere, attitude/arabesque"
+    },
+    {
+      "path": "data/005/05_11.bvh",
+      "sha": "adc98725f4ab25b8ec2cb58400e6637b60f3114b",
+      "size": 451065,
+      "description": "dance - sideways steps, pirouette"
+    },
+    {
+      "path": "data/005/05_12.bvh",
+      "sha": "5e767f44814ebc4db9d3297298b75c2a933e8d5c",
+      "size": 1035705,
+      "description": "dance - arms held high, pointe tendue a terre, upper body rotation"
+    },
+    {
+      "path": "data/005/05_13.bvh",
+      "sha": "8af76c3c8b6c87e806415c13fec75b66fd8d0334",
+      "size": 838439,
+      "description": "dance - small jetes, pirouette"
+    },
+    {
+      "path": "data/005/05_14.bvh",
+      "sha": "160bb7689108e7a904c0a0f8e2c7987bb5a5cefa",
+      "size": 493509,
+      "description": "dance - retire derriere, attitude/arabesque"
+    },
+    {
+      "path": "data/005/05_15.bvh",
+      "sha": "3a60cb0251e80f7d33b936a325e786856f4fdd2c",
+      "size": 416184,
+      "description": "dance - retire derriere, attitude/arabesque"
+    },
+    {
+      "path": "data/005/05_16.bvh",
+      "sha": "d30861a594e1b0e9ad3c9fc1ae1ee2d08eab9b19",
+      "size": 405266,
+      "description": "dance - coupe dessous, jete en tourant"
+    },
+    {
+      "path": "data/005/05_17.bvh",
+      "sha": "44dfd4e80106727a4da21f02104a3e0e9ee6a4ed",
+      "size": 802266,
+      "description": "dance - coupe dessous, grand jete en tourant"
+    },
+    {
+      "path": "data/005/05_18.bvh",
+      "sha": "f452797f6f82f0362b92bfc403e078fc8cb5683a",
+      "size": 1395493,
+      "description": "dance - attitude/arabesque, jete en tourant, bending back"
+    },
+    {
+      "path": "data/005/05_19.bvh",
+      "sha": "0362e5aa0d5866d422d58da8e567636c35a179fd",
+      "size": 660826,
+      "description": "dance - attitude/arabesque, jete en tourant, bending back"
+    },
+    {
+      "path": "data/005/05_20.bvh",
+      "sha": "eac69ec64413edfbfaeac2d211dd5014613fa5f1",
+      "size": 835423,
+      "description": "dance - attitude/arabesque, jete en tourant, bending back"
+    },
+    {
+      "path": "data/049/49_09.bvh",
+      "sha": "6adf8b6d093ce749eab104c22342b2a0fc5854bd",
+      "size": 1455139,
+      "description": "dance - arms held high, side arabesque"
+    },
+    {
+      "path": "data/049/49_10.bvh",
+      "sha": "0ed6f18e148f662ba59e18b47f8c5a4a72f56bb8",
+      "size": 1083235,
+      "description": "dance - fold in from side arabesque, curl inwards"
+    },
+    {
+      "path": "data/049/49_11.bvh",
+      "sha": "d083c907849a058109aedeffdf87ddd98df5e470",
+      "size": 914754,
+      "description": "dance - fold in from side arabesque, curl inwards"
+    },
+    {
+      "path": "data/049/49_12.bvh",
+      "sha": "ece118e5e22d6d262c2b20d67adadd28f4946bef",
+      "size": 862038,
+      "description": "dance - lean forward, bring back leg forward, arching arms"
+    },
+    {
+      "path": "data/049/49_13.bvh",
+      "sha": "b4608222f59598c531d56aa9f0ef6db7819042f1",
+      "size": 398607,
+      "description": "dance - fold in from side arabesque, curl inwards"
+    },
+    {
+      "path": "data/049/49_14.bvh",
+      "sha": "8e45a48c28f70af6fd3fa92efe77383a84f5de18",
+      "size": 473353,
+      "description": "dance - lean forward, bring back leg forward, arching arms"
+    },
+    {
+      "path": "data/049/49_16.bvh",
+      "sha": "bd1522db07ecc9c12db4a80ddc110ea98d5464e8",
+      "size": 858890,
+      "description": "dance - fold in from side arabesque, curl inwards"
+    },
+    {
+      "path": "data/049/49_17.bvh",
+      "sha": "c7c39990dc4a6edff11dd7e6c4bbfe24530d5423",
+      "size": 572514,
+      "description": "dance - lean forward, bring back leg forward, arching arms"
+    },
+    {
+      "path": "data/049/49_22.bvh",
+      "sha": "384966c794b5f67b676c6ff708c8886e14a53dc8",
+      "size": 987070,
+      "description": "dance - lean back on bent leg, balance, bend elbow by ear"
+    },
+    {
+      "path": "data/055/55_01.bvh",
+      "sha": "f07941862552c8f50d7765e7d1451ffdb72d2a75",
+      "size": 1372222,
+      "description": "dance, whirl"
+    },
+    {
+      "path": "data/055/55_02.bvh",
+      "sha": "4872180d44a5b79b8639a76d577297ef2ddd068f",
+      "size": 1657751,
+      "description": "lambada dance"
+    },
+    {
+      "path": "data/060/60_05.bvh",
+      "sha": "c6e4c646b42eb31ef619932f31919ffe622f4b5e",
+      "size": 1275099,
+      "description": "salsa dance"
+    },
+    {
+      "path": "data/060/60_10.bvh",
+      "sha": "65922f57161e24876a6a18ba9d226e619f187965",
+      "size": 910408,
+      "description": "salsa dance"
+    },
+    {
+      "path": "data/061/61_05.bvh",
+      "sha": "15b4a3d5ba44af0b5f256acc942fe4f93cf33b8a",
+      "size": 1279658,
+      "description": "salsa dance"
+    },
+    {
+      "path": "data/061/61_10.bvh",
+      "sha": "a665329514bd03dea6155616283b086d8b3e460c",
+      "size": 917938,
+      "description": "salsa dance"
+    }
+  ],
+  "duplicates": 0
 }
