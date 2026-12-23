@@ -1733,7 +1733,7 @@
       }
     }
   ],
-  "state": "blocked",
+  "state": "collection_verified",
   "selected_count": 34,
   "upstream_commit": "09a07f54f3bbb58797325f009282d0b2048a2871",
   "stage": "blocked",
@@ -2401,5 +2401,22 @@
     "sha_size_matches": 34,
     "doc_matches": 3,
     "failed": []
+  },
+  "collection_status": "passed",
+  "reporting_status": "error_after_verified_commit",
+  "original_state": "blocked",
+  "original_termination_reason": "TypeError: text is not a function",
+  "correction": {
+    "at": "2026-12-23T01:45:54.166Z",
+    "reason": "Output formatting failed after verified commit; collection actually succeeded.",
+    "verified_collection": {
+      "commit": "f12458f8861feb2d28590620dfe01729e7757f40",
+      "files": 34,
+      "bytes": 28805079,
+      "sha_size_matches": 34,
+      "doc_matches": 3,
+      "failed": []
+    },
+    "original_trace_blob": "4f88c2e2325167ed0b640c72bf26de90a88160d4"
   }
 }

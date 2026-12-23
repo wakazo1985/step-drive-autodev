@@ -4,7 +4,7 @@
   "baseline_commit": "c10ecd5c8a55bbfc58845d26a9b10ffb78163a12",
   "baseline_ledger_blob": "2aadff428877289582bf851727151bb3fb1cf1a8",
   "initial_snapshot_note": "GitHubのmain treeから実在パス/SHAを取得した初期索引。個々の実行・権利・機能充足を認定しない。inventoryは収集先内の全ファイルで、state自身を除外する。既存成果を移動・複製しない。",
-  "inventory_count": 156,
+  "inventory_count": 195,
   "queue": [
     {
       "id": "B01",
@@ -15,8 +15,8 @@
     {
       "id": "B02",
       "feature": "合法AIモデル重みと楽曲条件付き推論一式",
-      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
-      "next": "正規重み/固定依存/入力出力・Windows実行未確認。B01と並行して優先"
+      "status": "部分取得：EDGE学習済み重み実取得・SHA256/249テンソル有限値検査済（重み本体は一時作業場所、GitHubは再取得用資料のみ）",
+      "next": "固定版PowerShell再取得、学習済みJukebox音響フロントエンド、Motius対応ランタイム・依存権利の確定、Windows推論・VRM変換・サンプル出力・足接地評価。"
     },
     {
       "id": "B03",
@@ -359,6 +359,11 @@
       "bytes": 8819
     },
     {
+      "path": "evidence/edge-aistpp-4d8440e-verification.json",
+      "sha": "861c398e1587e2ffd56a167ebe54340ccc6d65c5",
+      "bytes": 17744
+    },
+    {
       "path": "evidence/mesh2motion-20261222-readback.json",
       "sha": "ce78ccbaabba7f35794a2a209dbd8f84f1c1b496",
       "bytes": 2913
@@ -405,8 +410,8 @@
     },
     {
       "path": "evidence/run-trace/2026-12-23T01-37-43-903Z-manual-B01.json",
-      "sha": "faca7b44b8309743288a7d93c4f7e1916ab986ee",
-      "bytes": 61449
+      "sha": "5a406bfb38fb08c83b560bfb0f2dafe39e5ee08f",
+      "bytes": 80837
     },
     {
       "path": "evidence/temudance-20261222.json",
@@ -427,6 +432,196 @@
       "path": "fixtures/polybot-truth.json",
       "sha": "321fa895fc39a0dec77b44c2caf04665d40e483b",
       "bytes": 45612
+    },
+    {
+      "path": "sources/edge-17c34286/args.py",
+      "sha": "ffbd4629c731562b096cd18a53d5d5d974df6a93",
+      "bytes": 3226
+    },
+    {
+      "path": "sources/edge-17c34286/data/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0
+    },
+    {
+      "path": "sources/edge-17c34286/data/audio_extraction/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0
+    },
+    {
+      "path": "sources/edge-17c34286/data/audio_extraction/baseline_features.py",
+      "sha": "982da510c82a57c663153875e81adead95d1d3a3",
+      "bytes": 3019
+    },
+    {
+      "path": "sources/edge-17c34286/data/audio_extraction/jukebox_features.py",
+      "sha": "c52f4817d588f6e73451522b77329787ccb34b23",
+      "bytes": 1187
+    },
+    {
+      "path": "sources/edge-17c34286/data/create_dataset.py",
+      "sha": "73cc992adddeac1e43c014d93c95cd59ee374de9",
+      "bytes": 1741
+    },
+    {
+      "path": "sources/edge-17c34286/data/filter_split_data.py",
+      "sha": "8b60f7428d8ed613485eea3ca4508b421cdf41c4",
+      "bytes": 1395
+    },
+    {
+      "path": "sources/edge-17c34286/data/slice.py",
+      "sha": "d09580f8a0ec10c7a37603cf06a9efe103904741",
+      "bytes": 2746
+    },
+    {
+      "path": "sources/edge-17c34286/dataset/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0
+    },
+    {
+      "path": "sources/edge-17c34286/dataset/dance_dataset.py",
+      "sha": "55e3a522a19a1f5dfd459ebbc5bc8705c59753ef",
+      "bytes": 10473
+    },
+    {
+      "path": "sources/edge-17c34286/dataset/masks.py",
+      "sha": "193c7990d1c9102795bb07fef5794dead3474ff0",
+      "bytes": 2605
+    },
+    {
+      "path": "sources/edge-17c34286/dataset/preprocess.py",
+      "sha": "7f6190fa26464e47107530df0560ef4225d86e77",
+      "bytes": 1837
+    },
+    {
+      "path": "sources/edge-17c34286/dataset/quaternion.py",
+      "sha": "fd7d517728e5adbbdf23610f07e1ca877d40fb0e",
+      "bytes": 1753
+    },
+    {
+      "path": "sources/edge-17c34286/dataset/scaler.py",
+      "sha": "eee126d16ed88dd34c22e774151bc179bee44952",
+      "bytes": 2633
+    },
+    {
+      "path": "sources/edge-17c34286/download_model.sh",
+      "sha": "2aeb5d75926768adf8b7d1eaa5a375a5ff4b6b0d",
+      "bytes": 399
+    },
+    {
+      "path": "sources/edge-17c34286/EDGE.py",
+      "sha": "6df951adfaa576a45258dccb63042272077cf241",
+      "bytes": 10262
+    },
+    {
+      "path": "sources/edge-17c34286/eval/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0
+    },
+    {
+      "path": "sources/edge-17c34286/eval/eval_pfc.py",
+      "sha": "acce16af71775bc7b694b8ad9bf624adb6b5f34e",
+      "bytes": 2049
+    },
+    {
+      "path": "sources/edge-17c34286/LICENSE",
+      "sha": "014d80e977ac74da1ac2f34462436ab1d9a92533",
+      "bytes": 1071
+    },
+    {
+      "path": "sources/edge-17c34286/model/adan.py",
+      "sha": "9b7fc7eb1a30c9b7f11f7eb23018120db0bc0ba6",
+      "bytes": 3247
+    },
+    {
+      "path": "sources/edge-17c34286/model/diffusion.py",
+      "sha": "dc0ada76b65c81deaa7819a9c7bbdf986e931d0d",
+      "bytes": 25300
+    },
+    {
+      "path": "sources/edge-17c34286/model/model.py",
+      "sha": "7056e45b2481c538fcf9fc84a168c3a9e62aa99a",
+      "bytes": 12814
+    },
+    {
+      "path": "sources/edge-17c34286/model/rotary_embedding_torch.py",
+      "sha": "7f9410d04bfce12cfd7a19c7a8de9ebbf9ce4540",
+      "bytes": 3979
+    },
+    {
+      "path": "sources/edge-17c34286/model/utils.py",
+      "sha": "dbc24da98f4d560373d1dff5502b693646bd8972",
+      "bytes": 3097
+    },
+    {
+      "path": "sources/edge-17c34286/README.md",
+      "sha": "fd2f2e39794213e999e548370c7f489f0b00f588",
+      "bytes": 5879
+    },
+    {
+      "path": "sources/edge-17c34286/SMPL-to-FBX/Convert.py",
+      "sha": "fda3a11232d47c670c28c29313c2ae17ba22677f",
+      "bytes": 1702
+    },
+    {
+      "path": "sources/edge-17c34286/SMPL-to-FBX/FbxReadWriter.py",
+      "sha": "fbadc261e1e8b12b297db2326da3027ba1d0eba0",
+      "bytes": 5708
+    },
+    {
+      "path": "sources/edge-17c34286/SMPL-to-FBX/SmplObject.py",
+      "sha": "abb98a10d2fefbe6ba3bb0c8faac5cda85fdd61f",
+      "bytes": 1387
+    },
+    {
+      "path": "sources/edge-17c34286/test.py",
+      "sha": "dfd96da961f6acd46db8eca5f335aba5fd9719a2",
+      "bytes": 4893
+    },
+    {
+      "path": "sources/edge-17c34286/train.py",
+      "sha": "46f6518092237ac44611f6a22099a97fb80fd54b",
+      "bytes": 206
+    },
+    {
+      "path": "sources/edge-17c34286/vis.py",
+      "sha": "322bc1d3f8d6e3dfa39dec18ef9ce307aacc57da",
+      "bytes": 10300
+    },
+    {
+      "path": "sources/edge-aistpp-4d8440e/ATTRIBUTIONS.md",
+      "sha": "ac3cb6686aa7275e53167abe7600b8550ff263a9",
+      "bytes": 343
+    },
+    {
+      "path": "sources/edge-aistpp-4d8440e/conversion_report.json",
+      "sha": "701d3bed5f79b3971628def9e76b9320bde9c319",
+      "bytes": 410
+    },
+    {
+      "path": "sources/edge-aistpp-4d8440e/download-verified.ps1",
+      "sha": "5e948fa0aa68312cbd1c428660548a83781a41a1",
+      "bytes": 2086
+    },
+    {
+      "path": "sources/edge-aistpp-4d8440e/edge_config.json",
+      "sha": "301aff199f3d9284673438d111035cb2d2c0b424",
+      "bytes": 1201
+    },
+    {
+      "path": "sources/edge-aistpp-4d8440e/LICENSE",
+      "sha": "014d80e977ac74da1ac2f34462436ab1d9a92533",
+      "bytes": 1071
+    },
+    {
+      "path": "sources/edge-aistpp-4d8440e/model_index.json",
+      "sha": "f940659a765f8433c9577c2e067c04855f5ec137",
+      "bytes": 596
+    },
+    {
+      "path": "sources/edge-aistpp-4d8440e/README.md",
+      "sha": "1f3f94f61823278f70894f008bc6c94469e121d8",
+      "bytes": 8023
     },
     {
       "path": "sources/godot-vrm-e15199f98006/addons/vrm/1.0/VRMC_vrm_animation.gd",
@@ -820,11 +1015,20 @@
     }
   ],
   "last_collection": {
-    "feature": "B01",
-    "upstream_commit": "09a07f54f3bbb58797325f009282d0b2048a2871",
-    "files": 34,
-    "sha_bytes_structure_passed": 34,
-    "windows_runtime": "unverified",
-    "manifest": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/MANIFEST.json"
+    "feature": "B01+B02",
+    "motion_files_added": 34,
+    "motion_bytes": 28805079,
+    "motion_sha_size_matches": 34,
+    "motion_original_commit": "f12458f8861feb2d28590620dfe01729e7757f40",
+    "model_package": "ZeyuLing/Motius-EDGE-AISTPP@4d8440edeb35c6330c7a3997183fb2033f4cddf7",
+    "actual_weight_download_bytes": 197896484,
+    "weight_sha256": "c2da726c0e8132bfc68bbb70fc66cac3dc3eb9f7d5e7cb60997c5104027ad64f",
+    "finite_tensors": 249,
+    "weight_persisted_to_github": false,
+    "official_source_files": 31,
+    "official_source_sha_size_matches": 31,
+    "python_ast_pass": 28,
+    "windows_inference": "unverified",
+    "verification": "evidence/edge-aistpp-4d8440e-verification.json"
   }
 }

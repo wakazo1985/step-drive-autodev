@@ -1,0 +1,584 @@
+{
+  "generated_at": "2026-12-23T01:45:54.167Z",
+  "feature": "B02",
+  "acquisition": "actual direct public HTTPS downloads in this execution",
+  "model_repository": "https://huggingface.co/ZeyuLing/Motius-EDGE-AISTPP",
+  "revision": "4d8440edeb35c6330c7a3997183fb2033f4cddf7",
+  "package": [
+    {
+      "file": "ATTRIBUTIONS.md",
+      "bytes": 343,
+      "sha256": "fb93ead797f6ebbb6cadf7bcc09317b9cac7fc36760c040a09f48257f366295f",
+      "url": "https://huggingface.co/ZeyuLing/Motius-EDGE-AISTPP/resolve/4d8440edeb35c6330c7a3997183fb2033f4cddf7/ATTRIBUTIONS.md"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 1071,
+      "sha256": "6bc1614dbbe8f8254d7176a27f43f9633f678672bf4f4cd97f468354d02189d6",
+      "url": "https://huggingface.co/ZeyuLing/Motius-EDGE-AISTPP/resolve/4d8440edeb35c6330c7a3997183fb2033f4cddf7/LICENSE"
+    },
+    {
+      "file": "README.md",
+      "bytes": 8023,
+      "sha256": "944debce7982fef8ac0de5e5cc88c3d6fcb0ba1083d1e0e85532d5d2772fc010",
+      "url": "https://huggingface.co/ZeyuLing/Motius-EDGE-AISTPP/resolve/4d8440edeb35c6330c7a3997183fb2033f4cddf7/README.md"
+    },
+    {
+      "file": "conversion_report.json",
+      "bytes": 410,
+      "sha256": "49f826846e697dbe696d51bd56ae636c33dc6d36a1f426ed9118bc70e04d14de",
+      "url": "https://huggingface.co/ZeyuLing/Motius-EDGE-AISTPP/resolve/4d8440edeb35c6330c7a3997183fb2033f4cddf7/conversion_report.json"
+    },
+    {
+      "file": "edge_config.json",
+      "bytes": 1201,
+      "sha256": "682f228fd982fb6178de9bdfb936e0d4a45af5926f6488d653f350e78c253fc5",
+      "url": "https://huggingface.co/ZeyuLing/Motius-EDGE-AISTPP/resolve/4d8440edeb35c6330c7a3997183fb2033f4cddf7/edge_config.json"
+    },
+    {
+      "file": "model.safetensors",
+      "bytes": 197896484,
+      "sha256": "c2da726c0e8132bfc68bbb70fc66cac3dc3eb9f7d5e7cb60997c5104027ad64f",
+      "url": "https://huggingface.co/ZeyuLing/Motius-EDGE-AISTPP/resolve/4d8440edeb35c6330c7a3997183fb2033f4cddf7/model.safetensors"
+    },
+    {
+      "file": "model_index.json",
+      "bytes": 596,
+      "sha256": "f5b3bde7e3fb360f898eacbd95ae75f7e7b6bcfe798c50c41141b8267ade682d",
+      "url": "https://huggingface.co/ZeyuLing/Motius-EDGE-AISTPP/resolve/4d8440edeb35c6330c7a3997183fb2033f4cddf7/model_index.json"
+    },
+    {
+      "file": "normalizer.npz",
+      "bytes": 1710,
+      "sha256": "3add8540fdcfa7dcba1ec69705290b940bff613d1df0414bd58ab64e9f2b5d8d",
+      "url": "https://huggingface.co/ZeyuLing/Motius-EDGE-AISTPP/resolve/4d8440edeb35c6330c7a3997183fb2033f4cddf7/normalizer.npz"
+    }
+  ],
+  "package_total_bytes": 197909838,
+  "weight_integrity": {
+    "file": "edge-aistpp-4d8440e/model.safetensors",
+    "bytes": 197896484,
+    "sha256": "c2da726c0e8132bfc68bbb70fc66cac3dc3eb9f7d5e7cb60997c5104027ad64f",
+    "tensor_count": 249,
+    "tensor_dtypes": [
+      "F32"
+    ],
+    "offset_shape_valid": true,
+    "contiguous_payload": true,
+    "config": {
+      "fps": 30,
+      "window_frames": 150,
+      "overlap_frames": 75,
+      "representation_dim": 151,
+      "motion_representation": "EDGE-151 (contacts4 + root3 + SMPL24 local rot6d144)",
+      "music_representation": "Jukebox layer 66, 4800-D at 30 fps",
+      "network": {
+        "nfeats": 151,
+        "seq_len": 150,
+        "latent_dim": 512,
+        "ff_size": 1024,
+        "num_layers": 8,
+        "num_heads": 8,
+        "dropout": 0.1,
+        "cond_feature_dim": 4800,
+        "use_rotary": true
+      },
+      "sampling": {
+        "train_timesteps": 1000,
+        "sampling_steps": 50,
+        "schedule": "cosine",
+        "prediction_type": "sample",
+        "eta": 1,
+        "guidance_weight": 2
+      }
+    },
+    "torch_available": false,
+    "numpy_available": true,
+    "safetensors_available": false,
+    "finite_float_tensors": 249,
+    "nonfinite_float_tensors": 0,
+    "unverified_dtype_tensors": 0,
+    "normalizer": {
+      "scale": {
+        "shape": [
+          151
+        ],
+        "finite": true
+      },
+      "min": {
+        "shape": [
+          151
+        ],
+        "finite": true
+      }
+    },
+    "tensor_element_count": 49467287
+  },
+  "license": {
+    "package": "MIT (model card and downloaded license)",
+    "upstream": "MIT",
+    "additional_terms": "AIST++ and SMPL separate; product redistribution not yet established. Raw model and normalizer not republished."
+  },
+  "storage": {
+    "model": "actual bytes downloaded to temporary execution workspace; NOT committed to GitHub",
+    "reason": "197896484-byte model exceeds normal GitHub file size limit; no exposed LFS/release upload route; separate training-data/redistribution terms not established",
+    "reproducible_download": "research/coordination/source-collection/phase01-B/sources/edge-aistpp-4d8440e/download-verified.ps1",
+    "powershell_execution": "not tested on Windows"
+  },
+  "official_source": {
+    "revision": "17c3428669ed6733edd9d8c66f7dc62060b8e46d",
+    "files": [
+      {
+        "path": "SMPL-to-FBX/FbxReadWriter.py",
+        "sha": "fbadc261e1e8b12b297db2326da3027ba1d0eba0",
+        "bytes": 5708,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "SMPL-to-FBX/Convert.py",
+        "sha": "fda3a11232d47c670c28c29313c2ae17ba22677f",
+        "bytes": 1702,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "args.py",
+        "sha": "ffbd4629c731562b096cd18a53d5d5d974df6a93",
+        "bytes": 3226,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "SMPL-to-FBX/SmplObject.py",
+        "sha": "abb98a10d2fefbe6ba3bb0c8faac5cda85fdd61f",
+        "bytes": 1387,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "LICENSE",
+        "sha": "014d80e977ac74da1ac2f34462436ab1d9a92533",
+        "bytes": 1071,
+        "match": true
+      },
+      {
+        "path": "data/__init__.py",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "bytes": 0,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "README.md",
+        "sha": "fd2f2e39794213e999e548370c7f489f0b00f588",
+        "bytes": 5879,
+        "match": true
+      },
+      {
+        "path": "EDGE.py",
+        "sha": "6df951adfaa576a45258dccb63042272077cf241",
+        "bytes": 10262,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "data/slice.py",
+        "sha": "d09580f8a0ec10c7a37603cf06a9efe103904741",
+        "bytes": 2746,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "data/audio_extraction/jukebox_features.py",
+        "sha": "c52f4817d588f6e73451522b77329787ccb34b23",
+        "bytes": 1187,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "dataset/__init__.py",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "bytes": 0,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "data/audio_extraction/baseline_features.py",
+        "sha": "982da510c82a57c663153875e81adead95d1d3a3",
+        "bytes": 3019,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "data/create_dataset.py",
+        "sha": "73cc992adddeac1e43c014d93c95cd59ee374de9",
+        "bytes": 1741,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "dataset/dance_dataset.py",
+        "sha": "55e3a522a19a1f5dfd459ebbc5bc8705c59753ef",
+        "bytes": 10473,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "data/audio_extraction/__init__.py",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "bytes": 0,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "data/filter_split_data.py",
+        "sha": "8b60f7428d8ed613485eea3ca4508b421cdf41c4",
+        "bytes": 1395,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "download_model.sh",
+        "sha": "2aeb5d75926768adf8b7d1eaa5a375a5ff4b6b0d",
+        "bytes": 399,
+        "match": true
+      },
+      {
+        "path": "dataset/preprocess.py",
+        "sha": "7f6190fa26464e47107530df0560ef4225d86e77",
+        "bytes": 1837,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "dataset/masks.py",
+        "sha": "193c7990d1c9102795bb07fef5794dead3474ff0",
+        "bytes": 2605,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "dataset/quaternion.py",
+        "sha": "fd7d517728e5adbbdf23610f07e1ca877d40fb0e",
+        "bytes": 1753,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "eval/eval_pfc.py",
+        "sha": "acce16af71775bc7b694b8ad9bf624adb6b5f34e",
+        "bytes": 2049,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "eval/__init__.py",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "bytes": 0,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "dataset/scaler.py",
+        "sha": "eee126d16ed88dd34c22e774151bc179bee44952",
+        "bytes": 2633,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "model/adan.py",
+        "sha": "9b7fc7eb1a30c9b7f11f7eb23018120db0bc0ba6",
+        "bytes": 3247,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "vis.py",
+        "sha": "322bc1d3f8d6e3dfa39dec18ef9ce307aacc57da",
+        "bytes": 10300,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "train.py",
+        "sha": "46f6518092237ac44611f6a22099a97fb80fd54b",
+        "bytes": 206,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "model/rotary_embedding_torch.py",
+        "sha": "7f9410d04bfce12cfd7a19c7a8de9ebbf9ce4540",
+        "bytes": 3979,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "model/model.py",
+        "sha": "7056e45b2481c538fcf9fc84a168c3a9e62aa99a",
+        "bytes": 12814,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "model/diffusion.py",
+        "sha": "dc0ada76b65c81deaa7819a9c7bbdf986e931d0d",
+        "bytes": 25300,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "model/utils.py",
+        "sha": "dbc24da98f4d560373d1dff5502b693646bd8972",
+        "bytes": 3097,
+        "match": true,
+        "syntax": "pass"
+      },
+      {
+        "path": "test.py",
+        "sha": "dfd96da961f6acd46db8eca5f335aba5fd9719a2",
+        "bytes": 4893,
+        "match": true,
+        "syntax": "pass"
+      }
+    ],
+    "python_ast_pass": 28,
+    "source_compatibility": "Official source expects original checkpoint, not converted Motius safetensors directly"
+  },
+  "converted_runtime": {
+    "repository": "https://github.com/ZeyuLing/Motius",
+    "revision": "0d723161a3771f208fcb76e91813c2bfc80d244f",
+    "status": "runtime not acquired or tested; licensing unclear for core"
+  },
+  "remaining": [
+    "Jukebox layer 66 4800-D pretrained frontend (~10.3 GB) not obtained",
+    "PyTorch and safetensors libraries not installed in current environment",
+    "No AI inference/demo output executed",
+    "Windows GPU inference and VRM retargeting untested"
+  ],
+  "operation_evidence": {
+    "source_fetch": [
+      {
+        "tool": "github_fetch_file",
+        "path": "SMPL-to-FBX/FbxReadWriter.py",
+        "returned_sha": "fbadc261e1e8b12b297db2326da3027ba1d0eba0",
+        "ms": 349,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "SMPL-to-FBX/Convert.py",
+        "returned_sha": "fda3a11232d47c670c28c29313c2ae17ba22677f",
+        "ms": 355,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "args.py",
+        "returned_sha": "ffbd4629c731562b096cd18a53d5d5d974df6a93",
+        "ms": 404,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "SMPL-to-FBX/SmplObject.py",
+        "returned_sha": "abb98a10d2fefbe6ba3bb0c8faac5cda85fdd61f",
+        "ms": 422,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "LICENSE",
+        "returned_sha": "014d80e977ac74da1ac2f34462436ab1d9a92533",
+        "ms": 425,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "data/__init__.py",
+        "returned_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "ms": 426,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "README.md",
+        "returned_sha": "fd2f2e39794213e999e548370c7f489f0b00f588",
+        "ms": 470,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "EDGE.py",
+        "returned_sha": "6df951adfaa576a45258dccb63042272077cf241",
+        "ms": 767,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "data/slice.py",
+        "returned_sha": "d09580f8a0ec10c7a37603cf06a9efe103904741",
+        "ms": 370,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "data/audio_extraction/jukebox_features.py",
+        "returned_sha": "c52f4817d588f6e73451522b77329787ccb34b23",
+        "ms": 400,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "dataset/__init__.py",
+        "returned_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "ms": 409,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "data/audio_extraction/baseline_features.py",
+        "returned_sha": "982da510c82a57c663153875e81adead95d1d3a3",
+        "ms": 414,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "data/create_dataset.py",
+        "returned_sha": "73cc992adddeac1e43c014d93c95cd59ee374de9",
+        "ms": 425,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "dataset/dance_dataset.py",
+        "returned_sha": "55e3a522a19a1f5dfd459ebbc5bc8705c59753ef",
+        "ms": 426,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "data/audio_extraction/__init__.py",
+        "returned_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "ms": 453,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "data/filter_split_data.py",
+        "returned_sha": "8b60f7428d8ed613485eea3ca4508b421cdf41c4",
+        "ms": 1535,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "download_model.sh",
+        "returned_sha": "2aeb5d75926768adf8b7d1eaa5a375a5ff4b6b0d",
+        "ms": 341,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "dataset/preprocess.py",
+        "returned_sha": "7f6190fa26464e47107530df0560ef4225d86e77",
+        "ms": 344,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "dataset/masks.py",
+        "returned_sha": "193c7990d1c9102795bb07fef5794dead3474ff0",
+        "ms": 356,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "dataset/quaternion.py",
+        "returned_sha": "fd7d517728e5adbbdf23610f07e1ca877d40fb0e",
+        "ms": 378,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "eval/eval_pfc.py",
+        "returned_sha": "acce16af71775bc7b694b8ad9bf624adb6b5f34e",
+        "ms": 392,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "eval/__init__.py",
+        "returned_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "ms": 396,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "dataset/scaler.py",
+        "returned_sha": "eee126d16ed88dd34c22e774151bc179bee44952",
+        "ms": 400,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "model/adan.py",
+        "returned_sha": "9b7fc7eb1a30c9b7f11f7eb23018120db0bc0ba6",
+        "ms": 429,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "vis.py",
+        "returned_sha": "322bc1d3f8d6e3dfa39dec18ef9ce307aacc57da",
+        "ms": 347,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "train.py",
+        "returned_sha": "46f6518092237ac44611f6a22099a97fb80fd54b",
+        "ms": 357,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "model/rotary_embedding_torch.py",
+        "returned_sha": "7f9410d04bfce12cfd7a19c7a8de9ebbf9ce4540",
+        "ms": 407,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "model/model.py",
+        "returned_sha": "7056e45b2481c538fcf9fc84a168c3a9e62aa99a",
+        "ms": 460,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "model/diffusion.py",
+        "returned_sha": "dc0ada76b65c81deaa7819a9c7bbdf986e931d0d",
+        "ms": 536,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "model/utils.py",
+        "returned_sha": "dbc24da98f4d560373d1dff5502b693646bd8972",
+        "ms": 652,
+        "error": null
+      },
+      {
+        "tool": "github_fetch_file",
+        "path": "test.py",
+        "returned_sha": "dfd96da961f6acd46db8eca5f335aba5fd9719a2",
+        "ms": 720,
+        "error": null
+      }
+    ],
+    "source_check": "Python hashlib.sha1, ast.parse",
+    "weight_check": "Python hashlib.sha256, safetensors header, numpy all-tensor finite values; downloaded upstream SHA-256 matched",
+    "tool_errors": []
+  }
+}

@@ -306,3 +306,13 @@
 - 新規実ファイル 34、欠損/失敗 0、バイト数 28805079。Git blob SHA独立計算、全フレームのチャネル数・有限値・左右脚/腕/頭ノード構造を確認。
 - 動作の内訳・秒数・各SHA: `research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/MANIFEST.json`。各ファイルは独立取得した収録データであり、同じ振付の別演技を独立振付とは数えない。VRM再生、足接地、音楽同期、ゲーム操作との遷移は未検証。AI生成ではない。
 - 実操作ログ: research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-37-43-903Z-manual-B01.json
+
+
+### 2026-12-23 B02 EDGE学習済みAIダンス生成モデル・公式コード実取得
+- 固定モデル配布元: https://huggingface.co/ZeyuLing/Motius-EDGE-AISTPP/tree/4d8440edeb35c6330c7a3997183fb2033f4cddf7
+- 実取得8ファイル、計197909838 bytes。model.safetensors 197896484 bytes、SHA-256 c2da726c0e8132bfc68bbb70fc66cac3dc3eb9f7d5e7cb60997c5104027ad64f（配布元一致）。F32 249テンソルの形状/オフセット/有限値全検査、正規化係数151次元×2を検査済み。
+- 配布パッケージMIT表記、原版MIT。一時実行環境への重量ファイル実取得済みだが、GitHub永続化は未実施（通常ファイル上限超過、LFS/Release実行経路なし、AIST++・SMPL別条件の確認残）。重み・normalizerを転載せず、固定URLと全8ファイルのSHA256/size検証付きWindows PowerShell再取得スクリプトおよび6テキスト資料を保存。
+- 公式原典: https://github.com/Stanford-TML/EDGE/tree/17c3428669ed6733edd9d8c66f7dc62060b8e46d — 31実ソース/資料、独立Git blob SHA・bytes 31/31、Python AST 28/28。公式コードは原版チェックポイント向けで、Motius変換safetensors直接読込は未確認。
+- Aへの引継ぎ: `sources/edge-17c34286/`、`sources/edge-aistpp-4d8440e/download-verified.ps1`、`evidence/edge-aistpp-4d8440e-verification.json`。Jukebox音響特徴抽出重み、Motius対応推論実装、依存確定、合法利用条件、Windows推論・VRMリターゲティング・足接地・実出力未検証。B02未合格。
+- B01の出力整形例外（TypeError: text is not a function）は収集コミット・再取得照合完了後に発生。既存実操作ログに元エラーを保持して収集成功と報告失敗を区別した。
+- B01追加実モーション34件、既存17件と計51ファイル（独立振付数ではない）。ゲーム本体/自動タスク設定変更なし。
