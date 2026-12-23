@@ -298,3 +298,11 @@
 - `research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10AnimationInstance.cs` — d184724837945d9979a88c2a8b4656f99bf4eadf (21780 bytes)
 - `research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10PoseLoader.cs` — 7bafc39a9b72622db5df54f109d31dd3c271ca7d (13906 bytes)
 - 記録: research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-22-25-982Z-inline.json
+
+
+### 2026-12-23 B01 CMU実ダンスBVH差分収集
+- 固定原典: https://github.com/una-dinosauria/cmu-mocap/tree/09a07f54f3bbb58797325f009282d0b2048a2871
+- ライセンス原文: `research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/READMEFIRST.txt`（CMU商用利用可、Bruce Hahne変換追加制限なし）
+- 新規実ファイル 34、欠損/失敗 0、バイト数 28805079。Git blob SHA独立計算、全フレームのチャネル数・有限値・左右脚/腕/頭ノード構造を確認。
+- 動作の内訳・秒数・各SHA: `research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/MANIFEST.json`。各ファイルは独立取得した収録データであり、同じ振付の別演技を独立振付とは数えない。VRM再生、足接地、音楽同期、ゲーム操作との遷移は未検証。AI生成ではない。
+- 実操作ログ: research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-37-43-903Z-manual-B01.json

@@ -4,13 +4,13 @@
   "baseline_commit": "c10ecd5c8a55bbfc58845d26a9b10ffb78163a12",
   "baseline_ledger_blob": "2aadff428877289582bf851727151bb3fb1cf1a8",
   "initial_snapshot_note": "GitHubのmain treeから実在パス/SHAを取得した初期索引。個々の実行・権利・機能充足を認定しない。inventoryは収集先内の全ファイルで、state自身を除外する。既存成果を移動・複製しない。",
-  "inventory_count": 118,
+  "inventory_count": 156,
   "queue": [
     {
       "id": "B01",
       "feature": "不足モーションを複数本一括確保",
-      "status": "要差分照合・未確定（既存の局所試験結果は台帳を保持）",
-      "next": "17本既保存、方向別専用振付・両足拍待機・連打・コンボ・中断復帰・遷移不足"
+      "status": "部分取得・BVH構造検査済み、VRM再生/接地未検証",
+      "next": "CMUダンスBVH 34追加。Tポーズ除外、MotionBuilder骨格からVRMへのリターゲット、左右脚・支持足・拍・方向・コンボ用切出しを検査。"
     },
     {
       "id": "B02",
@@ -38,6 +38,191 @@
     }
   ],
   "inventory": [
+    {
+      "path": "assets/cmu-bvh-09a07f54/cmu-mocap-index-text.txt",
+      "sha": "a993007a00a50a9f239f2c2a94ca9e54e21fed96",
+      "bytes": 68400
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_02.bvh",
+      "sha": "24d2c6f184f2f3251a3a950f1cbe5e0ff93f08f9",
+      "bytes": 856244
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_03.bvh",
+      "sha": "e650043206ba63dcdbf0161669940e0b0bd43607",
+      "bytes": 334600
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_04.bvh",
+      "sha": "d17ad1ffec8981a75c04fedd21f5d533d667dc86",
+      "bytes": 916152
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_05.bvh",
+      "sha": "4950b1223ac2b032c343800b0d07da12a35be0fa",
+      "bytes": 703748
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_06.bvh",
+      "sha": "46983152132696d3dd7c1498de59fa2bf521fce1",
+      "bytes": 683612
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_07.bvh",
+      "sha": "42faf5ea978e58a41a262bdea89dfb18de78e5ca",
+      "bytes": 907669
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_08.bvh",
+      "sha": "d0b4a9903aee9af8fff13987419c743b52573ac1",
+      "bytes": 556163
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_09.bvh",
+      "sha": "6b3f8ed3492c0bd60066bdbb4016ddc3a7b5392f",
+      "bytes": 870391
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_10.bvh",
+      "sha": "2a86160d7df26ac75f5af2fb23222f7f9e3202cd",
+      "bytes": 623648
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_11.bvh",
+      "sha": "adc98725f4ab25b8ec2cb58400e6637b60f3114b",
+      "bytes": 451065
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_12.bvh",
+      "sha": "5e767f44814ebc4db9d3297298b75c2a933e8d5c",
+      "bytes": 1035705
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_13.bvh",
+      "sha": "8af76c3c8b6c87e806415c13fec75b66fd8d0334",
+      "bytes": 838439
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_14.bvh",
+      "sha": "160bb7689108e7a904c0a0f8e2c7987bb5a5cefa",
+      "bytes": 493509
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_15.bvh",
+      "sha": "3a60cb0251e80f7d33b936a325e786856f4fdd2c",
+      "bytes": 416184
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_16.bvh",
+      "sha": "d30861a594e1b0e9ad3c9fc1ae1ee2d08eab9b19",
+      "bytes": 405266
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_17.bvh",
+      "sha": "44dfd4e80106727a4da21f02104a3e0e9ee6a4ed",
+      "bytes": 802266
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_18.bvh",
+      "sha": "f452797f6f82f0362b92bfc403e078fc8cb5683a",
+      "bytes": 1395493
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_19.bvh",
+      "sha": "0362e5aa0d5866d422d58da8e567636c35a179fd",
+      "bytes": 660826
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/005/05_20.bvh",
+      "sha": "eac69ec64413edfbfaeac2d211dd5014613fa5f1",
+      "bytes": 835423
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/049/49_09.bvh",
+      "sha": "6adf8b6d093ce749eab104c22342b2a0fc5854bd",
+      "bytes": 1455139
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/049/49_10.bvh",
+      "sha": "0ed6f18e148f662ba59e18b47f8c5a4a72f56bb8",
+      "bytes": 1083235
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/049/49_11.bvh",
+      "sha": "d083c907849a058109aedeffdf87ddd98df5e470",
+      "bytes": 914754
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/049/49_12.bvh",
+      "sha": "ece118e5e22d6d262c2b20d67adadd28f4946bef",
+      "bytes": 862038
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/049/49_13.bvh",
+      "sha": "b4608222f59598c531d56aa9f0ef6db7819042f1",
+      "bytes": 398607
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/049/49_14.bvh",
+      "sha": "8e45a48c28f70af6fd3fa92efe77383a84f5de18",
+      "bytes": 473353
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/049/49_16.bvh",
+      "sha": "bd1522db07ecc9c12db4a80ddc110ea98d5464e8",
+      "bytes": 858890
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/049/49_17.bvh",
+      "sha": "c7c39990dc4a6edff11dd7e6c4bbfe24530d5423",
+      "bytes": 572514
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/049/49_22.bvh",
+      "sha": "384966c794b5f67b676c6ff708c8886e14a53dc8",
+      "bytes": 987070
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/055/55_01.bvh",
+      "sha": "f07941862552c8f50d7765e7d1451ffdb72d2a75",
+      "bytes": 1372222
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/055/55_02.bvh",
+      "sha": "4872180d44a5b79b8639a76d577297ef2ddd068f",
+      "bytes": 1657751
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/060/60_05.bvh",
+      "sha": "c6e4c646b42eb31ef619932f31919ffe622f4b5e",
+      "bytes": 1275099
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/060/60_10.bvh",
+      "sha": "65922f57161e24876a6a18ba9d226e619f187965",
+      "bytes": 910408
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/061/61_05.bvh",
+      "sha": "15b4a3d5ba44af0b5f256acc942fe4f93cf33b8a",
+      "bytes": 1279658
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/data/061/61_10.bvh",
+      "sha": "a665329514bd03dea6155616283b086d8b3e460c",
+      "bytes": 917938
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/MANIFEST.json",
+      "sha": "fa82b73a6b2bcf66c5f9b40d60024b2335f84452",
+      "bytes": 17324
+    },
+    {
+      "path": "assets/cmu-bvh-09a07f54/READMEFIRST.txt",
+      "sha": "99201529aa794a4fcb2a58696bebe9a5418dddd1",
+      "bytes": 13248
+    },
     {
       "path": "assets/ekza-models/LICENSES.md",
       "sha": "03187c78f9a763325503d442a188ae5b10ab57a1",
@@ -217,6 +402,11 @@
       "path": "evidence/run-trace/2026-12-23T01-22-25-982Z-inline.json",
       "sha": "310b9db36a9dae86ea360c6e7b40b02b8cc56761",
       "bytes": 47739
+    },
+    {
+      "path": "evidence/run-trace/2026-12-23T01-37-43-903Z-manual-B01.json",
+      "sha": "faca7b44b8309743288a7d93c4f7e1916ab986ee",
+      "bytes": 61449
     },
     {
       "path": "evidence/temudance-20261222.json",
@@ -630,15 +820,11 @@
     }
   ],
   "last_collection": {
-    "feature": "B03",
-    "upstream_commit": "efd20f62f1bf0ac3fcc34de1e497324c5197d146",
-    "files": [
-      "sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/IVrm10Animation.cs",
-      "sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10TPose.cs",
-      "sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10AnimationInstance.cs",
-      "sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10PoseLoader.cs"
-    ],
-    "sha_byte_tests": 4,
-    "windows_runtime": "unverified"
+    "feature": "B01",
+    "upstream_commit": "09a07f54f3bbb58797325f009282d0b2048a2871",
+    "files": 34,
+    "sha_bytes_structure_passed": 34,
+    "windows_runtime": "unverified",
+    "manifest": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/MANIFEST.json"
   }
 }
