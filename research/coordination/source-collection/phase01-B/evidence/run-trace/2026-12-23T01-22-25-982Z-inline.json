@@ -903,6 +903,169 @@
         "success": null,
         "content_bytes": 36012
       }
+    },
+    {
+      "n": 48,
+      "tool": "mcp__codex_apps__github_update_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "branch": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-22-25-982Z-inline.json",
+        "message": "[skip ci] B inline run trace readback",
+        "sha": "f2816fe81bb99141cd84440f3aec0fdcd2b7d932",
+        "content_bytes": 37455
+      },
+      "start": "2026-12-23T01:23:02.066Z",
+      "status": "success",
+      "end": "2026-12-23T01:23:03.450Z",
+      "ms": 1384,
+      "result": {
+        "sha": "5e8b786b8ef71f607efd31806c943a2a73895773",
+        "success": null,
+        "content_bytes": null
+      }
+    },
+    {
+      "n": 49,
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-22-25-982Z-inline.json"
+      },
+      "start": "2026-12-23T01:23:03.451Z",
+      "status": "success",
+      "end": "2026-12-23T01:23:03.944Z",
+      "ms": 493,
+      "result": {
+        "sha": "9c7ce2bac5dd7fc8d5150df82b8be9110a0b7a2a",
+        "success": null,
+        "content_bytes": 37455
+      }
+    },
+    {
+      "n": 50,
+      "tool": "mcp__codex_apps__github_fetch",
+      "args": {
+        "url": "https://api.github.com/repos/wakazo1985/step-drive-autodev/commits/main"
+      },
+      "start": "2026-12-23T01:23:03.946Z",
+      "status": "success",
+      "end": "2026-12-23T01:23:04.445Z",
+      "ms": 499,
+      "result": {
+        "sha": null,
+        "success": null,
+        "content_bytes": 6529
+      }
+    },
+    {
+      "n": 51,
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "5e8b786b8ef71f607efd31806c943a2a73895773",
+        "path": "research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/IVrm10Animation.cs"
+      },
+      "start": "2026-12-23T01:23:04.445Z",
+      "status": "success",
+      "end": "2026-12-23T01:23:04.950Z",
+      "ms": 504,
+      "result": {
+        "sha": "cf60b537de3465e09ba15d05d28b2e4cf075c43d",
+        "success": null,
+        "content_bytes": 443
+      }
+    },
+    {
+      "n": 52,
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "5e8b786b8ef71f607efd31806c943a2a73895773",
+        "path": "research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10TPose.cs"
+      },
+      "start": "2026-12-23T01:23:04.446Z",
+      "status": "success",
+      "end": "2026-12-23T01:23:04.826Z",
+      "ms": 380,
+      "result": {
+        "sha": "ae744dd11db75f7826081c85774b2ecbcddcf30c",
+        "success": null,
+        "content_bytes": 1785
+      }
+    },
+    {
+      "n": 53,
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "5e8b786b8ef71f607efd31806c943a2a73895773",
+        "path": "research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10AnimationInstance.cs"
+      },
+      "start": "2026-12-23T01:23:04.446Z",
+      "status": "success",
+      "end": "2026-12-23T01:23:05.308Z",
+      "ms": 861,
+      "result": {
+        "sha": "d184724837945d9979a88c2a8b4656f99bf4eadf",
+        "success": null,
+        "content_bytes": 21780
+      }
+    },
+    {
+      "n": 54,
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "5e8b786b8ef71f607efd31806c943a2a73895773",
+        "path": "research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10PoseLoader.cs"
+      },
+      "start": "2026-12-23T01:23:04.447Z",
+      "status": "success",
+      "end": "2026-12-23T01:23:04.884Z",
+      "ms": 437,
+      "result": {
+        "sha": "7bafc39a9b72622db5df54f109d31dd3c271ca7d",
+        "success": null,
+        "content_bytes": 13906
+      }
+    },
+    {
+      "n": 55,
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "5e8b786b8ef71f607efd31806c943a2a73895773",
+        "path": "research/coordination/source-collection/phase01-B/collection-state.json"
+      },
+      "start": "2026-12-23T01:23:04.447Z",
+      "status": "success",
+      "end": "2026-12-23T01:23:04.876Z",
+      "ms": 428,
+      "result": {
+        "sha": "2a7bbbe4e92fa8a5a35237fa518dd373cbcf1c0c",
+        "success": null,
+        "content_bytes": 22250
+      }
+    },
+    {
+      "n": 56,
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "5e8b786b8ef71f607efd31806c943a2a73895773",
+        "path": "research/coordination/source-collection/phase01-B.md"
+      },
+      "start": "2026-12-23T01:23:04.448Z",
+      "status": "success",
+      "end": "2026-12-23T01:23:04.973Z",
+      "ms": 525,
+      "result": {
+        "sha": "235b70aff7804811bd85e590eb055f800c3fd6b8",
+        "success": null,
+        "content_bytes": 94156
+      }
     }
   ],
   "state": "running",
@@ -951,8 +1114,9 @@
       },
       {
         "stage": "readback",
-        "status": "started",
-        "at": "2026-12-23T01:23:02.065Z"
+        "status": "passed",
+        "at": "2026-12-23T01:23:02.065Z",
+        "completed_at": "2026-12-23T01:23:05.309Z"
       }
     ],
     "results": {
@@ -1091,9 +1255,46 @@
             "sha": "235b70aff7804811bd85e590eb055f800c3fd6b8"
           }
         ]
+      },
+      "readback": {
+        "head": "5e8b786b8ef71f607efd31806c943a2a73895773",
+        "retrieved_from_main": true,
+        "files": [
+          {
+            "path": "research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/IVrm10Animation.cs",
+            "sha": "cf60b537de3465e09ba15d05d28b2e4cf075c43d",
+            "body_match": true
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10TPose.cs",
+            "sha": "ae744dd11db75f7826081c85774b2ecbcddcf30c",
+            "body_match": true
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10AnimationInstance.cs",
+            "sha": "d184724837945d9979a88c2a8b4656f99bf4eadf",
+            "body_match": true
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10PoseLoader.cs",
+            "sha": "7bafc39a9b72622db5df54f109d31dd3c271ca7d",
+            "body_match": true
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B/collection-state.json",
+            "sha": "2a7bbbe4e92fa8a5a35237fa518dd373cbcf1c0c",
+            "body_match": true
+          },
+          {
+            "path": "research/coordination/source-collection/phase01-B.md",
+            "sha": "235b70aff7804811bd85e590eb055f800c3fd6b8",
+            "body_match": true
+          }
+        ],
+        "body_checks_passed": true
       }
     },
-    "last_success": "save",
+    "last_success": "readback",
     "stage": "readback",
     "termination_reason": null
   }
