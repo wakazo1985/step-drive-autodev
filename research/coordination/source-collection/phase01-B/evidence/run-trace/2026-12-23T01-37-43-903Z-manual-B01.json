@@ -1,0 +1,9 @@
+{
+  "mode": "manual_B01_collection_B_task_paused",
+  "started_at": "2026-12-23T01:37:43.903Z",
+  "events": [],
+  "state": "running",
+  "selected_count": 34,
+  "upstream_commit": "09a07f54f3bbb58797325f009282d0b2048a2871",
+  "stage": "start"
+}
