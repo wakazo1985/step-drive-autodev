@@ -287,3 +287,14 @@
 - release.jsonの上流公称重みサイズ：Music.pt 211541887 bytes、Alignment.pt 400380763 bytes、Controlnet.pt 159867737 bytes。3件のSHA256/URLは上流manifest原文を保存。重み固有の商用/再配布条件は確認できず、学習元FineDance https://github.com/li-ronghui/FineDance/blob/main/LICENSE は非商用研究限定。コードMITから重み許諾を推定しない。HumanML3D・SMPL-X・外部エンコーダの利用条件は個別確認必須。MusicInfuserは映像生成で骨格出力候補から除外、旧EDGEとの比較ではTeMuDanceには時間区間指定が実在するが採用保留。
 - 局所実検査：Python 3.12.16 AST 構文22/22、Git blob SHA1の独立計算28/28一致。公開推論指定Python 3.9、PyTorch 2.8.0、numpy 1.23.5、librosa 0.11.0 等。実行環境torch未導入、重み本体0、推論0、Windows実機0。出力サンプル未取得。検査結果 [JSON](phase01-B/evidence/temudance-20261222.json)。
 - Aへの引継ぎ：権利が明示されたモデルで音楽入力差分・同一seed比較・指定区間の意図一致・4秒窓間の連続性を検証し、52関節のVRM変換と接地/滑り独立正解を用意する。重み未許諾のためTeMuDanceを製品採用しない。工程01未合格、ゲーム本体/設定変更なし。
+
+
+### 2026-12-23 B03 UniVRM固定版・VRMA関連ソース差分取得（即時実行／会話内）
+- 固定上流: https://github.com/vrm-c/UniVRM/tree/efd20f62f1bf0ac3fcc34de1e497324c5197d146/Packages/VRM10/Runtime/Components/VrmAnimationInstance (efd20f62f1bf0ac3fcc34de1e497324c5197d146)
+- MIT原典ライセンス: https://github.com/vrm-c/UniVRM/blob/efd20f62f1bf0ac3fcc34de1e497324c5197d146/LICENSE.txt / f0e7895df8f8107b6e17b44d3b86bb9aefb55666
+- 新規ファイル 4 件、SHA・bytes独立照合 4/4。Windowsコンパイル・実機再生・完全依存閉包は未確認。B03未合格。
+- `research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/IVrm10Animation.cs` — cf60b537de3465e09ba15d05d28b2e4cf075c43d (443 bytes)
+- `research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10TPose.cs` — ae744dd11db75f7826081c85774b2ecbcddcf30c (1785 bytes)
+- `research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10AnimationInstance.cs` — d184724837945d9979a88c2a8b4656f99bf4eadf (21780 bytes)
+- `research/coordination/source-collection/phase01-B/sources/univrm-v0.131.4/Packages/VRM10/Runtime/Components/VrmAnimationInstance/Vrm10PoseLoader.cs` — 7bafc39a9b72622db5df54f109d31dd3c271ca7d (13906 bytes)
+- 記録: research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-22-25-982Z-inline.json
