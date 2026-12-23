@@ -67,12 +67,1188 @@
         "success": null,
         "content_chars": 185366
       }
+    },
+    {
+      "tool": "mcp__codex_apps__github_update_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "branch": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-37-43-903Z-manual-B01.json",
+        "message": "[skip ci] B01 diagnostic trace acquire-start",
+        "sha": "953427509b50c3634ad8f455bd40b376ea720521",
+        "content_length": 9061
+      },
+      "start": "2026-12-23T01:37:46.699Z",
+      "status": "success",
+      "ms": 1264,
+      "end": "2026-12-23T01:37:47.963Z",
+      "result": {
+        "sha": "d503dd27ad629ce61438a9db9745416ecc2465e6",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "ref": "main",
+        "path": "research/coordination/source-collection/phase01-B/evidence/run-trace/2026-12-23T01-37-43-903Z-manual-B01.json"
+      },
+      "start": "2026-12-23T01:37:47.963Z",
+      "status": "success",
+      "ms": 348,
+      "end": "2026-12-23T01:37:48.311Z",
+      "result": {
+        "sha": "d9bc9439cddd2cfc1a3eca88d26ccc4908fe7462",
+        "success": null,
+        "content_chars": 9061
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_02.bvh"
+      },
+      "start": "2026-12-23T01:37:48.311Z",
+      "status": "success",
+      "ms": 2030,
+      "end": "2026-12-23T01:37:50.341Z",
+      "result": {
+        "sha": "24d2c6f184f2f3251a3a950f1cbe5e0ff93f08f9",
+        "success": null,
+        "content_chars": 856244
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 334600
+      },
+      "start": "2026-12-23T01:37:48.487Z",
+      "status": "success",
+      "ms": 2829,
+      "end": "2026-12-23T01:37:51.316Z",
+      "result": {
+        "sha": "e650043206ba63dcdbf0161669940e0b0bd43607",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_04.bvh"
+      },
+      "start": "2026-12-23T01:37:48.488Z",
+      "status": "success",
+      "ms": 583,
+      "end": "2026-12-23T01:37:49.071Z",
+      "result": {
+        "sha": "d17ad1ffec8981a75c04fedd21f5d533d667dc86",
+        "success": null,
+        "content_chars": 916152
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_05.bvh"
+      },
+      "start": "2026-12-23T01:37:48.488Z",
+      "status": "success",
+      "ms": 1019,
+      "end": "2026-12-23T01:37:49.507Z",
+      "result": {
+        "sha": "4950b1223ac2b032c343800b0d07da12a35be0fa",
+        "success": null,
+        "content_chars": 703748
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 916152
+      },
+      "start": "2026-12-23T01:37:49.501Z",
+      "status": "success",
+      "ms": 3501,
+      "end": "2026-12-23T01:37:53.002Z",
+      "result": {
+        "sha": "d17ad1ffec8981a75c04fedd21f5d533d667dc86",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 703748
+      },
+      "start": "2026-12-23T01:37:49.885Z",
+      "status": "success",
+      "ms": 4702,
+      "end": "2026-12-23T01:37:54.587Z",
+      "result": {
+        "sha": "4950b1223ac2b032c343800b0d07da12a35be0fa",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 856244
+      },
+      "start": "2026-12-23T01:37:50.853Z",
+      "status": "success",
+      "ms": 5034,
+      "end": "2026-12-23T01:37:55.887Z",
+      "result": {
+        "sha": "24d2c6f184f2f3251a3a950f1cbe5e0ff93f08f9",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_06.bvh"
+      },
+      "start": "2026-12-23T01:37:55.887Z",
+      "status": "success",
+      "ms": 706,
+      "end": "2026-12-23T01:37:56.593Z",
+      "result": {
+        "sha": "46983152132696d3dd7c1498de59fa2bf521fce1",
+        "success": null,
+        "content_chars": 683612
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_07.bvh"
+      },
+      "start": "2026-12-23T01:37:55.887Z",
+      "status": "success",
+      "ms": 1850,
+      "end": "2026-12-23T01:37:57.737Z",
+      "result": {
+        "sha": "42faf5ea978e58a41a262bdea89dfb18de78e5ca",
+        "success": null,
+        "content_chars": 907669
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_08.bvh"
+      },
+      "start": "2026-12-23T01:37:55.887Z",
+      "status": "success",
+      "ms": 1559,
+      "end": "2026-12-23T01:37:57.446Z",
+      "result": {
+        "sha": "d0b4a9903aee9af8fff13987419c743b52573ac1",
+        "success": null,
+        "content_chars": 556163
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_09.bvh"
+      },
+      "start": "2026-12-23T01:37:55.887Z",
+      "status": "success",
+      "ms": 1077,
+      "end": "2026-12-23T01:37:56.964Z",
+      "result": {
+        "sha": "6b3f8ed3492c0bd60066bdbb4016ddc3a7b5392f",
+        "success": null,
+        "content_chars": 870391
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 683612
+      },
+      "start": "2026-12-23T01:37:56.960Z",
+      "status": "success",
+      "ms": 1577,
+      "end": "2026-12-23T01:37:58.537Z",
+      "result": {
+        "sha": "46983152132696d3dd7c1498de59fa2bf521fce1",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 870391
+      },
+      "start": "2026-12-23T01:37:57.435Z",
+      "status": "success",
+      "ms": 2389,
+      "end": "2026-12-23T01:37:59.824Z",
+      "result": {
+        "sha": "6b3f8ed3492c0bd60066bdbb4016ddc3a7b5392f",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 556163
+      },
+      "start": "2026-12-23T01:37:57.732Z",
+      "status": "success",
+      "ms": 3103,
+      "end": "2026-12-23T01:38:00.835Z",
+      "result": {
+        "sha": "d0b4a9903aee9af8fff13987419c743b52573ac1",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 907669
+      },
+      "start": "2026-12-23T01:37:58.218Z",
+      "status": "success",
+      "ms": 3623,
+      "end": "2026-12-23T01:38:01.841Z",
+      "result": {
+        "sha": "42faf5ea978e58a41a262bdea89dfb18de78e5ca",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_10.bvh"
+      },
+      "start": "2026-12-23T01:38:01.842Z",
+      "status": "success",
+      "ms": 1479,
+      "end": "2026-12-23T01:38:03.321Z",
+      "result": {
+        "sha": "2a86160d7df26ac75f5af2fb23222f7f9e3202cd",
+        "success": null,
+        "content_chars": 623648
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_11.bvh"
+      },
+      "start": "2026-12-23T01:38:01.842Z",
+      "status": "success",
+      "ms": 771,
+      "end": "2026-12-23T01:38:02.613Z",
+      "result": {
+        "sha": "adc98725f4ab25b8ec2cb58400e6637b60f3114b",
+        "success": null,
+        "content_chars": 451065
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_12.bvh"
+      },
+      "start": "2026-12-23T01:38:01.842Z",
+      "status": "success",
+      "ms": 1001,
+      "end": "2026-12-23T01:38:02.843Z",
+      "result": {
+        "sha": "5e767f44814ebc4db9d3297298b75c2a933e8d5c",
+        "success": null,
+        "content_chars": 1035705
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_13.bvh"
+      },
+      "start": "2026-12-23T01:38:01.842Z",
+      "status": "success",
+      "ms": 1786,
+      "end": "2026-12-23T01:38:03.628Z",
+      "result": {
+        "sha": "8af76c3c8b6c87e806415c13fec75b66fd8d0334",
+        "success": null,
+        "content_chars": 838439
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 451065
+      },
+      "start": "2026-12-23T01:38:02.839Z",
+      "status": "success",
+      "ms": 1544,
+      "end": "2026-12-23T01:38:04.383Z",
+      "result": {
+        "sha": "adc98725f4ab25b8ec2cb58400e6637b60f3114b",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 1035705
+      },
+      "start": "2026-12-23T01:38:03.316Z",
+      "status": "success",
+      "ms": 2325,
+      "end": "2026-12-23T01:38:05.641Z",
+      "result": {
+        "sha": "5e767f44814ebc4db9d3297298b75c2a933e8d5c",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 623648
+      },
+      "start": "2026-12-23T01:38:03.624Z",
+      "status": "success",
+      "ms": 3324,
+      "end": "2026-12-23T01:38:06.948Z",
+      "result": {
+        "sha": "2a86160d7df26ac75f5af2fb23222f7f9e3202cd",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 838439
+      },
+      "start": "2026-12-23T01:38:04.028Z",
+      "status": "success",
+      "ms": 4685,
+      "end": "2026-12-23T01:38:08.713Z",
+      "result": {
+        "sha": "8af76c3c8b6c87e806415c13fec75b66fd8d0334",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_14.bvh"
+      },
+      "start": "2026-12-23T01:38:08.714Z",
+      "status": "success",
+      "ms": 574,
+      "end": "2026-12-23T01:38:09.288Z",
+      "result": {
+        "sha": "160bb7689108e7a904c0a0f8e2c7987bb5a5cefa",
+        "success": null,
+        "content_chars": 493509
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_15.bvh"
+      },
+      "start": "2026-12-23T01:38:08.714Z",
+      "status": "success",
+      "ms": 793,
+      "end": "2026-12-23T01:38:09.507Z",
+      "result": {
+        "sha": "3a60cb0251e80f7d33b936a325e786856f4fdd2c",
+        "success": null,
+        "content_chars": 416184
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_16.bvh"
+      },
+      "start": "2026-12-23T01:38:08.714Z",
+      "status": "success",
+      "ms": 384,
+      "end": "2026-12-23T01:38:09.098Z",
+      "result": {
+        "sha": "d30861a594e1b0e9ad3c9fc1ae1ee2d08eab9b19",
+        "success": null,
+        "content_chars": 405266
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_17.bvh"
+      },
+      "start": "2026-12-23T01:38:08.714Z",
+      "status": "success",
+      "ms": 999,
+      "end": "2026-12-23T01:38:09.713Z",
+      "result": {
+        "sha": "44dfd4e80106727a4da21f02104a3e0e9ee6a4ed",
+        "success": null,
+        "content_chars": 802266
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 405266
+      },
+      "start": "2026-12-23T01:38:09.286Z",
+      "status": "success",
+      "ms": 1452,
+      "end": "2026-12-23T01:38:10.738Z",
+      "result": {
+        "sha": "d30861a594e1b0e9ad3c9fc1ae1ee2d08eab9b19",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 493509
+      },
+      "start": "2026-12-23T01:38:09.504Z",
+      "status": "success",
+      "ms": 2333,
+      "end": "2026-12-23T01:38:11.837Z",
+      "result": {
+        "sha": "160bb7689108e7a904c0a0f8e2c7987bb5a5cefa",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 416184
+      },
+      "start": "2026-12-23T01:38:09.707Z",
+      "status": "success",
+      "ms": 2935,
+      "end": "2026-12-23T01:38:12.642Z",
+      "result": {
+        "sha": "3a60cb0251e80f7d33b936a325e786856f4fdd2c",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 802266
+      },
+      "start": "2026-12-23T01:38:10.142Z",
+      "status": "success",
+      "ms": 4103,
+      "end": "2026-12-23T01:38:14.245Z",
+      "result": {
+        "sha": "44dfd4e80106727a4da21f02104a3e0e9ee6a4ed",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_18.bvh"
+      },
+      "start": "2026-12-23T01:38:14.245Z",
+      "status": "success",
+      "ms": 2433,
+      "end": "2026-12-23T01:38:16.678Z",
+      "result": {
+        "sha": "f452797f6f82f0362b92bfc403e078fc8cb5683a",
+        "success": null,
+        "content_chars": 1395493
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_19.bvh"
+      },
+      "start": "2026-12-23T01:38:14.245Z",
+      "status": "success",
+      "ms": 1511,
+      "end": "2026-12-23T01:38:15.756Z",
+      "result": {
+        "sha": "0362e5aa0d5866d422d58da8e567636c35a179fd",
+        "success": null,
+        "content_chars": 660826
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/005/05_20.bvh"
+      },
+      "start": "2026-12-23T01:38:14.245Z",
+      "status": "success",
+      "ms": 985,
+      "end": "2026-12-23T01:38:15.230Z",
+      "result": {
+        "sha": "eac69ec64413edfbfaeac2d211dd5014613fa5f1",
+        "success": null,
+        "content_chars": 835423
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/049/49_09.bvh"
+      },
+      "start": "2026-12-23T01:38:14.245Z",
+      "status": "success",
+      "ms": 1805,
+      "end": "2026-12-23T01:38:16.050Z",
+      "result": {
+        "sha": "6adf8b6d093ce749eab104c22342b2a0fc5854bd",
+        "success": null,
+        "content_chars": 1455139
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 835423
+      },
+      "start": "2026-12-23T01:38:15.628Z",
+      "status": "success",
+      "ms": 1884,
+      "end": "2026-12-23T01:38:17.512Z",
+      "result": {
+        "sha": "eac69ec64413edfbfaeac2d211dd5014613fa5f1",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 660826
+      },
+      "start": "2026-12-23T01:38:16.045Z",
+      "status": "success",
+      "ms": 2668,
+      "end": "2026-12-23T01:38:18.713Z",
+      "result": {
+        "sha": "0362e5aa0d5866d422d58da8e567636c35a179fd",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 1455139
+      },
+      "start": "2026-12-23T01:38:16.670Z",
+      "status": "success",
+      "ms": 3410,
+      "end": "2026-12-23T01:38:20.080Z",
+      "result": {
+        "sha": "6adf8b6d093ce749eab104c22342b2a0fc5854bd",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 1395493
+      },
+      "start": "2026-12-23T01:38:17.280Z",
+      "status": "success",
+      "ms": 4525,
+      "end": "2026-12-23T01:38:21.805Z",
+      "result": {
+        "sha": "f452797f6f82f0362b92bfc403e078fc8cb5683a",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/049/49_10.bvh"
+      },
+      "start": "2026-12-23T01:38:21.805Z",
+      "status": "success",
+      "ms": 1490,
+      "end": "2026-12-23T01:38:23.295Z",
+      "result": {
+        "sha": "0ed6f18e148f662ba59e18b47f8c5a4a72f56bb8",
+        "success": null,
+        "content_chars": 1083235
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/049/49_11.bvh"
+      },
+      "start": "2026-12-23T01:38:21.805Z",
+      "status": "success",
+      "ms": 1000,
+      "end": "2026-12-23T01:38:22.805Z",
+      "result": {
+        "sha": "d083c907849a058109aedeffdf87ddd98df5e470",
+        "success": null,
+        "content_chars": 914754
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/049/49_12.bvh"
+      },
+      "start": "2026-12-23T01:38:21.805Z",
+      "status": "success",
+      "ms": 478,
+      "end": "2026-12-23T01:38:22.283Z",
+      "result": {
+        "sha": "ece118e5e22d6d262c2b20d67adadd28f4946bef",
+        "success": null,
+        "content_chars": 862038
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/049/49_13.bvh"
+      },
+      "start": "2026-12-23T01:38:21.805Z",
+      "status": "success",
+      "ms": 1997,
+      "end": "2026-12-23T01:38:23.802Z",
+      "result": {
+        "sha": "b4608222f59598c531d56aa9f0ef6db7819042f1",
+        "success": null,
+        "content_chars": 398607
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 862038
+      },
+      "start": "2026-12-23T01:38:22.699Z",
+      "status": "success",
+      "ms": 2052,
+      "end": "2026-12-23T01:38:24.751Z",
+      "result": {
+        "sha": "ece118e5e22d6d262c2b20d67adadd28f4946bef",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 914754
+      },
+      "start": "2026-12-23T01:38:23.290Z",
+      "status": "success",
+      "ms": 3180,
+      "end": "2026-12-23T01:38:26.470Z",
+      "result": {
+        "sha": "d083c907849a058109aedeffdf87ddd98df5e470",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 1083235
+      },
+      "start": "2026-12-23T01:38:23.798Z",
+      "status": "success",
+      "ms": 4422,
+      "end": "2026-12-23T01:38:28.220Z",
+      "result": {
+        "sha": "0ed6f18e148f662ba59e18b47f8c5a4a72f56bb8",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 398607
+      },
+      "start": "2026-12-23T01:38:24.015Z",
+      "status": "success",
+      "ms": 5439,
+      "end": "2026-12-23T01:38:29.454Z",
+      "result": {
+        "sha": "b4608222f59598c531d56aa9f0ef6db7819042f1",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/049/49_14.bvh"
+      },
+      "start": "2026-12-23T01:38:29.454Z",
+      "status": "success",
+      "ms": 729,
+      "end": "2026-12-23T01:38:30.183Z",
+      "result": {
+        "sha": "8e45a48c28f70af6fd3fa92efe77383a84f5de18",
+        "success": null,
+        "content_chars": 473353
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/049/49_16.bvh"
+      },
+      "start": "2026-12-23T01:38:29.454Z",
+      "status": "success",
+      "ms": 1435,
+      "end": "2026-12-23T01:38:30.889Z",
+      "result": {
+        "sha": "bd1522db07ecc9c12db4a80ddc110ea98d5464e8",
+        "success": null,
+        "content_chars": 858890
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/049/49_17.bvh"
+      },
+      "start": "2026-12-23T01:38:29.454Z",
+      "status": "success",
+      "ms": 444,
+      "end": "2026-12-23T01:38:29.898Z",
+      "result": {
+        "sha": "c7c39990dc4a6edff11dd7e6c4bbfe24530d5423",
+        "success": null,
+        "content_chars": 572514
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/049/49_22.bvh"
+      },
+      "start": "2026-12-23T01:38:29.454Z",
+      "status": "success",
+      "ms": 979,
+      "end": "2026-12-23T01:38:30.433Z",
+      "result": {
+        "sha": "384966c794b5f67b676c6ff708c8886e14a53dc8",
+        "success": null,
+        "content_chars": 987070
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 572514
+      },
+      "start": "2026-12-23T01:38:30.180Z",
+      "status": "success",
+      "ms": 1665,
+      "end": "2026-12-23T01:38:31.845Z",
+      "result": {
+        "sha": "c7c39990dc4a6edff11dd7e6c4bbfe24530d5423",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 473353
+      },
+      "start": "2026-12-23T01:38:30.429Z",
+      "status": "success",
+      "ms": 2404,
+      "end": "2026-12-23T01:38:32.833Z",
+      "result": {
+        "sha": "8e45a48c28f70af6fd3fa92efe77383a84f5de18",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 987070
+      },
+      "start": "2026-12-23T01:38:30.885Z",
+      "status": "success",
+      "ms": 3407,
+      "end": "2026-12-23T01:38:34.292Z",
+      "result": {
+        "sha": "384966c794b5f67b676c6ff708c8886e14a53dc8",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 858890
+      },
+      "start": "2026-12-23T01:38:31.285Z",
+      "status": "success",
+      "ms": 4067,
+      "end": "2026-12-23T01:38:35.352Z",
+      "result": {
+        "sha": "bd1522db07ecc9c12db4a80ddc110ea98d5464e8",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/055/55_01.bvh"
+      },
+      "start": "2026-12-23T01:38:35.352Z",
+      "status": "success",
+      "ms": 1146,
+      "end": "2026-12-23T01:38:36.498Z",
+      "result": {
+        "sha": "f07941862552c8f50d7765e7d1451ffdb72d2a75",
+        "success": null,
+        "content_chars": 1372222
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/055/55_02.bvh"
+      },
+      "start": "2026-12-23T01:38:35.352Z",
+      "status": "success",
+      "ms": 3036,
+      "end": "2026-12-23T01:38:38.388Z",
+      "result": {
+        "sha": "4872180d44a5b79b8639a76d577297ef2ddd068f",
+        "success": null,
+        "content_chars": 1657751
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/060/60_05.bvh"
+      },
+      "start": "2026-12-23T01:38:35.352Z",
+      "status": "success",
+      "ms": 1896,
+      "end": "2026-12-23T01:38:37.248Z",
+      "result": {
+        "sha": "c6e4c646b42eb31ef619932f31919ffe622f4b5e",
+        "success": null,
+        "content_chars": 1275099
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/060/60_10.bvh"
+      },
+      "start": "2026-12-23T01:38:35.352Z",
+      "status": "success",
+      "ms": 2580,
+      "end": "2026-12-23T01:38:37.932Z",
+      "result": {
+        "sha": "65922f57161e24876a6a18ba9d226e619f187965",
+        "success": null,
+        "content_chars": 910408
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 1372222
+      },
+      "start": "2026-12-23T01:38:37.240Z",
+      "status": "success",
+      "ms": 2059,
+      "end": "2026-12-23T01:38:39.299Z",
+      "result": {
+        "sha": "f07941862552c8f50d7765e7d1451ffdb72d2a75",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 1275099
+      },
+      "start": "2026-12-23T01:38:37.925Z",
+      "status": "success",
+      "ms": 2804,
+      "end": "2026-12-23T01:38:40.729Z",
+      "result": {
+        "sha": "c6e4c646b42eb31ef619932f31919ffe622f4b5e",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 910408
+      },
+      "start": "2026-12-23T01:38:38.382Z",
+      "status": "success",
+      "ms": 3624,
+      "end": "2026-12-23T01:38:42.006Z",
+      "result": {
+        "sha": "65922f57161e24876a6a18ba9d226e619f187965",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 1657751
+      },
+      "start": "2026-12-23T01:38:39.295Z",
+      "status": "success",
+      "ms": 5973,
+      "end": "2026-12-23T01:38:45.268Z",
+      "result": {
+        "sha": "4872180d44a5b79b8639a76d577297ef2ddd068f",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/061/61_05.bvh"
+      },
+      "start": "2026-12-23T01:38:45.268Z",
+      "status": "success",
+      "ms": 1232,
+      "end": "2026-12-23T01:38:46.500Z",
+      "result": {
+        "sha": "15b4a3d5ba44af0b5f256acc942fe4f93cf33b8a",
+        "success": null,
+        "content_chars": 1279658
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "args": {
+        "repository_full_name": "una-dinosauria/cmu-mocap",
+        "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+        "path": "data/061/61_10.bvh"
+      },
+      "start": "2026-12-23T01:38:45.268Z",
+      "status": "success",
+      "ms": 565,
+      "end": "2026-12-23T01:38:45.833Z",
+      "result": {
+        "sha": "a665329514bd03dea6155616283b086d8b3e460c",
+        "success": null,
+        "content_chars": 917938
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 917938
+      },
+      "start": "2026-12-23T01:38:46.413Z",
+      "status": "success",
+      "ms": 1714,
+      "end": "2026-12-23T01:38:48.127Z",
+      "result": {
+        "sha": "a665329514bd03dea6155616283b086d8b3e460c",
+        "success": null,
+        "content_chars": null
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__github_create_blob",
+      "args": {
+        "repository_full_name": "wakazo1985/step-drive-autodev",
+        "encoding": "utf-8",
+        "content_length": 1279658
+      },
+      "start": "2026-12-23T01:38:47.135Z",
+      "status": "success",
+      "ms": 2403,
+      "end": "2026-12-23T01:38:49.539Z",
+      "result": {
+        "sha": "15b4a3d5ba44af0b5f256acc942fe4f93cf33b8a",
+        "success": null,
+        "content_chars": null
+      }
     }
   ],
   "state": "running",
   "selected_count": 34,
   "upstream_commit": "09a07f54f3bbb58797325f009282d0b2048a2871",
-  "stage": "acquire-start",
+  "stage": "save-start",
   "plan": [
     {
       "path": "data/005/05_02.bvh",
@@ -279,5 +1455,453 @@
       "description": "salsa dance"
     }
   ],
-  "duplicates": 0
+  "duplicates": 0,
+  "acquisition": {
+    "passed": 34,
+    "failed": [],
+    "results": [
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_03.bvh",
+        "sha": "e650043206ba63dcdbf0161669940e0b0bd43607",
+        "bytes": 334600,
+        "frames": 435,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 3.6166522,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 435,
+        "description": "dance - sideways arabesque, turn step, folding arms"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_04.bvh",
+        "sha": "d17ad1ffec8981a75c04fedd21f5d533d667dc86",
+        "bytes": 916152,
+        "frames": 1200,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 9.9916267,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1200,
+        "description": "dance - sideways arabesque, folding arms, bending back"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_05.bvh",
+        "sha": "4950b1223ac2b032c343800b0d07da12a35be0fa",
+        "bytes": 703748,
+        "frames": 916,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 7.6249695,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 916,
+        "description": "dance - quasi-cou-de-pied, raised leg above hip-height, jete en tourant"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_02.bvh",
+        "sha": "24d2c6f184f2f3251a3a950f1cbe5e0ff93f08f9",
+        "bytes": 856244,
+        "frames": 1124,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 9.3582959,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1124,
+        "description": "dance - expressive arms, pirouette"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_06.bvh",
+        "sha": "46983152132696d3dd7c1498de59fa2bf521fce1",
+        "bytes": 683612,
+        "frames": 886,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 7.3749705,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 886,
+        "description": "dance - cartwheel-like start, pirouettes, jete"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_09.bvh",
+        "sha": "6b3f8ed3492c0bd60066bdbb4016ddc3a7b5392f",
+        "bytes": 870391,
+        "frames": 1144,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 9.524961900000001,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1144,
+        "description": "dance - glissade devant, glissade derriere, attitude/arabesque"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_08.bvh",
+        "sha": "d0b4a9903aee9af8fff13987419c743b52573ac1",
+        "bytes": 556163,
+        "frames": 722,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 6.0083093,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 722,
+        "description": "dance - rond de jambe in the air, jete, turn"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_07.bvh",
+        "sha": "42faf5ea978e58a41a262bdea89dfb18de78e5ca",
+        "bytes": 907669,
+        "frames": 1192,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 9.9249603,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1192,
+        "description": "dance - small jetes, attitude/arabesque, shifted-axis pirouette, turn"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_11.bvh",
+        "sha": "adc98725f4ab25b8ec2cb58400e6637b60f3114b",
+        "bytes": 451065,
+        "frames": 592,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 4.9249803,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 592,
+        "description": "dance - sideways steps, pirouette"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_12.bvh",
+        "sha": "5e767f44814ebc4db9d3297298b75c2a933e8d5c",
+        "bytes": 1035705,
+        "frames": 1355,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 11.2832882,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1355,
+        "description": "dance - arms held high, pointe tendue a terre, upper body rotation"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_10.bvh",
+        "sha": "2a86160d7df26ac75f5af2fb23222f7f9e3202cd",
+        "bytes": 623648,
+        "frames": 818,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 6.8083061,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 818,
+        "description": "dance - glissade devant, glissade derriere, attitude/arabesque"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_13.bvh",
+        "sha": "8af76c3c8b6c87e806415c13fec75b66fd8d0334",
+        "bytes": 838439,
+        "frames": 1096,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 9.1249635,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1096,
+        "description": "dance - small jetes, pirouette"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_16.bvh",
+        "sha": "d30861a594e1b0e9ad3c9fc1ae1ee2d08eab9b19",
+        "bytes": 405266,
+        "frames": 526,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 4.3749825,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 526,
+        "description": "dance - coupe dessous, jete en tourant"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_14.bvh",
+        "sha": "160bb7689108e7a904c0a0f8e2c7987bb5a5cefa",
+        "bytes": 493509,
+        "frames": 643,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 5.3499786,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 643,
+        "description": "dance - retire derriere, attitude/arabesque"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_15.bvh",
+        "sha": "3a60cb0251e80f7d33b936a325e786856f4fdd2c",
+        "bytes": 416184,
+        "frames": 541,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 4.499982,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 541,
+        "description": "dance - retire derriere, attitude/arabesque"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_17.bvh",
+        "sha": "44dfd4e80106727a4da21f02104a3e0e9ee6a4ed",
+        "bytes": 802266,
+        "frames": 1044,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 8.6916319,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1044,
+        "description": "dance - coupe dessous, grand jete en tourant"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_20.bvh",
+        "sha": "eac69ec64413edfbfaeac2d211dd5014613fa5f1",
+        "bytes": 835423,
+        "frames": 1096,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 9.1249635,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1096,
+        "description": "dance - attitude/arabesque, jete en tourant, bending back"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_19.bvh",
+        "sha": "0362e5aa0d5866d422d58da8e567636c35a179fd",
+        "bytes": 660826,
+        "frames": 861,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 7.166638,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 861,
+        "description": "dance - attitude/arabesque, jete en tourant, bending back"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_09.bvh",
+        "sha": "6adf8b6d093ce749eab104c22342b2a0fc5854bd",
+        "bytes": 1455139,
+        "frames": 1918,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 15.9749361,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1918,
+        "description": "dance - arms held high, side arabesque"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/005/05_18.bvh",
+        "sha": "f452797f6f82f0362b92bfc403e078fc8cb5683a",
+        "bytes": 1395493,
+        "frames": 1830,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 15.241605700000001,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1830,
+        "description": "dance - attitude/arabesque, jete en tourant, bending back"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_12.bvh",
+        "sha": "ece118e5e22d6d262c2b20d67adadd28f4946bef",
+        "bytes": 862038,
+        "frames": 1132,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 9.4249623,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1132,
+        "description": "dance - lean forward, bring back leg forward, arching arms"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_11.bvh",
+        "sha": "d083c907849a058109aedeffdf87ddd98df5e470",
+        "bytes": 914754,
+        "frames": 1198,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 9.9749601,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1198,
+        "description": "dance - fold in from side arabesque, curl inwards"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_10.bvh",
+        "sha": "0ed6f18e148f662ba59e18b47f8c5a4a72f56bb8",
+        "bytes": 1083235,
+        "frames": 1425,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 11.8666192,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1425,
+        "description": "dance - fold in from side arabesque, curl inwards"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_13.bvh",
+        "sha": "b4608222f59598c531d56aa9f0ef6db7819042f1",
+        "bytes": 398607,
+        "frames": 524,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 4.3583159,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 524,
+        "description": "dance - fold in from side arabesque, curl inwards"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_17.bvh",
+        "sha": "c7c39990dc4a6edff11dd7e6c4bbfe24530d5423",
+        "bytes": 572514,
+        "frames": 751,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 6.249975,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 751,
+        "description": "dance - lean forward, bring back leg forward, arching arms"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_14.bvh",
+        "sha": "8e45a48c28f70af6fd3fa92efe77383a84f5de18",
+        "bytes": 473353,
+        "frames": 620,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 5.1583127,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 620,
+        "description": "dance - lean forward, bring back leg forward, arching arms"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_22.bvh",
+        "sha": "384966c794b5f67b676c6ff708c8886e14a53dc8",
+        "bytes": 987070,
+        "frames": 1289,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 10.7332904,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1289,
+        "description": "dance - lean back on bent leg, balance, bend elbow by ear"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/049/49_16.bvh",
+        "sha": "bd1522db07ecc9c12db4a80ddc110ea98d5464e8",
+        "bytes": 858890,
+        "frames": 1137,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 9.4666288,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1137,
+        "description": "dance - fold in from side arabesque, curl inwards"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/055/55_01.bvh",
+        "sha": "f07941862552c8f50d7765e7d1451ffdb72d2a75",
+        "bytes": 1372222,
+        "frames": 1807,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 15.0499398,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1807,
+        "description": "dance, whirl"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/060/60_05.bvh",
+        "sha": "c6e4c646b42eb31ef619932f31919ffe622f4b5e",
+        "bytes": 1275099,
+        "frames": 1679,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 13.9832774,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1679,
+        "description": "salsa dance"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/060/60_10.bvh",
+        "sha": "65922f57161e24876a6a18ba9d226e619f187965",
+        "bytes": 910408,
+        "frames": 1198,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 9.9749601,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1198,
+        "description": "salsa dance"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/055/55_02.bvh",
+        "sha": "4872180d44a5b79b8639a76d577297ef2ddd068f",
+        "bytes": 1657751,
+        "frames": 2181,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 18.166594,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 2181,
+        "description": "lambada dance"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/061/61_10.bvh",
+        "sha": "a665329514bd03dea6155616283b086d8b3e460c",
+        "bytes": 917938,
+        "frames": 1198,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 9.9749601,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1198,
+        "description": "salsa dance"
+      },
+      {
+        "path": "research/coordination/source-collection/phase01-B/assets/cmu-bvh-09a07f54/data/061/61_05.bvh",
+        "sha": "15b4a3d5ba44af0b5f256acc942fe4f93cf33b8a",
+        "bytes": 1279658,
+        "frames": 1679,
+        "frame_time": 0.0083333,
+        "duration_excluding_added_T_pose_s": 13.9832774,
+        "channels": 96,
+        "joints": 31,
+        "bilateral_legs": true,
+        "finite_channel_rows": 1679,
+        "description": "salsa dance"
+      }
+    ]
+  }
 }
