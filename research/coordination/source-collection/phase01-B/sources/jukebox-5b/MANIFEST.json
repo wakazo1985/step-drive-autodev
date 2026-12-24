@@ -1,0 +1,24 @@
+{
+  "scope": "01-B EDGE audio feature frontend, noncommercial research only",
+  "source": "https://openaipublic.azureedge.net/jukebox/models/5b/",
+  "jukebox_commit": "08efbbc1d4ed1a3cef96e08a931944c8b4d63bb3",
+  "jukemirlib_commit": "a91d87fcae0dd89085752421e794ea7e1b300735",
+  "hash_source": "https://huggingface.co/ZeyuLing/Motius-EDGE-AISTPP/blob/4d8440edeb35c6330c7a3997183fb2033f4cddf7/README.md",
+  "size_source": "HTTP HEAD on official URLs, 2026-12-24",
+  "total_bytes": 10296454050,
+  "files": [
+    {
+      "name": "vqvae.pth.tar",
+      "bytes": 7726329,
+      "sha256": "69745413a48e887f8a3fe91b972a6f7f434021a1ce911a99187b331eb48c059a"
+    },
+    {
+      "name": "prior_level_2.pth.tar",
+      "bytes": 10288727721,
+      "sha256": "89a1dd14f5b2f9b16b3e73b53fa2138cc89fd96bb13249b4267fea471de92672"
+    }
+  ],
+  "storage_status": "GitHub records download instructions and expected integrity only; original model weights are not in Git/LFS.",
+  "windows_inference": "not tested",
+  "license": "Noncommercial Use License; see original LICENSE; product use and distribution not approved."
+}
