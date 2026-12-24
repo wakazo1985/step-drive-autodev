@@ -1,0 +1,35 @@
+name: STEP DRIVE Jukebox split LFS one-time collection
+on:
+  workflow_dispatch:
+    inputs:
+      free_lfs_confirmed:
+        description: 'Owner verified $0 LFS budget and at least 9.60 GiB remaining storage AND bandwidth'
+        type: boolean
+        required: true
+        default: false
+      noncommercial_confirmed:
+        description: 'Confirm noncommercial research-only checkpoint distribution under OpenAI license'
+        type: boolean
+        required: true
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: step-drive-jukebox-lfs-one-time
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.repository == 'wakazo1985/step-drive-autodev' && github.ref == 'refs/heads/main' && inputs.free_lfs_confirmed == true && inputs.noncommercial_confirmed == true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    env:
+      GIT_LFS_SKIP_SMUDGE: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          fetch-depth: 1
+          lfs: false
+          persist-credentials: true
+      - name: Download, split, authenticate by digest, publish and verify remote
+        run: bash 'research/coordination/source-collection/phase01-B/sources/jukebox-5b/collect-lfs-once.sh'
