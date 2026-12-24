@@ -20,5 +20,13 @@
   ],
   "storage_status": "GitHub records download instructions and expected integrity only; original model weights are not in Git/LFS.",
   "windows_inference": "not tested",
-  "license": "Noncommercial Use License; see original LICENSE; product use and distribution not approved."
+  "license": "Noncommercial Use License; see original LICENSE; product use and distribution not approved.",
+  "acquisition": {
+    "date_utc": "2026-12-24",
+    "local_actual_download": true,
+    "byte_count_verified": 2,
+    "sha256_verified": 2,
+    "receipt": "../../evidence/jukebox-5b-20261224-acquisition.json",
+    "storage": "actual checkpoint copies in Dot execution workspace; not committed to GitHub or guaranteed durable; official download script remains reproducible"
+  }
 }

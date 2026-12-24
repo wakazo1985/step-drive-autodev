@@ -1,0 +1,30 @@
+{
+  "date_utc": "2026-12-24",
+  "stage": "01-B",
+  "method": "curl HTTPS GET official checkpoint URLs, both successful; retrieved byte counts and independent second sha256sum over complete files",
+  "files": [
+    {
+      "name": "vqvae.pth.tar",
+      "bytes": 7726329,
+      "sha256": "69745413a48e887f8a3fe91b972a6f7f434021a1ce911a99187b331eb48c059a",
+      "url": "https://openaipublic.azureedge.net/jukebox/models/5b/vqvae.pth.tar",
+      "bytes_verified": true,
+      "sha256_verified": true
+    },
+    {
+      "name": "prior_level_2.pth.tar",
+      "bytes": 10288727721,
+      "sha256": "89a1dd14f5b2f9b16b3e73b53fa2138cc89fd96bb13249b4267fea471de92672",
+      "url": "https://openaipublic.azureedge.net/jukebox/models/5b/prior_level_2.pth.tar",
+      "bytes_verified": true,
+      "sha256_verified": true
+    }
+  ],
+  "total_bytes": 10296454050,
+  "actual_model_acquisition": "PASS 2/2",
+  "github_weights_storage": "NOT_STORED",
+  "git_lfs": "10,288,727,721-byte prior exceeds every single-file tier; split upload would require confirmed quota/budget and reconstruction validation; not attempted",
+  "license": "OpenAI Noncommercial Use License; no company/product use authorized",
+  "windows_inference": "NOT_TESTED",
+  "game_implementation": "not changed"
+}
